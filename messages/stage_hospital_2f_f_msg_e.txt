@@ -1,0 +1,74 @@
+[stage_hospital_2f_f_msg_e #000]
+掛
+
+[stage_hospital_2f_f_msg_e #001]
+The locker won't open.
+
+[stage_hospital_2f_f_msg_e #002]
+Doesn't look like there's anything
+useful here.
+
+[stage_hospital_2f_f_msg_e #003]
+A needle was stuck in the stuffed
+animal.
+
+[stage_hospital_2f_f_msg_e #004]
+Just a normal stuffed animal.
+There's nothing else.
+
+[stage_hospital_2f_f_msg_e #005]
+There's something inside the
+pocket of the white lab jacket.
+
+[stage_hospital_2f_f_msg_e #006]
+There's a white lab jacket.
+There's nothing particularly
+interesting.
+
+[stage_hospital_2f_f_msg_e #007]
+There's a typewriter here.
+I've got no use for this.
+
+[stage_hospital_2f_f_msg_e #008]
+There's a typewriter here.
+I've got no use for this.I can still see the impression of
+what was typed last on this carbon
+paper.
+
+[stage_hospital_2f_f_msg_e #009]
+[PARA][INDENT]i know it the secret i'll give them
+something to deal with this demon
+shelter is of no use any more he is
+my instrument he must follow my
+orders yes, the box will be useless[PARA][INDENT]now i must not forget it [VAR:0]
+that's good he is the lowest now
+i too will be free and he will serve
+me i am a genius no one can stop
+me one can stop me no one can
+stop me can stop can stop no no
+
+[stage_hospital_2f_f_msg_e #010]
+There's a cover over the
+elevator's call button.It's locked and I can't get it open.
+
+[stage_hospital_2f_f_msg_e #011]
+I'm pressing the buttons but the
+elevator doesn't move.
+
+[stage_hospital_2f_f_msg_e #012]
+There's a shotgun in the locker.I got the [ITEM_STYLE_ON]Bent needle[STYLE_OFF].
+
+[stage_hospital_2f_f_msg_e #013]
+I used an [ITEM_STYLE_ON]Elevator key[STYLE_OFF].
+
+[stage_hospital_2f_f_msg_e #014]
+Ow!!
+
+[stage_hospital_2f_f_msg_e #015]
+What's wrong?
+
+[stage_hospital_2f_f_msg_e #016]
+I just pricked myself...
+
+[stage_hospital_2f_f_msg_e #017]
+Are you okay?

@@ -1,0 +1,11 @@
+[stage_hospital_pass_msg_j #000]
+=
+
+[stage_hospital_pass_msg_j #001]
+くそっ 開け！
+
+[stage_hospital_pass_msg_j #002]
+やめろっ！
+
+[stage_hospital_pass_msg_j #003]
+ジェイムス！

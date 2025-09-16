@@ -1,0 +1,25 @@
+[stage_delusion_3_msg_j #000]
+«$00BE»
+
+[stage_delusion_3_msg_j #001]
+ただの壁だこれを登るのは無理だろう
+
+[stage_delusion_3_msg_j #002]
+ん……？ここだけ普通の壁と
+感触が違うような気がする調べますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_delusion_3_msg_j #003]
+この位置では
+扉を開けることはできない
+
+[stage_delusion_3_msg_j #004]
+床に扉がある
+扉には鍵がかかっている
+
+[stage_delusion_3_msg_j #005]
+扉の向こうには
+真っ暗な空間が続いているどれくらいの深さがあるのかは
+わからない降りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_delusion_3_msg_j #006]
+[ITEM_STYLE_ON]螺旋文字の鍵[STYLE_OFF]を手に入れた

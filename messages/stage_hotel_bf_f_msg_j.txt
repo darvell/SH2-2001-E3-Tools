@@ -1,0 +1,32 @@
+[stage_hotel_bf_f_msg_j #000]
+«$009A»
+
+[stage_hotel_bf_f_msg_j #001]
+ボタンを押しても
+何の反応もない
+
+[stage_hotel_bf_f_msg_j #002]
+様々な食料品の缶詰が
+置かれている
+
+[stage_hotel_bf_f_msg_j #003]
+ラベルの貼っていない缶詰がある
+
+[stage_hotel_bf_f_msg_j #004]
+缶詰の中には電球が入っていた
+
+[stage_hotel_bf_f_msg_j #005]
+電球の缶詰が置かれている
+もう必要ない
+
+[stage_hotel_bf_f_msg_j #006]
+[ITEM_STYLE_ON]シンナー[STYLE_OFF]を手に入れた
+
+[stage_hotel_bf_f_msg_j #007]
+[ITEM_STYLE_ON]バーの鍵[STYLE_OFF]を手に入れた
+
+[stage_hotel_bf_f_msg_j #008]
+[ITEM_STYLE_ON]シンナー[STYLE_OFF]を使った
+
+[stage_hotel_bf_f_msg_j #009]
+[ITEM_STYLE_ON]バーの鍵[STYLE_OFF]を使った

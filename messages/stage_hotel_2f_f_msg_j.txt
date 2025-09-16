@@ -1,0 +1,45 @@
+[stage_hotel_2f_f_msg_j #000]
+《
+
+[stage_hotel_2f_f_msg_j #001]
+もうこの棚に用はない
+
+[stage_hotel_2f_f_msg_j #002]
+ボタンを押しても
+何の反応もない
+
+[stage_hotel_2f_f_msg_j #003]
+カバンには鍵がかかっている
+
+[stage_hotel_2f_f_msg_j #004]
+写真の一部はマジックで
+塗りつぶされている
+
+[stage_hotel_2f_f_msg_j #005]
+[INDENT]制限重量 一人
+
+[stage_hotel_2f_f_msg_j #006]
+棚の中は空っぽだ
+
+[stage_hotel_2f_f_msg_j #007]
+棚の中は空っぽだここに持っているものを
+置いていくことができそうだ荷物を棚にしまいますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hotel_2f_f_msg_j #008]
+[VAR:0]を棚にしまった
+
+[stage_hotel_2f_f_msg_j #009]
+棚の中に置いていったものを
+回収しますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hotel_2f_f_msg_j #010]
+[ITEM_STYLE_ON]《灰被り姫》のオルゴール[STYLE_OFF]を手に入れた
+
+[stage_hotel_2f_f_msg_j #011]
+[ITEM_STYLE_ON]ホテル２０４号室の鍵[STYLE_OFF]を使った
+
+[stage_hotel_2f_f_msg_j #012]
+[ITEM_STYLE_ON]従業員用エレベーターの鍵[STYLE_OFF]を使った
+
+[stage_hotel_2f_f_msg_j #013]
+[ITEM_STYLE_ON]《魚》の鍵[STYLE_OFF]を使った

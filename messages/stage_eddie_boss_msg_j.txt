@@ -1,0 +1,159 @@
+[stage_eddie_boss_msg_j #000]
+«$0316»
+
+[stage_eddie_boss_msg_j #001]
+エディー
+何をやってるんだ！
+
+[stage_eddie_boss_msg_j #002]
+見ての通りさ
+
+[stage_eddie_boss_msg_j #003]
+あいつが言ったんだ
+
+[stage_eddie_boss_msg_j #004]
+“ブタの穴から生まれた
+クソ野郎”
+
+[stage_eddie_boss_msg_j #005]
+“俺に頭ん中までアブラ身
+詰まったアホ面見せんな！”
+
+[stage_eddie_boss_msg_j #006]
+“オカマのホースしゃぶりながら
+お家でマスかいてろ！”
+
+[stage_eddie_boss_msg_j #007]
+そうだ 正しいさ
+
+[stage_eddie_boss_msg_j #008]
+おれはバカだ
+ノロマで弱虫なただのデブ
+
+[stage_eddie_boss_msg_j #009]
+でもな 頭良かろうが
+運動ができようが
+
+[stage_eddie_boss_msg_j #010]
+死体になっちまえば同じだ
+
+[stage_eddie_boss_msg_j #011]
+ただのデブより価値がねえ
+
+[stage_eddie_boss_msg_j #012]
+そうさ おれをバカに
+するような奴は
+
+[stage_eddie_boss_msg_j #013]
+みんな撃っちまえば
+いいんだよ 殺せば
+
+[stage_eddie_boss_msg_j #014]
+エディー 狂ったのか？
+
+[stage_eddie_boss_msg_j #015]
+ほらな やっぱり
+
+[stage_eddie_boss_msg_j #016]
+ジェイムスもだ
+
+[stage_eddie_boss_msg_j #017]
+そんなつもりは……！
+
+[stage_eddie_boss_msg_j #018]
+いいんだよ わかってる
+
+[stage_eddie_boss_msg_j #019]
+ずっとおれを
+バカにしてただろう？
+
+[stage_eddie_boss_msg_j #020]
+会ったときからさ
+
+[stage_eddie_boss_msg_j #021]
+殺してやるよ ジェイムス
+
+[stage_eddie_boss_msg_j #022]
+ジェイムス わかるか？
+
+[stage_eddie_boss_msg_j #023]
+いつもこづかれ
+バカにされ
+
+[stage_eddie_boss_msg_j #024]
+頭を抑えつけられていた
+おれの気持ちが？
+
+[stage_eddie_boss_msg_j #025]
+何かするたびに笑われ
+いたぶられる
+
+[stage_eddie_boss_msg_j #026]
+だから おれは
+たかが犬殺したぐらいで
+
+[stage_eddie_boss_msg_j #027]
+ビクビクおびえて
+逃げてきちまった
+
+[stage_eddie_boss_msg_j #028]
+そうさ あいつの犬は死んだ
+おれが殺してやったんだ
+
+[stage_eddie_boss_msg_j #029]
+犬のくせにおれを
+バカにしたからだ
+
+[stage_eddie_boss_msg_j #030]
+撃ってやったら
+キャンキャン鳴いて逃げやがった
+
+[stage_eddie_boss_msg_j #031]
+ついでにあいつもだ
+ガタガタ言いやがったからな
+
+[stage_eddie_boss_msg_j #032]
+あの脚で お得意のフットボールの
+試合はどうだったろうな？
+
+[stage_eddie_boss_msg_j #033]
+人殺しが正しいと
+思ってるのか？
+
+[stage_eddie_boss_msg_j #034]
+エディー やめるんだ！
+
+[stage_eddie_boss_msg_j #035]
+ジェイムス
+きれいごと言うなよ
+
+[stage_eddie_boss_msg_j #036]
+あんただって
+この町に呼ばれたんだ
+
+[stage_eddie_boss_msg_j #037]
+おれと同じだ
+善人面するんじぇねえ
+
+[stage_eddie_boss_msg_j #038]
+わかってんだろ！？
+
+[stage_eddie_boss_msg_j #039]
+さあ パーティーの始まりだ！
+
+[stage_eddie_boss_msg_j #040]
+エディー？
+
+[stage_eddie_boss_msg_j #041]
+エディー！
+
+[stage_eddie_boss_msg_j #042]
+私は……人を……
+殺してしまった
+
+[stage_eddie_boss_msg_j #043]
+人を……
+
+[stage_eddie_boss_msg_j #044]
+メアリーは３年前には
+死んでいない……？

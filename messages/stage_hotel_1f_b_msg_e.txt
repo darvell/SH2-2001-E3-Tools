@@ -1,0 +1,123 @@
+[stage_hotel_1f_b_msg_e #000]
+覚
+
+[stage_hotel_1f_b_msg_e #001]
+I can't hear anything anymore.
+
+[stage_hotel_1f_b_msg_e #002]
+There's a round indentation
+in the door.
+
+[stage_hotel_1f_b_msg_e #003]
+James!
+
+[stage_hotel_1f_b_msg_e #004]
+Stop!
+Leave her alone!!
+
+[stage_hotel_1f_b_msg_e #005]
+Leave us both the hell alone!
+
+[stage_hotel_1f_b_msg_e #006]
+I was weak.
+
+[stage_hotel_1f_b_msg_e #007]
+That's why I needed you...
+
+[stage_hotel_1f_b_msg_e #008]
+Needed someone to punish me
+for my sins...
+
+[stage_hotel_1f_b_msg_e #009]
+But that's all over now...
+
+[stage_hotel_1f_b_msg_e #010]
+I know the truth...
+Now it's time to end this.
+
+[stage_hotel_1f_b_msg_e #011]
+Mary?
+
+[stage_hotel_1f_b_msg_e #012]
+What do you want, James?
+
+[stage_hotel_1f_b_msg_e #013]
+I, uh I brought you some flowers...
+
+[stage_hotel_1f_b_msg_e #014]
+Flowers?
+I don't want any damn flowers.
+
+[stage_hotel_1f_b_msg_e #015]
+Just go home already.
+
+[stage_hotel_1f_b_msg_e #016]
+Mary, what are you saying?
+
+[stage_hotel_1f_b_msg_e #017]
+Look! I'm disgusting!
+I don't deserve flowers.
+
+[stage_hotel_1f_b_msg_e #018]
+Between the disease and the
+drugs, I look like a monster.
+
+[stage_hotel_1f_b_msg_e #019]
+Well what are you looking at?
+
+[stage_hotel_1f_b_msg_e #020]
+Get the hell out of here.
+
+[stage_hotel_1f_b_msg_e #021]
+Leave me alone already!
+
+[stage_hotel_1f_b_msg_e #022]
+I'm no use to anyone and I'll be
+dead soon anyway.
+
+[stage_hotel_1f_b_msg_e #023]
+Maybe today, maybe tomorrow...
+
+[stage_hotel_1f_b_msg_e #024]
+It'd be easier if they'd just kill me.
+
+[stage_hotel_1f_b_msg_e #025]
+But I guess the hospital is making
+a nice profit off me.
+
+[stage_hotel_1f_b_msg_e #026]
+They want to keep me alive...
+
+[stage_hotel_1f_b_msg_e #027]
+Are you still here?
+
+[stage_hotel_1f_b_msg_e #028]
+I told you to go!
+Are you deaf?!
+
+[stage_hotel_1f_b_msg_e #029]
+Don't come back!
+
+[stage_hotel_1f_b_msg_e #030]
+James....
+Wait...
+
+[stage_hotel_1f_b_msg_e #031]
+Please don't go...
+
+[stage_hotel_1f_b_msg_e #032]
+Stay with me.
+Don't leave me alone.
+
+[stage_hotel_1f_b_msg_e #033]
+Stay with me.
+Don't leave me alone.
+
+[stage_hotel_1f_b_msg_e #034]
+Please James...
+
+[stage_hotel_1f_b_msg_e #035]
+Tell me I'll be okay.
+
+[stage_hotel_1f_b_msg_e #036]
+Tell me I'm not going to die.

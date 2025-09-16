@@ -1,0 +1,62 @@
+[stage_hotel_2f_b_msg_e #000]
+鰹
+
+[stage_hotel_2f_b_msg_e #001]
+I can't hear anything anymore.
+
+[stage_hotel_2f_b_msg_e #002]
+The title is Crimson Ceremony[TITLE][PARA][INDENT]Speak.
+I am the Crimson One.[TITLE][PARA][INDENT]The lies and the mist are
+not they but I.
+You all know that I am One.
+Yes, and the One is I.[TITLE][PARA][INDENT]Believers hearken to me!
+Twenty score men and
+seven thousand beasts.
+Heed my words and speaketh them
+to all, that they shall ever be
+obeyed even under the light of
+the proud and merciless sun.[TITLE][PARA][INDENT]I shall bring down bitter vengeance
+upon thee and thou shalt suffer
+my eternal wrath.[TITLE][PARA][INDENT]The beauty of the withering flower
+and the last struggles of the dying
+man, they are my blessings.[TITLE][PARA][INDENT]Thou shalt ever call upon me and
+all that is me in the place that is
+silent.[TITLE][PARA][INDENT]Oh, proud fragrance of life which
+flies towards the heart. Oh Cup
+which brims with the whitest of
+wine, it is in thee that all begins.
+
+[stage_hotel_2f_b_msg_e #003]
+Mary's going to die...?
+You...you must be joking...
+
+[stage_hotel_2f_b_msg_e #004]
+I'm very sorry.
+
+[stage_hotel_2f_b_msg_e #005]
+But you're a doctor.
+It's your job to heal people!
+
+[stage_hotel_2f_b_msg_e #006]
+How can you just let her die!
+
+[stage_hotel_2f_b_msg_e #007]
+Please calm down.
+
+[stage_hotel_2f_b_msg_e #008]
+As her doctor, I promise I'll do
+what I can.
+
+[stage_hotel_2f_b_msg_e #009]
+But...there's still no effective
+treatment for her condition.
+
+[stage_hotel_2f_b_msg_e #010]
+How long does she have?
+
+[stage_hotel_2f_b_msg_e #011]
+I'm afraid I'm not sure.
+
+[stage_hotel_2f_b_msg_e #012]
+3 years at most....
+Perhaps 6 months...

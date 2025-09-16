@@ -1,0 +1,67 @@
+[stage_town_east_msg_j #000]
+タ
+
+[stage_town_east_msg_j #001]
+戻る必要はない
+メアリーを探しに行こう……
+
+[stage_town_east_msg_j #002]
+道がふさがれている
+ここを進むことはできないこれでは公園に行くことができない
+他の道を探そう
+
+[stage_town_east_msg_j #003]
+道が陥没している
+ここを進むことはできないこれでは公園に行くことができない
+他の道を探そう
+
+[stage_town_east_msg_j #004]
+死んでいる……
+さっきの怪物に殺されたのか……？この町はどうなっているんだ……
+
+[stage_town_east_msg_j #005]
+何か書いてあるしかし表面が摩耗しているせいで
+何が書いてあるのかよくわからない[PARA][INDENT] [HIDE]■■■■[HIDE]沼跡地[PARA][INDENT] この碑を中心とした、[HIDE]ＸＸメ[HIDE]ートル
+四方は、沼が埋[HIDE]め立[HIDE]てられて[HIDE]できた[HIDE]
+土地である。 [PARA][INDENT] この沼は別名、血染め沼[HIDE]とい[HIDE]われ、
+その由来は[HIDE]処刑者[HIDE]たちが、死[HIDE]体や[HIDE]
+[HIDE]処刑に使った道[HIDE]具を洗った水[HIDE]を、[HIDE]
+[HIDE]こ[HIDE]の沼に捨てたことによる。 [PARA][INDENT] そういっ[HIDE]た履歴の[HIDE]せいか、この沼には
+[HIDE]幽霊の目撃話[HIDE]も多い。
+
+[stage_town_east_msg_j #006]
+くそっ
+
+[stage_town_east_msg_j #007]
+死んだのか？
+こいつはいったい？
+
+[stage_town_east_msg_j #008]
+人……じゃないよな……
+
+[stage_town_east_msg_j #009]
+そうだ
+
+[stage_town_east_msg_j #010]
+……壊れている？
+
+[stage_town_east_msg_j #011]
+私はここにいる
+だから会いにきて
+
+[stage_town_east_msg_j #012]
+待っている
+
+[stage_town_east_msg_j #013]
+あなたが殺した私は
+ここにいるから
+
+[stage_town_east_msg_j #014]
+ジェイムス……
+
+[stage_town_east_msg_j #015]
+今のは？
+
+[stage_town_east_msg_j #016]
+一応 持っていくか
+何かの役に立つかもしれない

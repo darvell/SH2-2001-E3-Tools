@@ -1,0 +1,101 @@
+[stage_labyrinth_e_msg_e #000]
+狗
+
+[stage_labyrinth_e_msg_e #001]
+[PARA][INDENT]The bo[HIDE]dy o[HIDE]f a man later identified
+as Thomas Oro[HIDE]sco ([HIDE]Lumberjack,
+ag[HIDE]e [HIDE]39) was discovered in the
+[HIDE]middle of his ro[HIDE]om lying fa[HIDE]ce up.[HIDE][PARA][INDENT] The probable cause of dea[HIDE]th w[HIDE]as
+multiple stab wounds to the front
+of the neck and the left side of
+the torso by a sharp edged
+weapon. The  estimated[HIDE] tim[HIDE]e of
+death was somewhere between
+11:00 p.[HIDE]m. a[HIDE]nd 12:30 midnight.[PARA][INDENT] Due to signs of struggle in the
+room and the lack of a murder
+weapon, police are cons[HIDE]id[HIDE]ering
+this a homicide and have
+opened a murder investigation.[PARA][INDENT] Furthermore, given the fact that
+the cash in the room was
+untouched and Mr. Oro[HIDE]sco h[HIDE]ad
+a history of drunkenness and
+violence, the polic[HIDE]e susp[HIDE]ect that
+t[HIDE]he mo[HIDE]tive was not robbery[HIDE] but[HIDE]
+[HIDE]some sort[HIDE] of crime o[HIDE]f pass[HIDE]ion.
+
+[stage_labyrinth_e_msg_e #002]
+The creature is dead
+
+[stage_labyrinth_e_msg_e #003]
+No daddy! Please! Don't!
+
+[stage_labyrinth_e_msg_e #004]
+Are you okay?
+
+[stage_labyrinth_e_msg_e #005]
+Angela! Relax!
+
+[stage_labyrinth_e_msg_e #006]
+Don't order me around!
+
+[stage_labyrinth_e_msg_e #007]
+I'm not trying to order you.
+
+[stage_labyrinth_e_msg_e #008]
+So what do you want then?
+
+[stage_labyrinth_e_msg_e #009]
+Oh I see, you're trying to be
+nice to me, right?
+
+[stage_labyrinth_e_msg_e #010]
+I know what you're up to.
+It's always the same.
+
+[stage_labyrinth_e_msg_e #011]
+You're only after one thing.
+
+[stage_labyrinth_e_msg_e #012]
+That's not true at all.
+
+[stage_labyrinth_e_msg_e #013]
+You don't have to lie.
+Go ahead and say it.
+
+[stage_labyrinth_e_msg_e #014]
+Or you could just force me.
+Beat me up like he always did.
+
+[stage_labyrinth_e_msg_e #015]
+You only care about yourself
+anyway.
+
+[stage_labyrinth_e_msg_e #016]
+You disgusting pig.
+
+[stage_labyrinth_e_msg_e #017]
+Angela...
+
+[stage_labyrinth_e_msg_e #018]
+Don't touch me!!
+
+[stage_labyrinth_e_msg_e #019]
+You make me sick!
+
+[stage_labyrinth_e_msg_e #020]
+You said your wife Mary was dead,
+right?
+
+[stage_labyrinth_e_msg_e #021]
+Yes, she was ill...
+
+[stage_labyrinth_e_msg_e #022]
+Liar!
+
+[stage_labyrinth_e_msg_e #023]
+I know about you...
+
+[stage_labyrinth_e_msg_e #024]
+You didn't want her around
+anymore. You probably found
+someone else.

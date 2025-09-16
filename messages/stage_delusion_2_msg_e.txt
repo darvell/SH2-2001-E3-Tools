@@ -1,0 +1,3 @@
+[stage_delusion_2_msg_e #000]
+"The hole's dark and I can't see
+anything.Will you jump down?[CHOICE]Yes.[CHOICE]No.

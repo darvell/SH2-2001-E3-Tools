@@ -1,0 +1,22 @@
+[stage_to_heaven_msg_j #000]
+f
+
+[stage_to_heaven_msg_j #001]
+あの子はここ
+通ってったの
+
+[stage_to_heaven_msg_j #002]
+他に道はないのか？
+
+[stage_to_heaven_msg_j #003]
+あるわ
+
+[stage_to_heaven_msg_j #004]
+その店の中
+
+[stage_to_heaven_msg_j #005]
+ダメだ マリア
+鍵がかかっている
+
+[stage_to_heaven_msg_j #006]
+あそこ！

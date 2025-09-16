@@ -1,0 +1,71 @@
+[stage_end_rebirth_msg_e #000]
+К
+
+[stage_end_rebirth_msg_e #001]
+James.
+
+[stage_end_rebirth_msg_e #002]
+Maria.
+
+[stage_end_rebirth_msg_e #003]
+I'm finished with you.
+
+[stage_end_rebirth_msg_e #004]
+What!?
+But I'm what you wanted!
+
+[stage_end_rebirth_msg_e #005]
+Mary's dead.
+Don't you understand?
+She's not coming back!
+
+[stage_end_rebirth_msg_e #006]
+But I can be yours...
+I'll be here for you forever.
+
+[stage_end_rebirth_msg_e #007]
+I'll never hurt you like she did!
+
+[stage_end_rebirth_msg_e #008]
+So why don't you want me!
+
+[stage_end_rebirth_msg_e #009]
+Because you're not Mary.
+
+[stage_end_rebirth_msg_e #010]
+Without Mary, I just can't go on.
+
+[stage_end_rebirth_msg_e #011]
+James.
+
+[stage_end_rebirth_msg_e #012]
+C'mon, James.
+You must be joking.
+
+[stage_end_rebirth_msg_e #013]
+Mary.
+
+[stage_end_rebirth_msg_e #014]
+You look so peaceful.
+Forgive me for waking you.
+
+[stage_end_rebirth_msg_e #015]
+But without you,
+I just can't go on.
+
+[stage_end_rebirth_msg_e #016]
+I can't live without you, Mary.
+
+[stage_end_rebirth_msg_e #017]
+This town, Silent Hill....
+
+[stage_end_rebirth_msg_e #018]
+The Old Gods haven't left
+this place...
+
+[stage_end_rebirth_msg_e #019]
+And they still grant power to
+those who venerate them...
+
+[stage_end_rebirth_msg_e #020]
+Power to defy even death....

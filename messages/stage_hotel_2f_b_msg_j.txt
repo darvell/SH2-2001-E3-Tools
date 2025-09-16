@@ -1,0 +1,56 @@
+[stage_hotel_2f_b_msg_j #000]
+め
+
+[stage_hotel_2f_b_msg_j #001]
+もう何も聞こえない
+
+[stage_hotel_2f_b_msg_j #002]
+タイトルは『赤の祭｡ﾜ』とある[TITLE][PARA][INDENT]語れ。
+我は真紅のものである。[TITLE][PARA][INDENT]嘘と霧は、彼らではなく、また我である。
+汝らは我が一人であることを知っている。
+そう、一人は我である。[TITLE][PARA][INDENT]おお、信じる者よ。
+四百の僕、七千の獣と共に
+言葉を聞き、そして語れ。
+太陽の下にあっても、
+それは忘れてはならない。[TITLE][PARA][INDENT]無限の盲目と降り注がれる矢、
+それは我の復讐である。[TITLE][PARA][INDENT]枯れ行く花の輝きと否定される死者、
+それは我の祝福である。[TITLE][PARA][INDENT]汝らは我と我の司る全てを
+沈黙のうちに称えよ。[TITLE][PARA][INDENT]赤き心臓の四方へ放つ誇り高き香りよ。
+白き酒を満たす杯、全てはそれに始まる。
+
+[stage_hotel_2f_b_msg_j #003]
+メアリーが……死ぬなんて
+冗談……だろう……
+
+[stage_hotel_2f_b_msg_j #004]
+残念ですが……
+
+[stage_hotel_2f_b_msg_j #005]
+あんたら医者じゃないか
+人を治すのが仕事だろう
+
+[stage_hotel_2f_b_msg_j #006]
+できないなんて そんな……！
+
+[stage_hotel_2f_b_msg_j #007]
+落ち着いてください
+
+[stage_hotel_2f_b_msg_j #008]
+医者として
+最善を尽くします
+
+[stage_hotel_2f_b_msg_j #009]
+しかし まだ……有効な
+治療法が見つかっていないのです
+
+[stage_hotel_2f_b_msg_j #010]
+メアリーは
+後 どのくらい？
+
+[stage_hotel_2f_b_msg_j #011]
+はっきりとは
+答えられません……
+
+[stage_hotel_2f_b_msg_j #012]
+早くて半年
+もって３年……

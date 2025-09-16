@@ -1,0 +1,41 @@
+[stage_apart_out_msg_e #000]
+襖
+
+[stage_apart_out_msg_e #001]
+[PARA][INDENT] The police announced today that
+Walter Sullivan, who was arrested
+on the 18th of this month for the
+brutal murder of Billy Locane and
+his sister Miriam, committed
+suicide in his jail cell early on the
+morning of the 22nd.[PARA][INDENT] According to the police
+statement, Sullivan used a soup
+spoon to stab himself in the
+neck, severing his carotid artery.
+By the time the guard discovered
+him, Sullivan was dead from blood
+loss, the spoon buried two inches
+in his neck.
+
+[stage_apart_out_msg_e #002]
+[INDENT] An old schoolmate of Walter
+Sullivan's from his hometown of
+Pleasant River said He didn't
+look like the type of guy who
+would kill kids.[INDENT] But I do remember that just
+before they arrested him he
+was blurting out all sorts of
+strange stuff like 'He's trying
+to kill me. He's trying to
+punish me. The monster...the
+red devil. Forgive me. I did it,
+but it wasn't me!'.[INDENT] The schoolmate then added
+I guess now that I think of it,
+he was a kinda crazy..
+
+[stage_apart_out_msg_e #003]
+The door won't open.It feels as if something is pushing
+on it from the other side.
+
+[stage_apart_out_msg_e #004]
+Coin [Snake]

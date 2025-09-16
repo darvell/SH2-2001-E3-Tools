@@ -1,0 +1,106 @@
+[stage_observation_msg_e #000]
+莞
+
+[stage_observation_msg_e #001]
+This is the road I came in on.
+There's no point in going back.
+
+[stage_observation_msg_e #002]
+Was there a landslide here?There's no reason to go this way.
+I think I'll just go down the other
+path.
+
+[stage_observation_msg_e #003]
+The road ahead is blocked off.I can't go any further by car.
+Guess I'll have to walk...
+
+[stage_observation_msg_e #004]
+There's a map in the car.
+It might be a good idea to take it.
+
+[stage_observation_msg_e #005]
+There's nothing else worth taking.
+
+[stage_observation_msg_e #006]
+There's nothing on the
+passenger's seat.
+
+[stage_observation_msg_e #007]
+The map is on the driver's seat.
+
+[stage_observation_msg_e #008]
+Mary...
+Could you really be in this town?
+
+[stage_observation_msg_e #009]
+In my restless dreams,
+I see that town.
+
+[stage_observation_msg_e #010]
+Silent Hill.
+
+[stage_observation_msg_e #011]
+You promised you'd take me
+there again someday.
+
+[stage_observation_msg_e #012]
+But you never did.
+
+[stage_observation_msg_e #013]
+Well I'm alone there now...
+
+[stage_observation_msg_e #014]
+In our special place...
+
+[stage_observation_msg_e #015]
+Waiting for you...
+
+[stage_observation_msg_e #016]
+I got a letter.
+
+[stage_observation_msg_e #017]
+The name on the envelope said
+Mary
+
+[stage_observation_msg_e #018]
+My wife's name...
+
+[stage_observation_msg_e #019]
+It's ridiculous.
+It couldn't possibly be true...
+
+[stage_observation_msg_e #020]
+That's what I keep telling myself...
+
+[stage_observation_msg_e #021]
+A dead person can't write a letter.
+
+[stage_observation_msg_e #022]
+Mary died of that damn disease
+three years ago.
+
+[stage_observation_msg_e #023]
+So then why am I looking for her?
+
+[stage_observation_msg_e #024]
+Our special place...
+What could she mean?
+
+[stage_observation_msg_e #025]
+This whole town was our
+special place.
+
+[stage_observation_msg_e #026]
+Does she mean that park
+on the lake?
+
+[stage_observation_msg_e #027]
+We spent the whole day there.
+Just the two of us, staring at
+the water.
+
+[stage_observation_msg_e #028]
+Could Mary really be there?
+
+[stage_observation_msg_e #029]
+Is she really alive...waiting for me?

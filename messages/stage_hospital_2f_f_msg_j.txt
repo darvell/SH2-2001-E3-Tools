@@ -1,0 +1,82 @@
+[stage_hospital_2f_f_msg_j #000]
+Ф
+
+[stage_hospital_2f_f_msg_j #001]
+ロッカーは開かない
+
+[stage_hospital_2f_f_msg_j #002]
+役に立つものはなさそうだ
+
+[stage_hospital_2f_f_msg_j #003]
+ぬいぐるみに針が刺さっていた
+
+[stage_hospital_2f_f_msg_j #004]
+ただのぬいぐるみだ
+もう用はない
+
+[stage_hospital_2f_f_msg_j #005]
+白衣のポケットの中に何か入っている
+
+[stage_hospital_2f_f_msg_j #006]
+白衣がかかっている
+特に気になることはない
+
+[stage_hospital_2f_f_msg_j #007]
+タイプライターが置いてある
+特に使い道はない
+
+[stage_hospital_2f_f_msg_j #008]
+タイプライターが置いてある
+特に使い道はないいや 待て
+これは……？タイプライターにはカーボン紙が
+はさまったままになっているカーボン紙には前に打った文章が
+そのまま跡になって残っている
+
+[stage_hospital_2f_f_msg_j #009]
+[PARA][INDENT]おおおおれはしいっているひみつを困らせ
+てやるるふとおにそくばくされているこの
+悪まのしぇるたーはもうこれでやくにたた
+ないやつは手先なんだもうおれのメイレイ
+をきかなかかなくてはいけないそうこれで
+あのはこはやくにたなない忘れてはいけな[PARA][INDENT]い[VAR:0]これで良いあいつはさいていだ
+これでおれもかいほうされるおききっとい
+つだってしたがわなくてはいいけないおれ
+はてんさいだもう誰もおれを誰もこのおれ
+をこのおれを誰もこの誰もこの誰も
+
+[stage_hospital_2f_f_msg_j #010]
+紙が散らばっている
+ただの白紙だ
+
+[stage_hospital_2f_f_msg_j #011]
+エレベーターの呼び出しボタンの
+位置にフタがついている鍵がかかっていて
+開けることができない
+
+[stage_hospital_2f_f_msg_j #012]
+ボタンを押してもエレベーターの反応はない
+
+[stage_hospital_2f_f_msg_j #013]
+ロッカーの中に[ITEM_STYLE_ON]ショットガン[STYLE_OFF]が
+置かれている[ITEM_STYLE_ON]ショットガン[STYLE_OFF]を手に入れた
+
+[stage_hospital_2f_f_msg_j #014]
+[ITEM_STYLE_ON]曲がった針[STYLE_OFF]を手に入れた
+
+[stage_hospital_2f_f_msg_j #015]
+[ITEM_STYLE_ON]診察室の鍵[STYLE_OFF]を手に入れた
+
+[stage_hospital_2f_f_msg_j #016]
+[ITEM_STYLE_ON]エレベーターの鍵[STYLE_OFF]を使った
+
+[stage_hospital_2f_f_msg_j #017]
+……！
+
+[stage_hospital_2f_f_msg_j #018]
+どうしたの？
+
+[stage_hospital_2f_f_msg_j #019]
+針が……
+
+[stage_hospital_2f_f_msg_j #020]
+大丈夫？

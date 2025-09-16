@@ -1,0 +1,7 @@
+[stage_prison_bf_msg_e #000]
+r
+
+[stage_prison_bf_msg_e #001]
+I'd better not poke around in
+there. I don't think I wanna
+see what's inside.

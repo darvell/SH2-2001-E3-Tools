@@ -1,0 +1,118 @@
+[stage_bowling_msg_j #000]
+ス
+
+[stage_bowling_msg_j #001]
+ただのボーリングの玉だ今はこんなことに時間を
+つぶしている場合じゃない
+
+[stage_bowling_msg_j #002]
+何やったの？
+
+[stage_bowling_msg_j #003]
+ごうとう ひとごろし……
+
+[stage_bowling_msg_j #004]
+そんなひどいこと……
+どっちでもないよ
+
+[stage_bowling_msg_j #005]
+つまんないの
+弱虫デブ
+
+[stage_bowling_msg_j #006]
+そんなこと言われても……
+
+[stage_bowling_msg_j #007]
+だってケイサツに
+追いかけられてんでしょ？
+
+[stage_bowling_msg_j #008]
+ただ逃げてるだけで……
+怖くて
+
+[stage_bowling_msg_j #009]
+怒られることしたんだったら
+ちゃんと あやまればいいのに
+
+[stage_bowling_msg_j #010]
+私もよく逃げるけど
+
+[stage_bowling_msg_j #011]
+ダメだよ
+許してくれないよ
+
+[stage_bowling_msg_j #012]
+おれを許してはくれないよ
+
+[stage_bowling_msg_j #013]
+ローラは会えたの？
+その……メアリーだっけ
+
+[stage_bowling_msg_j #014]
+エディー？
+
+[stage_bowling_msg_j #015]
+あ えーと……
+
+[stage_bowling_msg_j #016]
+ジェイムスだ
+
+[stage_bowling_msg_j #017]
+さっきボロアパートの中で
+会っただろう？
+
+[stage_bowling_msg_j #018]
+それは覚えているけど
+
+[stage_bowling_msg_j #019]
+エディー
+一人なのか？
+
+[stage_bowling_msg_j #020]
+え いや……
+
+[stage_bowling_msg_j #021]
+バイバーイ！
+
+[stage_bowling_msg_j #022]
+待てっ！
+
+[stage_bowling_msg_j #023]
+エディー
+追いかけよう！
+
+[stage_bowling_msg_j #024]
+え ローラを？
+何で……
+
+[stage_bowling_msg_j #025]
+ローラっていうのか？
+あの女の子は
+
+[stage_bowling_msg_j #026]
+そう聞いたけど
+
+[stage_bowling_msg_j #027]
+外には怪物が
+うろついているんだ
+
+[stage_bowling_msg_j #028]
+ピザなんて食ってる場合か？
+
+[stage_bowling_msg_j #029]
+でも……ローラは
+一人で大丈夫だって
+
+[stage_bowling_msg_j #030]
+デブは一緒にいると
+ジャマだって……
+
+[stage_bowling_msg_j #031]
+……じゃあ いい
+
+[stage_bowling_msg_j #032]
+あの子は誰なんだ？
+
+[stage_bowling_msg_j #033]
+おれも知らないんだ
+名前ぐらいしか

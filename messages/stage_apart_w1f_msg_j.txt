@@ -1,0 +1,239 @@
+[stage_apart_w1f_msg_j #000]
+堅
+
+[stage_apart_w1f_msg_j #001]
+写真だ……
+
+[stage_apart_w1f_msg_j #002]
+[TITLE][PARA][INDENT]五つの穴に三枚の貨幣[TITLE][PARA][INDENT]長き者、誘惑者、その身は果てにある[TITLE][PARA][INDENT]通り過ぎる者、その名は風、
+女の後ろ髪をなぶる[TITLE][PARA][INDENT]形無き者、無、風に最も遠い場所にあり[TITLE][PARA][INDENT]老人の傍らに長き者、蛇はなし[TITLE][PARA][INDENT]囚われの身のその左、古き者はある
+
+[stage_apart_w1f_msg_j #003]
+[TITLE][PARA][INDENT]始まりの一つは彼のものの席である
+彼のものを例える言葉はない
+側に従うのは下僕であり、崇めるものである[TITLE][PARA][INDENT]地を流れるものは隠れるものの隣にある
+地を流れるものは誘うものである
+誘うものはまず女のみに寄る[TITLE][PARA][INDENT]人々は見えるもの全てを見、そして語り合う
+言葉は口より発することを知らぬ者はない[TITLE][PARA][INDENT]あるがなく、なくてあるもの、
+それは彼のものである
+なくてあり、あるがなきもの、
+それは隠れるものである[TITLE][PARA][INDENT]ありてあるもの、あるべき場に
+帰ることは喜びである
+やがてそれは恵みになる[TITLE][PARA][INDENT]黒天の不動星を背負いて座す
+この語りは目覚めの陽の方を起点とする
+
+[stage_apart_w1f_msg_j #004]
+[TITLE][PARA][INDENT]汝の手の中に握られた貨幣
+虚空に放られたそれは
+罪と罰に従い落ちていく[TITLE][PARA][INDENT]最後に地に伏す者は最も右手に近く
+三回の鐘が扉を開く約束である[TITLE][PARA][INDENT]満ち足りぬものよ
+風はその身体を支える役には立たない
+だが響かせるのは始まりの音ではない[TITLE][PARA][INDENT]次を作り出すものよ
+恥という知識を与えるものの後ろ
+だから何も見えずに落ちていく[TITLE][PARA][INDENT]姿なきものよ
+踊られる踊りはなく歌われる歌はない
+されどその罪は永き者に次ぐ[TITLE][PARA][INDENT]必要なきものよ
+ここにもまた必要はない
+それ故に与えられる報いは最も軽い[TITLE][PARA][INDENT]最も罪深きものよ
+行き着くところは決まっている
+もし運が残っているならば
+誰かは花を手向けるだろう
+
+[stage_apart_w1f_msg_j #005]
+机の前面に貼られたプレートに
+何か文字が刻まれている
+
+[stage_apart_w1f_msg_j #006]
+２〜３センチの大きさの
+丸いくぼみが５つ並んでいる
+
+[stage_apart_w1f_msg_j #007]
+どの穴にコインをはめますか？
+
+[stage_apart_w1f_msg_j #008]
+どのコインを取り出しますか？
+
+[stage_apart_w1f_msg_j #009]
+[ITEM_STYLE_ON]コイン《囚人》[STYLE_OFF]を手に入れた
+
+[stage_apart_w1f_msg_j #010]
+[ITEM_STYLE_ON]ライン家の鍵[STYLE_OFF]を手に入れた
+
+[stage_apart_w1f_msg_j #011]
+[ITEM_STYLE_ON]白の香油[STYLE_OFF]を手に入れた
+
+[stage_apart_w1f_msg_j #012]
+机の上には気になるものは
+もう何もない
+
+[stage_apart_w1f_msg_j #013]
+さっき会った人？
+
+[stage_apart_w1f_msg_j #014]
+ああ……
+
+[stage_apart_w1f_msg_j #015]
+ジェイムスだ
+
+[stage_apart_w1f_msg_j #016]
+私は……アンジェラ
+
+[stage_apart_w1f_msg_j #017]
+アンジェラ……
+
+[stage_apart_w1f_msg_j #018]
+何をしたいのか
+知らないけど
+
+[stage_apart_w1f_msg_j #019]
+危ないことは
+やめた方がいい
+
+[stage_apart_w1f_msg_j #020]
+そう？
+
+[stage_apart_w1f_msg_j #021]
+でも……
+
+[stage_apart_w1f_msg_j #022]
+ジェイムスだって
+同じでしょう？
+
+[stage_apart_w1f_msg_j #023]
+逃げるのは楽だし
+
+[stage_apart_w1f_msg_j #024]
+それに 少しだけ
+許される気がする
+
+[stage_apart_w1f_msg_j #025]
+私は……違う
+
+[stage_apart_w1f_msg_j #026]
+怖い？
+
+[stage_apart_w1f_msg_j #027]
+ごめんなさい
+
+[stage_apart_w1f_msg_j #028]
+いや……
+
+[stage_apart_w1f_msg_j #029]
+母親は見つかった？
+
+[stage_apart_w1f_msg_j #030]
+まだ……
+どこにもいないの
+
+[stage_apart_w1f_msg_j #031]
+このアパートに
+住んでいたのか？
+
+[stage_apart_w1f_msg_j #032]
+何も知らないの……
+
+[stage_apart_w1f_msg_j #033]
+わかっているのは
+この町に住んでいたことだけ？
+
+[stage_apart_w1f_msg_j #034]
+そうなの？
+
+[stage_apart_w1f_msg_j #035]
+何でジェイムスが
+知っているの？
+
+[stage_apart_w1f_msg_j #036]
+アンジェラがここで
+母親を探しているから
+
+[stage_apart_w1f_msg_j #037]
+そうなんだろうと
+思っただけだ
+
+[stage_apart_w1f_msg_j #038]
+私が知るわけない
+
+[stage_apart_w1f_msg_j #039]
+そう……
+
+[stage_apart_w1f_msg_j #040]
+違うのか？
+
+[stage_apart_w1f_msg_j #041]
+わからない
+
+[stage_apart_w1f_msg_j #042]
+何でアンジェラは
+この町に来たんだ？
+
+[stage_apart_w1f_msg_j #043]
+……ごめんなさい
+
+[stage_apart_w1f_msg_j #044]
+ジェイムスの探している
+人は見つかった？
+
+[stage_apart_w1f_msg_j #045]
+まだだ
+
+[stage_apart_w1f_msg_j #046]
+メアリー……
+私の妻なんだ
+
+[stage_apart_w1f_msg_j #047]
+ごめんなさい
+
+[stage_apart_w1f_msg_j #048]
+いや いいんだ
+
+[stage_apart_w1f_msg_j #049]
+いるわけがない
+死んだ人間が……
+
+[stage_apart_w1f_msg_j #050]
+……死んでいるの
+
+[stage_apart_w1f_msg_j #051]
+大丈夫 狂っていない
+ただ それでも……
+
+[stage_apart_w1f_msg_j #052]
+私……ママを探しに
+行かないと……
+
+[stage_apart_w1f_msg_j #053]
+一緒に行くか？
+
+[stage_apart_w1f_msg_j #054]
+この町は変だ
+
+[stage_apart_w1f_msg_j #055]
+墓で会った時に言っていた
+意味がよくわかった
+
+[stage_apart_w1f_msg_j #056]
+一人で大丈夫
+私 ジャマになるし……
+
+[stage_apart_w1f_msg_j #057]
+それ……
+
+[stage_apart_w1f_msg_j #058]
+預かってくれる？
+
+[stage_apart_w1f_msg_j #059]
+それは……構わない
+
+[stage_apart_w1f_msg_j #060]
+持っていると
+何となく……
+
+[stage_apart_w1f_msg_j #061]
+楽になりたくなるわよね
+
+[stage_apart_w1f_msg_j #062]
+ダメ！
+
+[stage_apart_w1f_msg_j #063]
+あの 私……

@@ -1,0 +1,26 @@
+[stage_prison_s_msg_j #000]
+«$00A5»
+
+[stage_prison_s_msg_j #001]
+[PARA][INDENT]人よ、血を
+三つの罪の、清算をと絵の上に書かれている絵の下には三つの四角い
+くぼみが並んでいる
+
+[stage_prison_s_msg_j #002]
+[PARA][INDENT]人よ、血を
+三つの罪の、清算を
+
+[stage_prison_s_msg_j #003]
+[ITEM_STYLE_ON]《虐げる者》の銘板[STYLE_OFF]を手に入れた
+
+[stage_prison_s_msg_j #004]
+[ITEM_STYLE_ON]《虐げる者》の銘板[STYLE_OFF]をはめた
+
+[stage_prison_s_msg_j #005]
+[ITEM_STYLE_ON]《飽食豚》の銘板[STYLE_OFF]をはめた
+
+[stage_prison_s_msg_j #006]
+[ITEM_STYLE_ON]《誘惑する女》の銘板[STYLE_OFF]をはめた
+
+[stage_prison_s_msg_j #007]
+[ITEM_STYLE_ON]蹄鉄[STYLE_OFF]を手に入れた

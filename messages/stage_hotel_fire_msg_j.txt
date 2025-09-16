@@ -1,0 +1,80 @@
+[stage_hotel_fire_msg_j #000]
+¬
+
+[stage_hotel_fire_msg_j #001]
+ママ！
+
+[stage_hotel_fire_msg_j #002]
+ママ 会いたかった
+
+[stage_hotel_fire_msg_j #003]
+後はあなただけ
+
+[stage_hotel_fire_msg_j #004]
+それで私はやっと……
+やっと幸せになれる
+
+[stage_hotel_fire_msg_j #005]
+どうして逃げるの？
+
+[stage_hotel_fire_msg_j #006]
+ママじゃない
+
+[stage_hotel_fire_msg_j #007]
+ごめんなさい
+あなただったの
+
+[stage_hotel_fire_msg_j #008]
+いや……
+
+[stage_hotel_fire_msg_j #009]
+さっきは……ありがとう
+
+[stage_hotel_fire_msg_j #010]
+でも 助けてくれなくて
+良かったのに
+
+[stage_hotel_fire_msg_j #011]
+ママはね……
+知っていたのに……
+
+[stage_hotel_fire_msg_j #012]
+私 そういう人間だから
+
+[stage_hotel_fire_msg_j #013]
+アンジェラ
+それが全てじゃない
+
+[stage_hotel_fire_msg_j #014]
+いいの
+私にはそんな資格ない
+
+[stage_hotel_fire_msg_j #015]
+それとも 助けてくれる？
+ずっと 守ってくれる？
+
+[stage_hotel_fire_msg_j #016]
+いつも支えて 許して
+私を普通に愛してくれる？
+
+[stage_hotel_fire_msg_j #017]
+ほらね やっぱり
+
+[stage_hotel_fire_msg_j #018]
+ジェイムス
+あの包丁 返してくれる？
+
+[stage_hotel_fire_msg_j #019]
+いや……ダメだ
+
+[stage_hotel_fire_msg_j #020]
+あなたが使うの？
+
+[stage_hotel_fire_msg_j #021]
+私は……自殺なんて……
+
+[stage_hotel_fire_msg_j #022]
+暑いな
+
+[stage_hotel_fire_msg_j #023]
+あなたにも 見えるの？

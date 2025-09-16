@@ -1,0 +1,221 @@
+[stage_hotel_1f_f_msg_j #000]
+健
+
+[stage_hotel_1f_f_msg_j #001]
+ボタンを押しても
+何の反応もない
+
+[stage_hotel_1f_f_msg_j #002]
+ただのピアノだ
+気にすることはないだろう
+
+[stage_hotel_1f_f_msg_j #003]
+[PARA][INDENT]ジェイムス・サンダーランド様
+お忘れ物のビデオテープは、１階事務室
+にてお預かりしております。
+
+[stage_hotel_1f_f_msg_j #004]
+ディスクタイプのオルゴールが
+置かれている
+
+[stage_hotel_1f_f_msg_j #005]
+オルゴールを鳴らしますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hotel_1f_f_msg_j #006]
+音楽が未完成のような
+何か物足りない感じを受ける
+
+[stage_hotel_1f_f_msg_j #007]
+長方形のくぼみがあるくぼみの前にはプレートがあり
+そこには言葉が刻まれている[INDENT]それでも彼女は不幸では
+なかったと信じたい
+
+[stage_hotel_1f_f_msg_j #008]
+長方形のくぼみがあるくぼみの前にはプレートがあり
+そこには言葉が刻まれている[INDENT]浅はかな欲にまみれて、
+小さな靴は血にそまる
+
+[stage_hotel_1f_f_msg_j #009]
+長方形のくぼみがあるくぼみの前にはプレートがあり
+そこには言葉が刻まれている[INDENT]美しさは不幸を呼び寄せ、
+幸福をつかみとる
+
+[stage_hotel_1f_f_msg_j #010]
+このホテルをまだ出て行く
+わけにはいかない
+
+[stage_hotel_1f_f_msg_j #011]
+[INDENT]私は待っているこれは……？３１２号室……
+あの時 私とメアリーが泊まった部屋だメアリー そこにいるのか？
+それとも……[ITEM_STYLE_ON]ホテルの地図（客用）[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_f_msg_j #012]
+[ITEM_STYLE_ON]ホテル３１２号室の鍵[STYLE_OFF]を手に入れたメアリーと泊まった部屋の鍵か……
+
+[stage_hotel_1f_f_msg_j #013]
+[ITEM_STYLE_ON]ホテルの地図（従業員用）[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_f_msg_j #014]
+[ITEM_STYLE_ON]ホテル階段の鍵[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_f_msg_j #015]
+[ITEM_STYLE_ON]ビデオテープ[STYLE_OFF]を手に入れた[ITEM_STYLE_ON]缶切り[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_f_msg_j #016]
+[ITEM_STYLE_ON]《白雪姫》のオルゴール[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_f_msg_j #017]
+[ITEM_STYLE_ON]《魚》の鍵[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_f_msg_j #018]
+[ITEM_STYLE_ON]《白雪姫》のオルゴール[STYLE_OFF]を置いた
+
+[stage_hotel_1f_f_msg_j #019]
+[ITEM_STYLE_ON]《人魚姫》のオルゴール[STYLE_OFF]を置いた
+
+[stage_hotel_1f_f_msg_j #020]
+[ITEM_STYLE_ON]《灰被り姫》のオルゴール[STYLE_OFF]を置いた
+
+[stage_hotel_1f_f_msg_j #021]
+[ITEM_STYLE_ON]《白雪姫》のオルゴール[STYLE_OFF]が
+置かれているオルゴールを取りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hotel_1f_f_msg_j #022]
+[ITEM_STYLE_ON]《人魚姫》のオルゴール[STYLE_OFF]が
+置かれているオルゴールを取りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hotel_1f_f_msg_j #023]
+[ITEM_STYLE_ON]《灰被り姫》のオルゴール[STYLE_OFF]が
+置かれているオルゴールを取りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hotel_1f_f_msg_j #024]
+おどろいた？
+
+[stage_hotel_1f_f_msg_j #025]
+ああ……
+
+[stage_hotel_1f_f_msg_j #026]
+もしかして
+ジェイムスも会いにきたの？
+
+[stage_hotel_1f_f_msg_j #027]
+メアリーに会えた？
+
+[stage_hotel_1f_f_msg_j #028]
+ローラは……メアリーに会いに？
+
+[stage_hotel_1f_f_msg_j #029]
+この町にいるんでしょ
+
+[stage_hotel_1f_f_msg_j #030]
+メアリーはどこにいるの？
+知ってたら教えてよ
+
+[stage_hotel_1f_f_msg_j #031]
+もう 足つかれちゃった
+
+[stage_hotel_1f_f_msg_j #032]
+メアリーに会えるのか？
+
+[stage_hotel_1f_f_msg_j #033]
+メアリー 手紙に書いてたもん
+
+[stage_hotel_1f_f_msg_j #034]
+手紙……？
+
+[stage_hotel_1f_f_msg_j #035]
+……読む？
+
+[stage_hotel_1f_f_msg_j #036]
+でも レイチェルには内緒だよ
+
+[stage_hotel_1f_f_msg_j #037]
+レイチェル？
+
+[stage_hotel_1f_f_msg_j #038]
+看護婦さん
+
+[stage_hotel_1f_f_msg_j #039]
+レイチェルのロッカーから
+取ってきたの
+
+[stage_hotel_1f_f_msg_j #040]
+レイチェルに託したこの手紙を
+あなたが手にする時には
+私はもうこの病院にはいない
+
+[stage_hotel_1f_f_msg_j #041]
+とても遠く 静かな場所に
+行ってしまったから
+
+[stage_hotel_1f_f_msg_j #042]
+別れも言わずいなくなってしまって
+ごめんなさい
+
+[stage_hotel_1f_f_msg_j #043]
+私はもう帰ってこれないけれど
+ローラ 元気でいて
+
+[stage_hotel_1f_f_msg_j #044]
+あまりシスターを困らせないように
+
+[stage_hotel_1f_f_msg_j #045]
+それとあなたはジェイムスを
+嫌っていて会おうとしなかったけど
+ぶっきらぼうで あまり笑わない
+ちょっと短気な人だけど
+本当はとても優しいから
+何かあったらジェイムスを頼りなさい
+
+[stage_hotel_1f_f_msg_j #046]
+ローラ 娘のように愛していた
+
+[stage_hotel_1f_f_msg_j #047]
+もし 病気が治るものならば
+本当の娘にしたかった
+
+[stage_hotel_1f_f_msg_j #048]
+ローラの８才の誕生日に
+メアリー
+
+[stage_hotel_1f_f_msg_j #049]
+ローラ……８才なのか？
+
+[stage_hotel_1f_f_msg_j #050]
+うん １週間前に誕生日だった
+
+[stage_hotel_1f_f_msg_j #051]
+３年前に……死んでいないのか……
+
+[stage_hotel_1f_f_msg_j #052]
+メアリーはここにいるのか？
+
+[stage_hotel_1f_f_msg_j #053]
+本当に“遠い場所”はここなのか？
+
+[stage_hotel_1f_f_msg_j #054]
+メアリー サイレントヒルのこと
+いっぱい話してくれた
+
+[stage_hotel_1f_f_msg_j #055]
+写真もいっぱい見せてくれたし
+また来たいって言ってたもん
+
+[stage_hotel_1f_f_msg_j #056]
+だから ここだよ
+
+[stage_hotel_1f_f_msg_j #057]
+もう一つの手紙
+見たらわかるかな……
+
+[stage_hotel_1f_f_msg_j #058]
+メアリーの……あれ？
+
+[stage_hotel_1f_f_msg_j #059]
+……落としちゃったのかな
+
+[stage_hotel_1f_f_msg_j #060]
+ローラ？
+
+[stage_hotel_1f_f_msg_j #061]
+探してくる！

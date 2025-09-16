@@ -1,0 +1,27 @@
+[stage_apart_e3fw_msg_j #000]
+«$00A9»
+
+[stage_apart_e3fw_msg_j #001]
+壁には無数の銃を撃った跡があるいったい何を狙って撃ったのだろうか？
+
+[stage_apart_e3fw_msg_j #002]
+空薬«$17B4»が落ちている
+
+[stage_apart_e3fw_msg_j #003]
+鉄格子の向こうに鍵が落ちている手を伸ばせば ぎりぎり届きそうだ拾いますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_apart_e3fw_msg_j #004]
+もう手を伸ばしても
+鍵を取ることはできない……しかし あの子は……？
+
+[stage_apart_e3fw_msg_j #005]
+あっ
+
+[stage_apart_e3fw_msg_j #006]
+ばーか
+
+[stage_apart_e3fw_msg_j #007]
+おい 待て！
+
+[stage_apart_e3fw_msg_j #008]
+くそっ！

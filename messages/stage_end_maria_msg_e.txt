@@ -1,0 +1,235 @@
+[stage_end_maria_msg_e #000]
+豆
+
+[stage_end_maria_msg_e #001]
+James, I've been waiting.
+
+[stage_end_maria_msg_e #002]
+Mary...
+
+[stage_end_maria_msg_e #003]
+I'm sorry I took so long.
+
+[stage_end_maria_msg_e #004]
+Didn't you want to see me?
+
+[stage_end_maria_msg_e #005]
+Yes, I wanted to see you.
+Even an illusion of you...
+
+[stage_end_maria_msg_e #006]
+That's why I came here.
+
+[stage_end_maria_msg_e #007]
+That's not true, is it?
+You killed me...
+
+[stage_end_maria_msg_e #008]
+I couldn't watch you suffer.
+
+[stage_end_maria_msg_e #009]
+Don't make excuses, James.
+
+[stage_end_maria_msg_e #010]
+I know I was a burden on you.
+
+[stage_end_maria_msg_e #011]
+You must have hated me.
+That's why you got rid of me.
+
+[stage_end_maria_msg_e #012]
+It's true...I may have had some
+of those feelings.
+
+[stage_end_maria_msg_e #013]
+It was a long three years...
+I was...tired.
+
+[stage_end_maria_msg_e #014]
+And that's why you needed
+this Maria person?
+
+[stage_end_maria_msg_e #015]
+James, do you really think I could
+ever forgive you for what you did?
+
+[stage_end_maria_msg_e #016]
+You killed Mary again?
+
+[stage_end_maria_msg_e #017]
+That wasn't Mary.
+Mary's gone.
+
+[stage_end_maria_msg_e #018]
+That was just something I...
+
+[stage_end_maria_msg_e #019]
+Maria?
+
+[stage_end_maria_msg_e #020]
+Maria.
+
+[stage_end_maria_msg_e #021]
+What, James?
+
+[stage_end_maria_msg_e #022]
+I want you...
+I want you with me...
+
+[stage_end_maria_msg_e #023]
+Are you sure?
+
+[stage_end_maria_msg_e #024]
+C'mon. Let's get out of here.
+
+[stage_end_maria_msg_e #025]
+What about Mary?
+
+[stage_end_maria_msg_e #026]
+It's okay,
+I have you.
+
+[stage_end_maria_msg_e #027]
+You'd better do something about
+that cough...
+
+[stage_end_maria_msg_e #028]
+In my restless dreams,
+I see that town.
+
+[stage_end_maria_msg_e #029]
+Silent Hill.
+
+[stage_end_maria_msg_e #030]
+You promised you'd take me
+there again someday.
+But you never did.
+
+[stage_end_maria_msg_e #031]
+Well I'm alone there now...
+
+[stage_end_maria_msg_e #032]
+In our special place...
+Waiting for you...
+
+[stage_end_maria_msg_e #033]
+Waiting for you to come to
+see me.
+
+[stage_end_maria_msg_e #034]
+But you never do.
+
+[stage_end_maria_msg_e #035]
+And so I wait, wrapped in my
+cocoon of pain and loneliness.
+
+[stage_end_maria_msg_e #036]
+I know I've done a terrible thing
+to you.  Something you'll never
+forgive me for.
+
+[stage_end_maria_msg_e #037]
+I wish I could change that,
+but I can't.
+
+[stage_end_maria_msg_e #038]
+I feel so pathetic and ugly laying
+here, waiting for you...
+
+[stage_end_maria_msg_e #039]
+Every day I stare up at the cracks
+in the ceiling and all I can think
+about is how unfair it all is...
+
+[stage_end_maria_msg_e #040]
+The doctor came today.
+He told me I could go home
+for a short stay.
+
+[stage_end_maria_msg_e #041]
+It's not that I'm getting better.
+It's just that this may be my
+last chance...
+
+[stage_end_maria_msg_e #042]
+I think you know what I mean...
+
+[stage_end_maria_msg_e #043]
+Even so, I'm glad to be coming
+home. I've missed you terribly.
+
+[stage_end_maria_msg_e #044]
+But I'm afraid James.
+I'm afraid you don't really want me
+to come home.
+
+[stage_end_maria_msg_e #045]
+Whenever you come see me,
+I can tell how hard it is on you...
+
+[stage_end_maria_msg_e #046]
+I don't know if you hate me
+or pity me...
+Or maybe I just disgust you....
+
+[stage_end_maria_msg_e #047]
+I'm sorry about that.
+
+[stage_end_maria_msg_e #048]
+When I first learned that I was
+going to die, I just didn't want
+to accept it.
+
+[stage_end_maria_msg_e #049]
+I was so angry all the time and I
+struck out at everyone I loved
+most. Especially you, James.
+
+[stage_end_maria_msg_e #050]
+That's why I understand if you
+do hate me.
+
+[stage_end_maria_msg_e #051]
+But I want you to know this,
+James.
+
+[stage_end_maria_msg_e #052]
+I'll always love you.
+
+[stage_end_maria_msg_e #053]
+Even though our life together had
+to end like this, I still wouldn't
+trade it for the world. We had
+some wonderful years together.
+
+[stage_end_maria_msg_e #054]
+Well this letter has gone on too
+long so I'll say goodbye.
+
+[stage_end_maria_msg_e #055]
+I told the nurse to give this to
+you after I'm gone.
+
+[stage_end_maria_msg_e #056]
+That means that as you read this,
+I'm already dead.
+
+[stage_end_maria_msg_e #057]
+I can't tell you to remember me,
+but I can't bear for you to
+forget me.
+
+[stage_end_maria_msg_e #058]
+These last few years since I
+became ill...I'm so sorry for
+what I did to you, did to us...
+
+[stage_end_maria_msg_e #059]
+You've given me so much and
+I haven't been able to return
+a single thing.
+
+[stage_end_maria_msg_e #060]
+That's why I want you to live
+for yourself now.
+Do what's best for you, James.

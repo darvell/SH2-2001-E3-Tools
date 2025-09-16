@@ -1,0 +1,25 @@
+[stage_society_msg_e #000]
+┿
+
+[stage_society_msg_e #001]
+There probably used to be a
+painting here.Only the explanation remains.[PARA][INDENT]Waterfront landscape[PARA][INDENT]Allen Smith (Date of birth and
+death unknown)[PARA][INDENT]A landscape painting of the area.
+Although the precise date of the
+painting is unknown, it is estimated
+to be from approximately the year
+1820.[PARA][INDENT]From the painting, you can see
+that there were far fewer buildings
+and the town was much smaller
+back then.
+
+[stage_society_msg_e #002]
+[PARA][INDENT]Waterfront landscape[PARA][INDENT]Allen Smith (Date of birth and
+death unknown)[PARA][INDENT]A landscape painting of the area.
+Although the precise date of the
+painting is unknown, it is estimated
+to be from approximately the year
+1820.[PARA][INDENT]From the painting, you can see
+that there were far fewer buildings
+and the town was much smaller
+back then.

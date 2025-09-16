@@ -1,0 +1,254 @@
+[option_msg_j #000]
+欝
+
+[option_msg_j #001]
+Exit
+
+[option_msg_j #002]
+オプションモードを終了します
+
+[option_msg_j #003]
+Brightness Level
+
+[option_msg_j #004]
+画面の明るさを調整します
+
+[option_msg_j #005]
+縦線がかすかに見えるように調整してください
+
+[option_msg_j #006]
+Ｌ[ADV:-2]ｅ[ADV:-4]ｖ[ADV:-4]ｅ[ADV:-6]ｌ[ADV:-4] [VAR:0]
+
+[option_msg_j #007]
+Button Config
+
+[option_msg_j #008]
+操作方法を変更します
+
+[option_msg_j #009]
+ＥＸ[ADV:-3]Ｉ[ADV:-3]Ｔ
+
+[option_msg_j #010]
+TYPEa@[VAR:0]
+
+[option_msg_j #011]
+ENTER
+
+[option_msg_j #012]
+CANCEL
+
+[option_msg_j #013]
+SKIP
+
+[option_msg_j #014]
+ACTION
+
+[option_msg_j #015]
+AIM
+
+[option_msg_j #016]
+LIGHT
+
+[option_msg_j #017]
+RUN
+
+[option_msg_j #018]
+VIEW
+
+[option_msg_j #019]
+STEP L
+
+[option_msg_j #020]
+STEP R
+
+[option_msg_j #021]
+PAUSE
+
+[option_msg_j #022]
+ITEM
+
+[option_msg_j #023]
+MAP
+
+[option_msg_j #024]
+OPTION
+
+[option_msg_j #025]
+Screen Position
+
+[option_msg_j #026]
+画面の表示位置を調整します
+
+[option_msg_j #027]
+X: [VAR:0]  Y:  [VAR:1]
+
+[option_msg_j #028]
+Vibration
+
+[option_msg_j #029]
+コントローラの振動設定
+
+[option_msg_j #030]
+Soft
+
+[option_msg_j #031]
+Hard
+
+[option_msg_j #032]
+Auto Load
+
+[option_msg_j #033]
+自動ロードの設定
+
+[option_msg_j #034]
+Sound
+
+[option_msg_j #035]
+サウンドの設定
+
+[option_msg_j #036]
+Stereo
+
+[option_msg_j #037]
+Monaural
+
+[option_msg_j #038]
+BGM Volume
+
+[option_msg_j #039]
+ＢＧＭのボリュームを設定します
+
+[option_msg_j #040]
+SE Volume
+
+[option_msg_j #041]
+ＳＥのボリュームを調節します
+
+[option_msg_j #042]
+Weapon Control
+
+[option_msg_j #043]
+武器の構えタイプ
+
+[option_msg_j #044]
+Press
+
+[option_msg_j #045]
+Switch
+
+[option_msg_j #046]
+Blood Color
+
+[option_msg_j #047]
+血の色
+
+[option_msg_j #048]
+Green
+
+[option_msg_j #049]
+Violet
+
+[option_msg_j #050]
+Black
+
+[option_msg_j #051]
+View Control
+
+[option_msg_j #052]
+サーチビュー操作
+
+[option_msg_j #053]
+Retreat Turn
+
+[option_msg_j #054]
+後退時の旋回
+
+[option_msg_j #055]
+Walk/Run Control
+
+[option_msg_j #056]
+歩行／走行の操作
+
+[option_msg_j #057]
+Auto Aiming
+
+[option_msg_j #058]
+武器の自動照準
+
+[option_msg_j #059]
+View Mode
+
+[option_msg_j #060]
+サーチビューボタン効果
+
+[option_msg_j #061]
+Search
+
+[option_msg_j #062]
+Self View
+
+[option_msg_j #063]
+Bullet Adjust
+
+[option_msg_j #064]
+弾薬量設定
+
+[option_msg_j #065]
+x [VAR:0]
+
+[option_msg_j #066]
+On
+
+[option_msg_j #067]
+Off
+
+[option_msg_j #068]
+Normal
+
+[option_msg_j #069]
+Reverse
+
+[option_msg_j #070]
+ＯＰＴ[ADV:-3]Ｉ[ADV:-3]ＯＮＳ
+
+[option_msg_j #071]
+ＥＸＴＲＡ ＯＰＴ[ADV:-3]Ｉ[ADV:-3]ＯＮＳ
+
+[option_msg_j #072]
+Subtitles
+
+[option_msg_j #073]
+有音声時の字幕表示
+
+[option_msg_j #074]
+Language
+
+[option_msg_j #075]
+ゲーム中に表示される言語を選択する
+
+[option_msg_j #076]
+Japanese
+
+[option_msg_j #077]
+English
+
+[option_msg_j #078]
+German
+
+[option_msg_j #079]
+French
+
+[option_msg_j #080]
+Italian
+
+[option_msg_j #081]
+Spanish
+
+[option_msg_j #082]
+Control Type
+
+[option_msg_j #083]
+3D Type
+
+[option_msg_j #084]
+2D Type

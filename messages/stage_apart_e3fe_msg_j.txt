@@ -1,0 +1,114 @@
+[stage_apart_e3fe_msg_j #000]
+ヘ
+
+[stage_apart_e3fe_msg_j #001]
+おれじゃない
+違うんだ
+
+[stage_apart_e3fe_msg_j #002]
+何が？
+
+[stage_apart_e3fe_msg_j #003]
+だから……その……
+おれは何もしてないんだ
+
+[stage_apart_e3fe_msg_j #004]
+あれは最初からあって……
+おれはただ ただ……
+
+[stage_apart_e3fe_msg_j #005]
+私はジェイムス
+ジェイムス・サンダーランドだ
+
+[stage_apart_e3fe_msg_j #006]
+えと……エディー
+
+[stage_apart_e3fe_msg_j #007]
+エディー
+あのキッチンの死体は……
+
+[stage_apart_e3fe_msg_j #008]
+何もやってないんだ
+おれは人殺しなんてしない
+
+[stage_apart_e3fe_msg_j #009]
+怪物や あの赤い三角頭の
+仲間じゃないんだな？
+
+[stage_apart_e3fe_msg_j #010]
+赤い三角？
+知らない そんなの
+
+[stage_apart_e3fe_msg_j #011]
+本当だよ
+
+[stage_apart_e3fe_msg_j #012]
+怪物かな……
+変な生きものは見たんだ
+
+[stage_apart_e3fe_msg_j #013]
+怖くて……このアパートの中に
+逃げこんだんだけど……
+
+[stage_apart_e3fe_msg_j #014]
+このボロの中も安全ではない
+……みたいだな
+
+[stage_apart_e3fe_msg_j #015]
+いったい何が起きたんだ？
+
+[stage_apart_e3fe_msg_j #016]
+え？ おれは知らない
+
+[stage_apart_e3fe_msg_j #017]
+この町の人間じゃないんだ
+だから……
+
+[stage_apart_e3fe_msg_j #018]
+エディーもか……
+何か用があって ここに？
+
+[stage_apart_e3fe_msg_j #019]
+えと まあ……うん
+
+[stage_apart_e3fe_msg_j #020]
+急ぎの用じゃないなら
+
+[stage_apart_e3fe_msg_j #021]
+さっさとここから逃げた方が
+いいんだろうな…
+
+[stage_apart_e3fe_msg_j #022]
+そうだね ジェイムスは？
+
+[stage_apart_e3fe_msg_j #023]
+私は用を済ませてからにする
+
+[stage_apart_e3fe_msg_j #024]
+エディー 気をつけてな
+
+[stage_apart_e3fe_msg_j #025]
+ジェイムス！
+
+[stage_apart_e3fe_msg_j #026]
+いや……あの……
+ジェイムスも気をつけて
+
+[stage_apart_e3fe_msg_j #027]
+エディー 大丈夫か？
+
+[stage_apart_e3fe_msg_j #028]
+うん たぶん……
+
+[stage_apart_e3fe_msg_j #029]
+まだ いたのか？
+
+[stage_apart_e3fe_msg_j #030]
+気持ち悪いんだ……
+でも すぐに治ると思う
+
+[stage_apart_e3fe_msg_j #031]
+治ったら この町を出た方が……
+
+[stage_apart_e3fe_msg_j #032]
+うん わかってるけど……

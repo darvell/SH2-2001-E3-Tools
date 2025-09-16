@@ -1,0 +1,116 @@
+[stage_hospital_3f_f_msg_j #000]
+─
+
+[stage_hospital_3f_f_msg_j #001]
+壁に何か書いてある
+
+[stage_hospital_3f_f_msg_j #002]
+[TITLE][INDENT]«$F900»ぐるぐるのばんごう
+わすれれしまう
+だからここにかいとく
+ぼくのかくされた
+もひとつのなまえだ
+
+[stage_hospital_3f_f_msg_j #003]
+[INDENT]ジョセフが落ち着いているようだったら
+牢から出しても良い
+
+[stage_hospital_3f_f_msg_j #004]
+いくつもの鍵がかかった箱がある全部で[VAR:0]つの鍵がかかっている
+
+[stage_hospital_3f_f_msg_j #005]
+全部で[VAR:0]つの鍵がかかっている
+
+[stage_hospital_3f_f_msg_j #006]
+箱の中には何も入っていないいや違う
+髪の毛が数本入っている
+
+[stage_hospital_3f_f_msg_j #007]
+箱の中にはもう何もない
+
+[stage_hospital_3f_f_msg_j #008]
+[PARA][INDENT]るーいぜ
+まもらねばなるない
+これはぼくのしめいだらか
+
+[stage_hospital_3f_f_msg_j #009]
+排水管の途中に
+何か引っかかっている穴は小さく手を入れて
+取ることはできない何か細長い引っ張り出すような
+道具があれば……
+
+[stage_hospital_3f_f_msg_j #010]
+穴の中には何もない
+
+[stage_hospital_3f_f_msg_j #011]
+取っ手をひねっても
+水は出てこない
+
+[stage_hospital_3f_f_msg_j #012]
+このままでは
+引っかけることができない
+
+[stage_hospital_3f_f_msg_j #013]
+これだけでは長さが足りない
+
+[stage_hospital_3f_f_msg_j #014]
+エレベーターの呼び出しボタンの
+位置にフタがついている鍵がかかっていて
+開けることができない
+
+[stage_hospital_3f_f_msg_j #015]
+[ITEM_STYLE_ON]髪の毛[STYLE_OFF]を手に入れた
+
+[stage_hospital_3f_f_msg_j #016]
+[ITEM_STYLE_ON]エレベーターの鍵[STYLE_OFF]を手に入れた
+
+[stage_hospital_3f_f_msg_j #017]
+[ITEM_STYLE_ON]屋上の鍵[STYLE_OFF]を手に入れた
+
+[stage_hospital_3f_f_msg_j #018]
+[ITEM_STYLE_ON]エレベーターの鍵[STYLE_OFF]を使った
+
+[stage_hospital_3f_f_msg_j #019]
+[ITEM_STYLE_ON]《紫牡牛》の鍵[STYLE_OFF]を使った
+
+[stage_hospital_3f_f_msg_j #020]
+[ITEM_STYLE_ON]《ラピスの眼》の鍵[STYLE_OFF]を使った
+
+[stage_hospital_3f_f_msg_j #021]
+ボタンを押してもエレベーターの反応はない
+
+[stage_hospital_3f_f_msg_j #022]
+ちょっと待って
+ジェイムス
+
+[stage_hospital_3f_f_msg_j #023]
+何となく 疲れちゃって……
+
+[stage_hospital_3f_f_msg_j #024]
+たぶん 二日酔いのせいだけどね
+
+[stage_hospital_3f_f_msg_j #025]
+少し休んでいればいい
+
+[stage_hospital_3f_f_msg_j #026]
+広いベッドだね
+
+[stage_hospital_3f_f_msg_j #027]
+私はあの子を……
+ローラを探しにいく
+
+[stage_hospital_3f_f_msg_j #028]
+すぐ見つけて
+戻ってくるよ
+
+[stage_hospital_3f_f_msg_j #029]
+すぐに良くなるから……
+ローラはいた？
+
+[stage_hospital_3f_f_msg_j #030]
+ねえ ジェイムス
+もし……
+
+[stage_hospital_3f_f_msg_j #031]
+もしメアリーが見つからなかったら
+どうする？

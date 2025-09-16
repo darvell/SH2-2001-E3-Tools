@@ -1,0 +1,40 @@
+[stage_hospital_2f_b_msg_e #000]
+そ
+
+[stage_hospital_2f_b_msg_e #001]
+There's something that looks like
+a refrigerator.Will you open it?[CHOICE]Yes.[CHOICE]No.
+
+[stage_hospital_2f_b_msg_e #002]
+There's nothing in the refrigerator
+anymore. A hideous smell is
+coming from inside.
+
+[stage_hospital_2f_b_msg_e #003]
+It's no good. The door is too
+heavy to open by myself.
+
+[stage_hospital_2f_b_msg_e #004]
+You can't open it?
+
+[stage_hospital_2f_b_msg_e #005]
+Yeah.....
+Maria, gimme a hand here.
+
+[stage_hospital_2f_b_msg_e #006]
+Come on...
+
+[stage_hospital_2f_b_msg_e #007]
+You're supposed to be the big
+man around here...
+
+[stage_hospital_2f_b_msg_e #008]
+How's a little girl like me
+supposed to help?
+
+[stage_hospital_2f_b_msg_e #009]
+What's this?
+Not very cute, is it?
+
+[stage_hospital_2f_b_msg_e #010]
+Here James, you take it.

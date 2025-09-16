@@ -1,0 +1,72 @@
+[stage_end_rebirth_msg_j #000]
+※
+
+[stage_end_rebirth_msg_j #001]
+ジェイムス
+
+[stage_end_rebirth_msg_j #002]
+マリア
+
+[stage_end_rebirth_msg_j #003]
+やっぱり君では
+ダメなんだ……
+
+[stage_end_rebirth_msg_j #004]
+何で！？
+あなたが望んだんじゃない
+
+[stage_end_rebirth_msg_j #005]
+メアリーは死んだのよ
+メアリーは返ってこない
+
+[stage_end_rebirth_msg_j #006]
+私だったら
+ずっと一緒にいられる
+
+[stage_end_rebirth_msg_j #007]
+あなたを傷つけもしない
+
+[stage_end_rebirth_msg_j #008]
+なのに 何がいけないのよ！
+
+[stage_end_rebirth_msg_j #009]
+だから メアリーじゃない
+
+[stage_end_rebirth_msg_j #010]
+メアリーがいないと
+私は……
+
+[stage_end_rebirth_msg_j #011]
+ジェイムス
+
+[stage_end_rebirth_msg_j #012]
+ふざけないで
+冗談でしょ？
+
+[stage_end_rebirth_msg_j #013]
+メアリー
+
+[stage_end_rebirth_msg_j #014]
+安らかな眠りから
+覚ますのを許して欲しい
+
+[stage_end_rebirth_msg_j #015]
+メアリーがいないと
+寂しくてたまらない
+
+[stage_end_rebirth_msg_j #016]
+私には……君が必要なんだ
+
+[stage_end_rebirth_msg_j #017]
+この町はサイレントヒル
+
+[stage_end_rebirth_msg_j #018]
+古から伝わる神たちと
+それをあがめる人々がいた
+
+[stage_end_rebirth_msg_j #019]
+彼らは 力を持っていた
+非現実的な……
+
+[stage_end_rebirth_msg_j #020]
+死をも否定する力

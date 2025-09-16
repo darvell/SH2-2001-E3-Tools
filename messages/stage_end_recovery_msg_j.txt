@@ -1,0 +1,242 @@
+[stage_end_recovery_msg_j #000]
+胸
+
+[stage_end_recovery_msg_j #001]
+メアリー！
+
+[stage_end_recovery_msg_j #002]
+何度も何度も
+まちがえないで！
+
+[stage_end_recovery_msg_j #003]
+メアリーはあなたが
+殺したのよ
+
+[stage_end_recovery_msg_j #004]
+マリアか……？
+
+[stage_end_recovery_msg_j #005]
+そうか……
+でも もういいんだ
+
+[stage_end_recovery_msg_j #006]
+どうして！？
+冗談言わないで
+
+[stage_end_recovery_msg_j #007]
+私なら……ずっと一緒に
+いてあげられるのよ？
+
+[stage_end_recovery_msg_j #008]
+あなたを ののしりもしないし
+重荷にもならない
+
+[stage_end_recovery_msg_j #009]
+ジェイムスが
+望んだ通りじゃない
+
+[stage_end_recovery_msg_j #010]
+私はメアリーとは違う……
+なのに また見捨てるの？
+
+[stage_end_recovery_msg_j #011]
+全部 思い出したんだ
+
+[stage_end_recovery_msg_j #012]
+悪い夢は……終わらせないと
+
+[stage_end_recovery_msg_j #013]
+そんなの……許さない！
+
+[stage_end_recovery_msg_j #014]
+ジェイムス……
+あなたも 死ぬべきだわ
+
+[stage_end_recovery_msg_j #015]
+メアリー……
+
+[stage_end_recovery_msg_j #016]
+ジェイムス
+
+[stage_end_recovery_msg_j #017]
+すまない……
+
+[stage_end_recovery_msg_j #018]
+“死にたい”
+私はそう言ったわ
+
+[stage_end_recovery_msg_j #019]
+楽にして欲しかったの
+
+[stage_end_recovery_msg_j #020]
+私が君の苦しむ姿を
+見ていられなかっただけだ
+
+[stage_end_recovery_msg_j #021]
+いや 違う！
+嘘だ 言い訳だ
+
+[stage_end_recovery_msg_j #022]
+“死にたくない”
+君はそうも言っていたのに
+
+[stage_end_recovery_msg_j #023]
+本当は憎かったんだ
+ジャマだった
+
+[stage_end_recovery_msg_j #024]
+いなくなればいいと……
+
+[stage_end_recovery_msg_j #025]
+だったらなぜ あなたは私を
+殺したことでそんなに苦しむの？
+
+[stage_end_recovery_msg_j #026]
+メアリー……
+
+[stage_end_recovery_msg_j #027]
+ねえ ジェイムス
+
+[stage_end_recovery_msg_j #028]
+最後に一つだけ
+わがまま 言っていい？
+
+[stage_end_recovery_msg_j #029]
+死なないで
+
+[stage_end_recovery_msg_j #030]
+あいまいな眠りの中で
+夢見るのはあの町
+
+[stage_end_recovery_msg_j #031]
+サイレントヒル
+
+[stage_end_recovery_msg_j #032]
+いつかまた 二人で行こうと
+約束しておきながら
+私のせいでかなわなかった
+
+[stage_end_recovery_msg_j #033]
+私は一人でそこにいる
+
+[stage_end_recovery_msg_j #034]
+あの思い出の場所で
+あなたを待っている
+
+[stage_end_recovery_msg_j #035]
+いつかあなたが来てくれるのを
+待っている
+
+[stage_end_recovery_msg_j #036]
+だけど あなたは来てくれない
+
+[stage_end_recovery_msg_j #037]
+寂しさと哀しみの中で
+いつまでも待ち続ける
+
+[stage_end_recovery_msg_j #038]
+私の許されない罪
+あなたを傷つけてしまった私の罰
+
+[stage_end_recovery_msg_j #039]
+だけど現実も変わらない
+
+[stage_end_recovery_msg_j #040]
+私はいつもあなたを待っている
+会いに来てくれることを祈っている
+
+[stage_end_recovery_msg_j #041]
+ベッドに横たわり
+変わらない天井を眺めながら
+いつもそんなことを思っている
+
+[stage_end_recovery_msg_j #042]
+今朝 先生がやってきて
+家に帰ることを許してくれた
+
+[stage_end_recovery_msg_j #043]
+今は少し落ち着いているけれど
+良くなったわけではない
+
+[stage_end_recovery_msg_j #044]
+つまり そういうこと
+
+[stage_end_recovery_msg_j #045]
+それでも家に帰れることは
+素直に嬉しい
+それは変わらない
+
+[stage_end_recovery_msg_j #046]
+でも 私が家に帰ることを
+あなたは喜んでくれるのだろうか？
+
+[stage_end_recovery_msg_j #047]
+病室に来るあなたは
+いつもどこか苛ついている
+
+[stage_end_recovery_msg_j #048]
+私が嫌いなのだろうか
+私が憎いのだろうか
+私を疎ましいのだろうか
+
+[stage_end_recovery_msg_j #049]
+それも仕方ない
+
+[stage_end_recovery_msg_j #050]
+自分の未来がないと知ったとき
+死にたくない 生きたいとあがいた
+
+[stage_end_recovery_msg_j #051]
+どうして死ななくちゃ
+いけないのかと泣き叫び
+自分の焦りのままに
+あなたを傷つけた
+
+[stage_end_recovery_msg_j #052]
+だから 私を嫌い憎み疎んでも
+当たり前だと思う
+
+[stage_end_recovery_msg_j #053]
+それでも私は最期だから
+ここに書き留めておきたい
+
+[stage_end_recovery_msg_j #054]
+私はあなたを愛していた
+
+[stage_end_recovery_msg_j #055]
+私がこんなにもなりながらも
+何年も側にいてくれたこと
+本当に嬉しかった
+
+[stage_end_recovery_msg_j #056]
+ただ思いつくままに
+言葉にするせいで
+とりとめのない手紙に
+なってしまっていると思う
+
+[stage_end_recovery_msg_j #057]
+私が死んだらこの手紙をあなたに
+渡してくれるように頼んでおいた
+
+[stage_end_recovery_msg_j #058]
+だから あなたがこの手紙を
+読むときには もう私はいない
+
+[stage_end_recovery_msg_j #059]
+忘れてとは言わない
+忘れないでとも言えない
+
+[stage_end_recovery_msg_j #060]
+私が倒れ そして死ぬまでの
+この数年間
+あなたに暹をはめてしまったことが
+私はとても哀しかった
+
+[stage_end_recovery_msg_j #061]
+あなたには たくさんのものを
+もらっておきながら
+何一つ返すことができなかった
+
+[stage_end_recovery_msg_j #062]
+だからもう あなたはあなたの
+生きたいように生きて欲しい

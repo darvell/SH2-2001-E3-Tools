@@ -1,0 +1,32 @@
+[stage_society_msg_j #000]
+２
+
+[stage_society_msg_j #001]
+以前はここに絵が
+かけられていたのだろう説明文だけが残っている[PARA][INDENT] 「水辺の風景」[PARA][INDENT] アレン・スミス（生没年不明）[PARA][INDENT] この近辺の昔の風景である。
+描かれた内容から１８２０年頃の
+制作と推測される。[PARA][INDENT] この頃は今に比べて人が少なく、
+建物も数えるほどしかない。
+
+[stage_society_msg_j #002]
+[PARA][INDENT] 「水辺の風景」[PARA][INDENT] アレン・スミス（生没年不明）[PARA][INDENT] この近辺の昔の風景である。
+描かれた内容から１８２０年頃の
+制作と推測される。[PARA][INDENT] この頃は今に比べて人が少なく、
+建物も数えるほどしかない。
+
+[stage_society_msg_j #003]
+あいつだ……この絵にはタイトルも説明文もない
+
+[stage_society_msg_j #004]
+この写真に特に気になるところはない
+
+[stage_society_msg_j #005]
+ケースの中に気になるような
+ものは何もない
+
+[stage_society_msg_j #006]
+古い写真が並んでいる
+この町の昔の写真だ
+
+[stage_society_msg_j #007]
+役に立ちそうなことは書いていない

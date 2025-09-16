@@ -1,0 +1,147 @@
+[stage_forest_msg_j #000]
+λ
+
+[stage_forest_msg_j #001]
+ただの墓石だ
+私には関係のない
+
+[stage_forest_msg_j #002]
+ここはサイレントヒルの住民の
+墓所なのだろう
+
+[stage_forest_msg_j #003]
+静かだ
+私たちの他に生き物の気配はない
+
+[stage_forest_msg_j #004]
+失礼
+
+[stage_forest_msg_j #005]
+何でもないの
+ごめんなさい
+
+[stage_forest_msg_j #006]
+ただ立っていただけで……
+
+[stage_forest_msg_j #007]
+いや……
+驚かせるつもりはなかった
+
+[stage_forest_msg_j #008]
+すまない
+
+[stage_forest_msg_j #009]
+道を聞きたかったんだ
+
+[stage_forest_msg_j #010]
+道？
+
+[stage_forest_msg_j #011]
+道？
+
+[stage_forest_msg_j #012]
+サイレントヒルには
+このまま行けばいいのか？
+
+[stage_forest_msg_j #013]
+え？ ええ
+
+[stage_forest_msg_j #014]
+霧が出ているけど
+道 一本しかないから
+
+[stage_forest_msg_j #015]
+たぶん迷わないと思う
+
+[stage_forest_msg_j #016]
+ありがとう
+
+[stage_forest_msg_j #017]
+でも……
+
+[stage_forest_msg_j #018]
+何か？
+
+[stage_forest_msg_j #019]
+行かない方がいいと思う
+
+[stage_forest_msg_j #020]
+あの…… だから……
+町が変になっているの
+
+[stage_forest_msg_j #021]
+何て言ったらいいのか……
+うまく説明できないんだけど
+
+[stage_forest_msg_j #022]
+危険なのか……？
+
+[stage_forest_msg_j #023]
+たぶん……
+霧だけじゃなくて……その……
+
+[stage_forest_msg_j #024]
+わかった 気をつけるよ
+
+[stage_forest_msg_j #025]
+私 嘘ついてないわ
+
+[stage_forest_msg_j #026]
+信じてないわけじゃない
+
+[stage_forest_msg_j #027]
+ただ……どっちでもいいんだ
+嘘でも本当でも
+
+[stage_forest_msg_j #028]
+私はあの町に行く
+
+[stage_forest_msg_j #029]
+何で？
+
+[stage_forest_msg_j #030]
+人探し……だな
+
+[stage_forest_msg_j #031]
+誰？
+
+[stage_forest_msg_j #032]
+……大切な人だ
+
+[stage_forest_msg_j #033]
+また会えるなら
+何があっても会いに行く……
+
+[stage_forest_msg_j #034]
+私もママ……母を探しに来たの
+まだ見つけられないけど
+
+[stage_forest_msg_j #035]
+もう何年も会ってない……
+
+[stage_forest_msg_j #036]
+この場所にいると思っていた
+父と兄も見当たらないし……
+
+[stage_forest_msg_j #037]
+ごめんなさい
+あなたには関係ないことなのに
+
+[stage_forest_msg_j #038]
+いや 見つかるといいな
+
+[stage_forest_msg_j #039]
+あなたも
+
+[stage_forest_msg_j #040]
+何？
+
+[stage_forest_msg_j #041]
+いや別に……
+ここは静かだな
+
+[stage_forest_msg_j #042]
+ええ……
+
+[stage_forest_msg_j #043]
+探しに行かないの……？

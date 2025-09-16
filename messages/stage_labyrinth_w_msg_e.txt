@@ -1,0 +1,126 @@
+[stage_labyrinth_w_msg_e #000]
+玩
+
+[stage_labyrinth_w_msg_e #001]
+I'm pressing the buttons but the
+elevator doesn't move.
+
+[stage_labyrinth_w_msg_e #002]
+What could this be used for...
+I don't want to even think
+about it...
+
+[stage_labyrinth_w_msg_e #003]
+The wire stretched across the
+front of the door is preventing
+it from being opened.
+
+[stage_labyrinth_w_msg_e #004]
+You're alive!
+
+[stage_labyrinth_w_msg_e #005]
+Maria...!
+I thought that thing killed you...!
+
+[stage_labyrinth_w_msg_e #006]
+Are you hurt bad?
+
+[stage_labyrinth_w_msg_e #007]
+Not at all, silly.
+
+[stage_labyrinth_w_msg_e #008]
+...Maria?
+
+[stage_labyrinth_w_msg_e #009]
+That thing...it stabbed you.
+There was blood everywhere.
+
+[stage_labyrinth_w_msg_e #010]
+Stabbed me?
+What do you mean?
+
+[stage_labyrinth_w_msg_e #011]
+It chased us to the elevator.
+And then...
+
+[stage_labyrinth_w_msg_e #012]
+James, what are you talking about?
+
+[stage_labyrinth_w_msg_e #013]
+Just before!
+Don't you remember?
+
+[stage_labyrinth_w_msg_e #014]
+James honey...
+Did something happen to you?
+
+[stage_labyrinth_w_msg_e #015]
+After we got separated in that
+long hallway?
+
+[stage_labyrinth_w_msg_e #016]
+Are you confusing me with
+someone else?
+
+[stage_labyrinth_w_msg_e #017]
+You were always so forgetful...
+
+[stage_labyrinth_w_msg_e #018]
+Remember that time in the hotel...
+
+[stage_labyrinth_w_msg_e #019]
+Maria....?
+
+[stage_labyrinth_w_msg_e #020]
+You said you took everything...
+
+[stage_labyrinth_w_msg_e #021]
+But you forgot that videotape
+we made.
+
+[stage_labyrinth_w_msg_e #022]
+I wonder if it's still there...
+
+[stage_labyrinth_w_msg_e #023]
+How do you know about that!
+
+[stage_labyrinth_w_msg_e #024]
+Aren't you Maria?
+
+[stage_labyrinth_w_msg_e #025]
+I'm not your Mary...
+
+[stage_labyrinth_w_msg_e #026]
+So you're Maria?
+
+[stage_labyrinth_w_msg_e #027]
+I am...If you want me to be.
+
+[stage_labyrinth_w_msg_e #028]
+All I want from you is an answer!
+
+[stage_labyrinth_w_msg_e #029]
+It doesn't matter who I am...
+
+[stage_labyrinth_w_msg_e #030]
+I'm here for you, James.
+
+[stage_labyrinth_w_msg_e #031]
+See? I'm real.
+Don't you want to touch me?
+
+[stage_labyrinth_w_msg_e #032]
+I don't know....
+
+[stage_labyrinth_w_msg_e #033]
+Come and get me.
+
+[stage_labyrinth_w_msg_e #034]
+I can't do anything through
+these bars.
+
+[stage_labyrinth_w_msg_e #035]
+Okay...Stay right there.
+
+[stage_labyrinth_w_msg_e #036]
+I'll be there soon...

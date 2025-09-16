@@ -1,0 +1,99 @@
+[stage_tgs_trial_msg_j #000]
+Ω
+
+[stage_tgs_trial_msg_j #001]
+何か書いてある
+
+[stage_tgs_trial_msg_j #002]
+[PARA][INDENT]ジョセフから鍵を預かった。
+おそらくあの箱の鍵だろう。
+
+[stage_tgs_trial_msg_j #003]
+白衣がかかっている
+特に気になることはない
+
+[stage_tgs_trial_msg_j #004]
+壁に何か書いてある
+
+[stage_tgs_trial_msg_j #005]
+[TITLE][INDENT]«$F900»ぐるぐるのばんごう
+わすれれしまう
+だからここにかいとく
+ぼくのかくされた
+もひとつのなまえだ
+
+[stage_tgs_trial_msg_j #006]
+いくつもの鍵がかかった箱がある全部で[VAR:0]つの鍵がかかっている
+
+[stage_tgs_trial_msg_j #007]
+全部で[VAR:0]つの鍵がかかっている
+
+[stage_tgs_trial_msg_j #008]
+箱の中には何も入っていないいや違う
+髪の毛が数本入っている
+
+[stage_tgs_trial_msg_j #009]
+箱の中にはもう何もない
+
+[stage_tgs_trial_msg_j #010]
+[PARA][INDENT]るーいぜ
+まもらねばなるない
+これはぼくのしめいだらか
+
+[stage_tgs_trial_msg_j #011]
+鍵のかかった箱がある
+
+[stage_tgs_trial_msg_j #012]
+排水管の途中に
+何か引っかかっている穴は小さく手を入れて
+取ることはできない何か細長い引っ張り出すような
+道具があれば……
+
+[stage_tgs_trial_msg_j #013]
+穴の中には何もない
+
+[stage_tgs_trial_msg_j #014]
+取っ手をひねっても
+水は出てこない
+
+[stage_tgs_trial_msg_j #015]
+このままでは
+引っかけることができない
+
+[stage_tgs_trial_msg_j #016]
+これだけでは長さが足りない
+
+[stage_tgs_trial_msg_j #017]
+エレベーターの呼び出しボタンの
+位置にフタがついている鍵がかかっていて
+開けることができない
+
+[stage_tgs_trial_msg_j #018]
+ボタンを押してもエレベーターの反応はない
+
+[stage_tgs_trial_msg_j #019]
+ロッカーは開かない
+
+[stage_tgs_trial_msg_j #020]
+この先には行けそうにない
+
+[stage_tgs_trial_msg_j #021]
+特に何もない
+
+[stage_tgs_trial_msg_j #022]
+役に立つものはなさそうだ
+
+[stage_tgs_trial_msg_j #023]
+[ITEM_STYLE_ON]《紫牡牛》の鍵[STYLE_OFF]を手に入れた
+
+[stage_tgs_trial_msg_j #024]
+[ITEM_STYLE_ON]《紫牡牛》の鍵[STYLE_OFF]を使った
+
+[stage_tgs_trial_msg_j #025]
+[ITEM_STYLE_ON]髪の毛[STYLE_OFF]を手に入れた
+
+[stage_tgs_trial_msg_j #026]
+[ITEM_STYLE_ON]曲がった針[STYLE_OFF]を手に入れた
+
+[stage_tgs_trial_msg_j #027]
+[ITEM_STYLE_ON]エレベーターの鍵[STYLE_OFF]を手に入れた

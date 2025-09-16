@@ -1,0 +1,128 @@
+[stage_labyrinth_w_msg_j #000]
+π
+
+[stage_labyrinth_w_msg_j #001]
+ボタンを押してもエレベーターの反応はない
+
+[stage_labyrinth_w_msg_j #002]
+何に使うものだろうか……
+あまり考えたくはない……
+
+[stage_labyrinth_w_msg_j #003]
+扉の前に張られたワイヤーが邪魔して
+扉を開けることはできない
+
+[stage_labyrinth_w_msg_j #004]
+無事だったのか……
+
+[stage_labyrinth_w_msg_j #005]
+マリア あいつに……
+殺されたと思っていた
+
+[stage_labyrinth_w_msg_j #006]
+ケガは大丈夫か？
+
+[stage_labyrinth_w_msg_j #007]
+逃げ足早いから
+一つもないわ
+
+[stage_labyrinth_w_msg_j #008]
+……マリア？
+
+[stage_labyrinth_w_msg_j #009]
+さっきあいつに
+やられた傷はどうしたんだ？
+
+[stage_labyrinth_w_msg_j #010]
+やられた傷？
+ジェイムス 何のこと？
+
+[stage_labyrinth_w_msg_j #011]
+エレベーターのところで
+追いつめられて……
+
+[stage_labyrinth_w_msg_j #012]
+何の話をしているの？
+
+[stage_labyrinth_w_msg_j #013]
+さっきのことだぞ
+忘れたのか？
+
+[stage_labyrinth_w_msg_j #014]
+あの長い廊下で
+あなたと はぐれてから
+
+[stage_labyrinth_w_msg_j #015]
+何かあったの？
+
+[stage_labyrinth_w_msg_j #016]
+他の人とまちがってない？
+
+[stage_labyrinth_w_msg_j #017]
+ほら あなたって昔っから
+そそっかしいところあるから
+
+[stage_labyrinth_w_msg_j #018]
+覚えてる？
+あの時の……
+
+[stage_labyrinth_w_msg_j #019]
+マリア 何言っているんだ？
+
+[stage_labyrinth_w_msg_j #020]
+だからホテルでの忘れ物よ
+
+[stage_labyrinth_w_msg_j #021]
+ジェイムス 忘れ物なんかない
+絶対に大丈夫って言ったくせに
+
+[stage_labyrinth_w_msg_j #022]
+残っているといいけど
+あのビデオテープ
+
+[stage_labyrinth_w_msg_j #023]
+何で知っている！
+
+[stage_labyrinth_w_msg_j #024]
+マリアじゃないのか？
+
+[stage_labyrinth_w_msg_j #025]
+私は本当のメアリーじゃないわ
+
+[stage_labyrinth_w_msg_j #026]
+だからマリアなんだろう？
+
+[stage_labyrinth_w_msg_j #027]
+あなたが望むなら
+そうなのかもね
+
+[stage_labyrinth_w_msg_j #028]
+そんなことを
+聞きたいんじゃない
+
+[stage_labyrinth_w_msg_j #029]
+もういいじゃない
+私は私で
+
+[stage_labyrinth_w_msg_j #030]
+ここにいるんだから
+
+[stage_labyrinth_w_msg_j #031]
+ほら触れてみなさいよ
+生きてるし 本物よ
+
+[stage_labyrinth_w_msg_j #032]
+わかった
+
+[stage_labyrinth_w_msg_j #033]
+ねえ 迎えに来てよ
+
+[stage_labyrinth_w_msg_j #034]
+鉄格子ごしじゃ
+何もできない
+
+[stage_labyrinth_w_msg_j #035]
+ああ……待っていてくれ
+
+[stage_labyrinth_w_msg_j #036]
+すぐに行く……

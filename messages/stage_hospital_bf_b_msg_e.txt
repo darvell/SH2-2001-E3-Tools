@@ -1,0 +1,260 @@
+[stage_hospital_bf_b_msg_e #000]
+嚢
+
+[stage_hospital_bf_b_msg_e #001]
+There are lots of different things
+stuffed into the shelf.But there's nothing that looks
+useful.
+
+[stage_hospital_bf_b_msg_e #002]
+The shelf is empty.How come only this shelf is
+empty?
+
+[stage_hospital_bf_b_msg_e #003]
+Will you push the shelf?[CHOICE]Yes.[CHOICE]No.
+
+[stage_hospital_bf_b_msg_e #004]
+[PARA][INDENT]I took the direckters's key - the
+one to the mooseum. I hid it
+behind the preying woman when
+I went out for the day trip. I
+picked it up but I did not steal
+it. I'm not a krimminal.
+
+[stage_hospital_bf_b_msg_e #005]
+James!
+
+[stage_hospital_bf_b_msg_e #006]
+Mary!
+
+[stage_hospital_bf_b_msg_e #007]
+Oh Maria it's you...
+I thought you were....
+
+[stage_hospital_bf_b_msg_e #008]
+Sorry...
+
+[stage_hospital_bf_b_msg_e #009]
+Anyway, I'm glad you're alive...
+
+[stage_hospital_bf_b_msg_e #010]
+Anyway!?
+
+[stage_hospital_bf_b_msg_e #011]
+What do you mean Anyway!?
+
+[stage_hospital_bf_b_msg_e #012]
+You don't sound very happy
+to see me.
+
+[stage_hospital_bf_b_msg_e #013]
+I was almost killed back there!
+
+[stage_hospital_bf_b_msg_e #014]
+Why didn't you try to save me?
+
+[stage_hospital_bf_b_msg_e #015]
+All you care about is that dead
+wife of yours!
+
+[stage_hospital_bf_b_msg_e #016]
+I've never been so scared in my
+whole life!
+
+[stage_hospital_bf_b_msg_e #017]
+You couldn't care less about me,
+could you?
+
+[stage_hospital_bf_b_msg_e #018]
+No, I just...
+
+[stage_hospital_bf_b_msg_e #019]
+Than stay with me!
+
+[stage_hospital_bf_b_msg_e #020]
+Don't ever leave me alone!
+
+[stage_hospital_bf_b_msg_e #021]
+You're supposed to take care
+of me!
+
+[stage_hospital_bf_b_msg_e #022]
+So what about Laura?
+Did you find her?
+
+[stage_hospital_bf_b_msg_e #023]
+Yeah, but she ran away.
+
+[stage_hospital_bf_b_msg_e #024]
+We've got to find her!
+
+[stage_hospital_bf_b_msg_e #025]
+You really seem to care about her.
+Do you know her?
+
+[stage_hospital_bf_b_msg_e #026]
+I never met her before.
+
+[stage_hospital_bf_b_msg_e #027]
+I just feel sorry for her.
+She's all alone...
+
+[stage_hospital_bf_b_msg_e #028]
+And for some reason...
+
+[stage_hospital_bf_b_msg_e #029]
+I feel like it's up to me to
+protect her.
+
+[stage_hospital_bf_b_msg_e #030]
+Hi there everybody, thanks for
+tuning in.
+
+[stage_hospital_bf_b_msg_e #031]
+Welcome to another exciting
+addition of Trick or Treat!
+
+[stage_hospital_bf_b_msg_e #032]
+Here you either answer the
+questions correctly and win
+a great prize,
+
+[stage_hospital_bf_b_msg_e #033]
+or fail to answer correctly and
+receive the punishement.
+
+[stage_hospital_bf_b_msg_e #034]
+It all depends on you.
+
+[stage_hospital_bf_b_msg_e #035]
+And our lucky, or should I say
+unlucky, challenger today is
+James!
+
+[stage_hospital_bf_b_msg_e #036]
+James Sunderland!
+
+[stage_hospital_bf_b_msg_e #037]
+Are you ready to play
+Trick or Treat?
+
+[stage_hospital_bf_b_msg_e #038]
+Okay, here's your first question.
+
+[stage_hospital_bf_b_msg_e #039]
+Merry-Go-Round,
+haunted house,
+
+[stage_hospital_bf_b_msg_e #040]
+roller coaster, ferris wheel
+and tea cups.
+
+[stage_hospital_bf_b_msg_e #041]
+Silent Hill is home to a thrilling
+amusement park
+
+[stage_hospital_bf_b_msg_e #042]
+that both children and adults love.
+
+[stage_hospital_bf_b_msg_e #043]
+The question is:
+What is the name of this
+amusement park?
+
+[stage_hospital_bf_b_msg_e #044]
+One,  Fantasy Land.
+
+[stage_hospital_bf_b_msg_e #045]
+Two, Silent Hill Amusement Park
+
+[stage_hospital_bf_b_msg_e #046]
+Three, Lakeside Amusement Park.
+
+[stage_hospital_bf_b_msg_e #047]
+Okay, quickly on to question
+number two.
+
+[stage_hospital_bf_b_msg_e #048]
+Silent Hill witnessed a gruesome
+murder a few years back.
+
+[stage_hospital_bf_b_msg_e #049]
+A brother and sister were playing
+in the road when they were
+attacked and chopped into pieces
+with an axe.
+
+[stage_hospital_bf_b_msg_e #050]
+Torn flesh, smashed bones,
+splattered blood,
+and finally...bitter tears.
+
+[stage_hospital_bf_b_msg_e #051]
+What a terrible tragedy.
+
+[stage_hospital_bf_b_msg_e #052]
+What a gruesome end to such
+innocent lives.
+
+[stage_hospital_bf_b_msg_e #053]
+Now the question:
+What was the name of the murderer
+who committed this vile act?
+
+[stage_hospital_bf_b_msg_e #054]
+One, Walter Sullivan
+
+[stage_hospital_bf_b_msg_e #055]
+Two, Scott Fairbanks
+
+[stage_hospital_bf_b_msg_e #056]
+Three, Eric Gein
+
+[stage_hospital_bf_b_msg_e #057]
+Now for our third and final
+question.
+
+[stage_hospital_bf_b_msg_e #058]
+South of the lake is a deserted old
+neighborhood called South Vale.
+
+[stage_hospital_bf_b_msg_e #059]
+From there to Paleville, the
+central resort area northwest
+of the lake,
+
+[stage_hospital_bf_b_msg_e #060]
+there's only one road you can
+take.
+
+[stage_hospital_bf_b_msg_e #061]
+Just one road, no more.
+
+[stage_hospital_bf_b_msg_e #062]
+The third and final question is:
+What is the name of that road?
+
+[stage_hospital_bf_b_msg_e #063]
+One, Bachman Road
+
+[stage_hospital_bf_b_msg_e #064]
+Two, Rendell Street
+
+[stage_hospital_bf_b_msg_e #065]
+Three, Nathan Avenue
+
+[stage_hospital_bf_b_msg_e #066]
+Well, that's the last of our
+questions.
+
+[stage_hospital_bf_b_msg_e #067]
+Have you got it all figured out?
+
+[stage_hospital_bf_b_msg_e #068]
+When you know the answers, head
+to the storeroom on the 3rd floor
+to collect your prizes!
+
+[stage_hospital_bf_b_msg_e #069]
+But be careful.
+If you're wrong....

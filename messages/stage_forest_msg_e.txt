@@ -1,0 +1,145 @@
+[stage_forest_msg_e #000]
+朽
+
+[stage_forest_msg_e #001]
+Just a normal gravestone.
+It's got nothing to do with me.
+
+[stage_forest_msg_e #002]
+This must be Silent Hill's
+graveyard.
+
+[stage_forest_msg_e #003]
+It's quiet. There's no sign of
+anyone but us.
+
+[stage_forest_msg_e #004]
+Excuse me, I...
+
+[stage_forest_msg_e #005]
+I, I'm sorry...I, I....
+
+[stage_forest_msg_e #006]
+I, I was just....
+
+[stage_forest_msg_e #007]
+No, it's okay.
+
+[stage_forest_msg_e #008]
+I didn't mean to scare you.
+
+[stage_forest_msg_e #009]
+I'm kind of lost.
+
+[stage_forest_msg_e #010]
+Lost?
+
+[stage_forest_msg_e #011]
+Lost?
+
+[stage_forest_msg_e #012]
+Yeah I'm looking for Silent Hill.
+Is this the right way?
+
+[stage_forest_msg_e #013]
+Um yeah....
+
+[stage_forest_msg_e #014]
+It's hard to see with this fog,
+but there's only the one road.
+
+[stage_forest_msg_e #015]
+You can't miss it.
+
+[stage_forest_msg_e #016]
+Thanks.
+
+[stage_forest_msg_e #017]
+But...
+
+[stage_forest_msg_e #018]
+Yes...?
+
+[stage_forest_msg_e #019]
+I think you'd better stay away.
+
+[stage_forest_msg_e #020]
+This uh...this town... There's
+something...wrong with it.
+
+[stage_forest_msg_e #021]
+It's kind of hard to explain, but...
+
+[stage_forest_msg_e #022]
+Is it dangerous?
+
+[stage_forest_msg_e #023]
+Maybe... And it's not just the
+fog either...It's....
+
+[stage_forest_msg_e #024]
+Okay I got it. I'll be careful.
+
+[stage_forest_msg_e #025]
+I'm not lying.
+
+[stage_forest_msg_e #026]
+No, I believe you.
+
+[stage_forest_msg_e #027]
+It's just...I guess I don't really
+care if it's dangerous or not.
+
+[stage_forest_msg_e #028]
+I'm going to town either way.
+
+[stage_forest_msg_e #029]
+But why?
+
+[stage_forest_msg_e #030]
+I'm looking for someone.
+
+[stage_forest_msg_e #031]
+Who is it?
+
+[stage_forest_msg_e #032]
+Someone...very important to me.
+
+[stage_forest_msg_e #033]
+I'd do anything if I could be with
+her again.
+
+[stage_forest_msg_e #034]
+Me too. I'm looking for my mama...
+I mean my mother.
+
+[stage_forest_msg_e #035]
+It's been so long since I've
+seen her.
+
+[stage_forest_msg_e #036]
+I thought my father and brother
+were here, but I can't find them
+either...
+
+[stage_forest_msg_e #037]
+I'm sorry...It's not your problem.
+
+[stage_forest_msg_e #038]
+No, I...I hope you find them.
+
+[stage_forest_msg_e #039]
+Yeah, you too.
+
+[stage_forest_msg_e #040]
+What is it?
+
+[stage_forest_msg_e #041]
+Oh nothing...
+It sure is quiet here, huh.
+
+[stage_forest_msg_e #042]
+I guess...
+
+[stage_forest_msg_e #043]
+Aren't you looking for someone?

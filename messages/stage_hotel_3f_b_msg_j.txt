@@ -1,0 +1,9 @@
+[stage_hotel_3f_b_msg_j #000]
+M
+
+[stage_hotel_3f_b_msg_j #001]
+ビデオデッキがある
+使うことはできそうだ
+
+[stage_hotel_3f_b_msg_j #002]
+ビデオテープをデッキから取り出した

@@ -1,0 +1,239 @@
+[stage_town_west_msg_j #000]
+舘
+
+[stage_town_west_msg_j #001]
+あの子はいったい……？こんな町に一人で大丈夫だろうか
+
+[stage_town_west_msg_j #002]
+ここだけ地面の土が
+盛り上がっているこの下に何かあるのだろうか？掘りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_town_west_msg_j #003]
+金属製の小箱が埋められていた金属製の箱はボルトで止められていて
+フタを開けることができない
+
+[stage_town_west_msg_j #004]
+箱の中には鍵が入っていた
+
+[stage_town_west_msg_j #005]
+[PARA][INDENT][HIDE]キリスト教[HIDE]徒の迫害に負けず
+ジェニフ[HIDE]ァー[HIDE]・キャロルは誇り高く生きた
+私たちはそれを忘れない
+
+[stage_town_west_msg_j #006]
+[PARA][INDENT]パトリック・チェスター、エドワードの息子
+人々のため、自由のため
+そして明日のために戦い死んでいった英雄
+その志は今も残る
+
+[stage_town_west_msg_j #007]
+[PARA][INDENT]病に倒れ湖に眠る６７人の慰霊のために
+
+[stage_town_west_msg_j #008]
+何か書いてあるが
+摩耗していて読むことはできない
+
+[stage_town_west_msg_j #009]
+古めかしい頑丈そうな
+錠がついている
+
+[stage_town_west_msg_j #010]
+子供……？
+
+[stage_town_west_msg_j #011]
+さっきの子か？
+手を踏んでいった……
+
+[stage_town_west_msg_j #012]
+知らない
+
+[stage_town_west_msg_j #013]
+私じゃないよ
+
+[stage_town_west_msg_j #014]
+子供が……こんなところで
+何をやっているんだ？
+
+[stage_town_west_msg_j #015]
+見てわかんないの
+バカなんだね
+
+[stage_town_west_msg_j #016]
+手紙？
+
+[stage_town_west_msg_j #017]
+メアリー 嫌いなんでしょ？
+
+[stage_town_west_msg_j #018]
+だから おまえには関係ない
+
+[stage_town_west_msg_j #019]
+待て！
+
+[stage_town_west_msg_j #020]
+何でメアリーの名前を
+知っているんだ
+
+[stage_town_west_msg_j #021]
+メアリー！？
+
+[stage_town_west_msg_j #022]
+メアリー ……じゃないのか？
+
+[stage_town_west_msg_j #023]
+あなたの彼女に似ているの？
+
+[stage_town_west_msg_j #024]
+いや……死んだ妻だ
+
+[stage_town_west_msg_j #025]
+似ている
+
+[stage_town_west_msg_j #026]
+本当に似ているんだ
+顔も声も……
+
+[stage_town_west_msg_j #027]
+ただ服装や髪の色は違う
+それに瞳の色
+
+[stage_town_west_msg_j #028]
+私はね マリアっていうの
+
+[stage_town_west_msg_j #029]
+メアリーさんの幽霊かしら？
+
+[stage_town_west_msg_j #030]
+どう暖かいでしょ？
+
+[stage_town_west_msg_j #031]
+本当に メアリーじゃないのか？
+
+[stage_town_west_msg_j #032]
+私 マリア って言ったでしょ
+
+[stage_town_west_msg_j #033]
+まちがえて悪かった
+
+[stage_town_west_msg_j #034]
+どこに行くの？
+
+[stage_town_west_msg_j #035]
+メアリーを探しているんだ
+マリアは……見なかったか？
+
+[stage_town_west_msg_j #036]
+メアリーって死んで
+いるんじゃなかったの？
+
+[stage_town_west_msg_j #037]
+ああ……３年前に
+
+[stage_town_west_msg_j #038]
+だけど手紙が来たんだ
+“思い出の場所で待っている”
+
+[stage_town_west_msg_j #039]
+それがここ？
+
+[stage_town_west_msg_j #040]
+でも知らない 見てないわ
+
+[stage_town_west_msg_j #041]
+思い出の場所って
+ここだけなの？
+
+[stage_town_west_msg_j #042]
+いや 後は……
+ホテル あそこもそうだ
+
+[stage_town_west_msg_j #043]
+湖の見渡せる……
+まだあるのか？
+
+[stage_town_west_msg_j #044]
+レイクビューホテル？
+あるけど
+
+[stage_town_west_msg_j #045]
+でも ホテルでの思い出？
+
+[stage_town_west_msg_j #046]
+いったい何の思い出かしら？
+
+[stage_town_west_msg_j #047]
+冗談よ
+怒らないで
+
+[stage_town_west_msg_j #048]
+それにそっちじゃないわ
+こっちよ
+
+[stage_town_west_msg_j #049]
+ついてくるのか？
+
+[stage_town_west_msg_j #050]
+置いていくつもりだったの？
+
+[stage_town_west_msg_j #051]
+しかし……
+
+[stage_town_west_msg_j #052]
+こんな怪物のうろつくところに？
+
+[stage_town_west_msg_j #053]
+いや そういうわけでは……
+
+[stage_town_west_msg_j #054]
+他の人もみんな
+いなくなっちゃったし……
+
+[stage_town_west_msg_j #055]
+メアリーに似ているんでしょ
+あなたの好きな
+
+[stage_town_west_msg_j #056]
+それとも嫌いだった？
+
+[stage_town_west_msg_j #057]
+そんなことはない
+
+[stage_town_west_msg_j #058]
+じゃあ いいでしょ？
+
+[stage_town_west_msg_j #059]
+わかった
+
+[stage_town_west_msg_j #060]
+私 ボーリング嫌いだから
+ここで待ってる
+
+[stage_town_west_msg_j #061]
+ここで遊んでいこうって
+わけじゃない
+
+[stage_town_west_msg_j #062]
+早く戻ってきてね
+
+[stage_town_west_msg_j #063]
+女の子 出ていっただろ？
+
+[stage_town_west_msg_j #064]
+逃げられちゃった！
+
+[stage_town_west_msg_j #065]
+追いかけないの！？
+
+[stage_town_west_msg_j #066]
+ホテル こっちじゃないけど
+いいの？
+
+[stage_town_west_msg_j #067]
+どこに行くの？
+
+[stage_town_west_msg_j #068]
+あの子が行ったのは
+こっちじゃないのに
+
+[stage_town_west_msg_j #069]
+スパナ

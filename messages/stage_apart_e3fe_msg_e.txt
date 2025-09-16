@@ -1,0 +1,113 @@
+[stage_apart_e3fe_msg_e #000]
+拡
+
+[stage_apart_e3fe_msg_e #001]
+It wasn't me!
+I didn't do it!
+
+[stage_apart_e3fe_msg_e #002]
+Do what?
+
+[stage_apart_e3fe_msg_e #003]
+I didn't do anything.
+I, I swear!
+
+[stage_apart_e3fe_msg_e #004]
+H, he was like this when
+I got here...
+
+[stage_apart_e3fe_msg_e #005]
+My uh, my name's James.
+James Sunderland.
+
+[stage_apart_e3fe_msg_e #006]
+Ummm...Eddie.
+
+[stage_apart_e3fe_msg_e #007]
+Eddie, who's the dead guy
+in the kitchen?
+
+[stage_apart_e3fe_msg_e #008]
+I didn't do it.
+I swear I didn't kill anybody.
+
+[stage_apart_e3fe_msg_e #009]
+Your not friends with that red,
+pyramid thing, are you?
+
+[stage_apart_e3fe_msg_e #010]
+Red pyramid thing? I don't know
+what yer talkin' about.
+
+[stage_apart_e3fe_msg_e #011]
+Honest.
+
+[stage_apart_e3fe_msg_e #012]
+But I did see some weird-lookin'
+monsters.
+
+[stage_apart_e3fe_msg_e #013]
+They scared the hell outta me,
+so I ran in here...
+
+[stage_apart_e3fe_msg_e #014]
+Well I guess this place isn't
+too safe either.
+
+[stage_apart_e3fe_msg_e #015]
+What happened here anyway?
+
+[stage_apart_e3fe_msg_e #016]
+Huh? I, I told ya I don't know.
+
+[stage_apart_e3fe_msg_e #017]
+I'm not even from this town.
+I just, I just...
+
+[stage_apart_e3fe_msg_e #018]
+You too, huh. Something just
+brought you here, right?
+
+[stage_apart_e3fe_msg_e #019]
+Umm...yeah. You could say that...
+
+[stage_apart_e3fe_msg_e #020]
+Well whatever it is...
+
+[stage_apart_e3fe_msg_e #021]
+I think you better get out of here soon.
+
+[stage_apart_e3fe_msg_e #022]
+Yeah yer right. What about you?
+
+[stage_apart_e3fe_msg_e #023]
+I'll leave as soon as I'm done here.
+
+[stage_apart_e3fe_msg_e #024]
+Eddie....be careful.
+
+[stage_apart_e3fe_msg_e #025]
+James, I...
+
+[stage_apart_e3fe_msg_e #026]
+I...um...You be careful too.
+
+[stage_apart_e3fe_msg_e #027]
+Eddie, are you okay?
+
+[stage_apart_e3fe_msg_e #028]
+Yeah I guess...
+
+[stage_apart_e3fe_msg_e #029]
+Are you still here?
+
+[stage_apart_e3fe_msg_e #030]
+Yeah, I feel kinda sick...
+I'll be okay soon.
+
+[stage_apart_e3fe_msg_e #031]
+You should get out of this town
+when you can...
+
+[stage_apart_e3fe_msg_e #032]
+Yeah, I know but...

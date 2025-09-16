@@ -1,0 +1,47 @@
+[common_msg_e #000]
+げ
+
+[common_msg_e #001]
+Yes.
+
+[common_msg_e #002]
+No.
+
+[common_msg_e #003]
+Its too dark to read the map.
+
+[common_msg_e #004]
+I don't have a map of this area.
+
+[common_msg_e #005]
+It's locked.
+
+[common_msg_e #006]
+Now it's unlocked.
+
+[common_msg_e #007]
+It looks like the lock is broken.
+I can't open it.
+
+[common_msg_e #008]
+I can't get the door open.
+
+[common_msg_e #009]
+What's this...?Looking at this makes me feel like
+someone's groping around inside
+my skull....It gives me a weird feeling.
+
+[common_msg_e #010]
+I got Handgun bullets.
+
+[common_msg_e #011]
+I got Shotgun shells.
+
+[common_msg_e #012]
+I got Rifle shells.
+
+[common_msg_e #013]
+I got a Health drink.
+
+[common_msg_e #014]
+I got a First-aid kit.

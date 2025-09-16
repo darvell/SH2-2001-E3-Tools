@@ -1,0 +1,69 @@
+[stage_town_east_msg_e #000]
+確
+
+[stage_town_east_msg_e #001]
+There's no reason to go back.
+I'm going to look for Mary....
+
+[stage_town_east_msg_e #002]
+The road is blocked.
+I can't go any further this way.I can't make it to the park this
+way. I'll have to find another way.
+
+[stage_town_east_msg_e #003]
+There's been a cave-in on the
+road. I can't go any further this
+way.I can't make it to the park this
+way. I'll have to find another way.
+
+[stage_town_east_msg_e #004]
+Dead...... Could it have been
+that creature...?What's going on in this town...?
+
+[stage_town_east_msg_e #005]
+Something is written on it.Too bad I can't read it cause the
+surface has been rubbed away.[PARA][INDENT]Remains of [HIDE]XXXX[HIDE] Swamp[PARA][INDENT]The [HIDE]x met[HIDE]ers of land surroun[HIDE]ding[HIDE]
+[HIDE]th[HIDE]is monument was originally
+swamp, but was later fil[HIDE]led in.[HIDE][PARA][INDENT]Fr[HIDE]om lo[HIDE]ng ago, t[HIDE]he swamp wa[HIDE]s
+nicknamed Blood Swamp because
+the [HIDE]execution[HIDE]ers poured the wat[HIDE]er[HIDE]
+[HIDE]u[HIDE]sed to wash the ex[HIDE]ecution to[HIDE]ols
+in here.[PARA][INDENT]Perhaps it's fo[HIDE]r that reason t[HIDE]hat
+many pe[HIDE]ople clai[HIDE]m to have s[HIDE]een[HIDE]
+[HIDE]ghosts i[HIDE]n the area.
+
+[stage_town_east_msg_e #006]
+Oh...
+
+[stage_town_east_msg_e #007]
+Is it dead?
+What the hell is it?
+
+[stage_town_east_msg_e #008]
+It's not human...
+
+[stage_town_east_msg_e #009]
+Oh yeah.
+
+[stage_town_east_msg_e #010]
+...This thing broken?
+
+[stage_town_east_msg_e #011]
+James...I'm here...
+Come to me...James...
+
+[stage_town_east_msg_e #012]
+I'm waiting for you...
+
+[stage_town_east_msg_e #013]
+Why did you kill me...
+
+[stage_town_east_msg_e #014]
+James...
+
+[stage_town_east_msg_e #015]
+What the ...?
+
+[stage_town_east_msg_e #016]
+I'd better take it anyway.
+It might need it.

@@ -1,0 +1,528 @@
+[memo_msg_e #000]
+㢬
+
+[memo_msg_e #001]
+[TITLE]The Road to Tomorrow
+
+[memo_msg_e #002]
+[TITLE]How to be a Happy Couple
+
+[memo_msg_e #003]
+[TITLE]Choosing Death
+
+[memo_msg_e #004]
+[TITLE]Three needles stand of
+three different heights.
+
+[memo_msg_e #005]
+[TITLE]Dear Tim
+
+[memo_msg_e #006]
+[TITLE]Three bright coins in five holes be
+
+[memo_msg_e #007]
+[TITLE]First lies the seat of He who is Peerless
+Silent and empty,heartless and fearless
+Beside him sits one who knows
+The place of the servant is next to the throne
+
+[memo_msg_e #008]
+[TITLE]Like coins in the hazy aether tossed
+
+[memo_msg_e #009]
+[TITLE]Tern tern tern the numbers
+
+[memo_msg_e #010]
+[TITLE]Louise
+
+[memo_msg_e #011]
+[TITLE]She is an angel
+
+[memo_msg_e #012]
+[TITLE]I took the direckters's key
+
+[memo_msg_e #013]
+[TITLE]Trick or Treat
+
+[memo_msg_e #014]
+[TITLE]Waterfront landscape
+
+[memo_msg_e #015]
+[TITLE]Please someone save me from
+this torture.
+
+[memo_msg_e #016]
+[TITLE]Dead men, dead men
+
+[memo_msg_e #017]
+[PARA][INDENT]Remains of [HIDE]XXXX[HIDE] Swamp[PARA][INDENT]The [HIDE]x met[HIDE]ers of land surroun[HIDE]ding[HIDE]
+[HIDE]th[HIDE]is monument was originally
+swamp, but was later fil[HIDE]led in.[HIDE][PARA][INDENT]Fr[HIDE]om lo[HIDE]ng ago, t[HIDE]he swamp wa[HIDE]s
+nicknamed Blood Swamp because
+the [HIDE]execution[HIDE]ers poured the wat[HIDE]er[HIDE]
+[HIDE]u[HIDE]sed to wash the ex[HIDE]ecution to[HIDE]ols
+in here.[PARA][INDENT]Perhaps it's fo[HIDE]r that reason t[HIDE]hat
+many pe[HIDE]ople clai[HIDE]m to have s[HIDE]een[HIDE]
+[HIDE]ghosts i[HIDE]n the area.
+
+[memo_msg_e #018]
+[PARA][INDENT]The Road to Tomorrow[PARA][INDENT] The first step to a healthy
+life is to avoid illness. That
+may sound obvious, but it's
+also very important.
+Instead of working to heal
+yourself after you're sick,
+it's better to avoid getting
+sick in the first place.[PARA][INDENT] Also you have to maintain a
+positive, optomistic outlook on
+life. It's no use worrying over
+things that have happened in
+the past. [PARA][INDENT] You've got to get outside and
+play in the fresh air once in a
+while, instead of just sitting
+inside reading difficult books.
+
+[memo_msg_e #019]
+[PARA][INDENT]How to be a Happy Couple[PARA][INDENT] Do you really love her?
+In sickness and in health?
+If you truly love her, then you
+must act. It all depends on how
+hard you fight for her.[PARA][INDENT] Whatever happens, don't give up.
+Always try just one more time.
+Even though there may be hard
+times, never turn to another
+woman.[PARA][INDENT] And if it comes to it, you must
+be willing to protect her with your
+very life. After all, true love means
+a willingness to sacrifice.[PARA][INDENT] Be true to your heart and with
+luck, things will work out in the
+end.
+
+[memo_msg_e #020]
+[PARA][INDENT]Choosing Death[PARA][INDENT] When life is filled with nothing
+but despair, some people choose
+to end it all.
+I once chose that path for
+myself as well.
+At the time I felt that I had no
+other choices.[PARA][INDENT] After I made my decision, it
+became the only thing binding
+me into this world.
+Sometimes I would cry to myself
+while thinking of  the past,  but
+mostly all I did was plan over and
+over again how and when I was
+going to kill myself.[PARA][INDENT] I did stupid, dangerous things.
+I figured it didn't matter since
+I was going to die anyway, so
+I went out of my way to invite
+disaster.
+I stopped talking to people and
+it didn't bother me even when
+friendships grew distant.
+
+[memo_msg_e #021]
+[TITLE][INDENT]Henry
+Mildred
+Scott
+
+[memo_msg_e #022]
+[TITLE][PARA][INDENT]Three needles stand of
+three different heights.
+The fat, the tall and the thin.
+From slow to fast they
+move to the right.
+Scott rests not on three,
+but fifteen.
+
+[memo_msg_e #023]
+[PARA][INDENT] The police announced today that
+Walter Sullivan, who was arrested
+on the 18th of this month for the
+brutal murder of Billy Locane and
+his sister Miriam, committed
+suicide in his jail cell early on the
+morning of the 22nd.[PARA][INDENT] According to the police
+statement, Sullivan used a soup
+spoon to stab himself in the
+neck, severing his carotid artery.
+By the time the guard discovered
+him, Sullivan was dead from blood
+loss, the spoon buried two inches
+in his neck.
+
+[memo_msg_e #024]
+[INDENT] An old schoolmate of Walter
+Sullivan's from his hometown of
+Pleasant River said He didn't
+look like the type of guy who
+would kill kids.[INDENT] But I do remember that just
+before they arrested him he
+was blurting out all sorts of
+strange stuff like 'He's trying
+to kill me. He's trying to
+punish me. The monster...the
+red devil. Forgive me. I did it,
+but it wasn't me!'.[INDENT] The schoolmate then added
+I guess now that I think of it,
+he was a kinda crazy..
+
+[memo_msg_e #025]
+[PARA][INDENT]Welcome to Silent Hill![PARA][INDENT] Silent Hill, a quiet little lakeside
+resort town. We're happy to have
+you. Take some time out of your
+busy schedules and enjoy a nice
+restful vacation here.[PARA][INDENT] Row after row of quaint old houses.
+A gorgeous mountain landscape.
+And a lake which shows different
+sides of its beauty with the
+passing of the day, from sunrise
+to late afternoons to sunset.[PARA][INDENT] Silent Hill will move you and fill
+you with a feeling of deep peace.
+I hope your time here will be
+pleasant and your memories will
+last forever.[PARA][INDENT]Editor: Roger Widmark
+
+[memo_msg_e #026]
+[PARA][INDENT]Dear Tim,
+I have to run an errand so
+I'm going out.[PARA][INDENT] I left the house key with Uncle
+David (You know where he lives,
+don't you? The key is in the room
+near the first floor staircase.)
+I'll be back as soon as I can, so
+please watch the place while I'm
+gone.
+
+[memo_msg_e #027]
+[TITLE][PARA][INDENT]Three bright coins in five holes be[TITLE][PARA][INDENT]At one end sits
+the Seducer of she[TITLE][PARA][INDENT]The wind from behind
+the woman doth play[TITLE][PARA][INDENT]The Formless One,
+Null, lies furthest from they[TITLE][PARA][INDENT]The Old One beside
+the Serpent sits not.[TITLE][PARA][INDENT]Tis to the Prisoner's left
+that he doth rot
+
+[memo_msg_e #028]
+[TITLE][PARA][INDENT]First lies the seat of
+He who is Peerless
+Silent and empty,
+heartless and fearless
+Beside him sits one who knows
+The place of the servant is
+next to the throne[TITLE][PARA][INDENT]Dozens of feet,
+yet not a single toe
+The One that is Hidden
+beside him doth go
+Seducer of dreams,
+creature of Hades
+Lying further from
+Man and closer to Lady[TITLE][PARA][INDENT]Man and Woman seeing all
+Heedless to the Raven's call[TITLE][PARA][INDENT]Silent and Hidden the two may be
+They be not there for you to see[TITLE][PARA][INDENT]Return them to whence
+they would be
+And blessing shall
+descend on thee[TITLE][PARA][INDENT]I speak thus with
+the North Star behind me
+The birth of the sun is
+the start of the story
+
+[memo_msg_e #029]
+[TITLE][PARA][INDENT]Like coins in the hazy
+aether tossed
+Our souls must by
+their sinful weight
+Descend to earth
+with lightness lost[TITLE][PARA][INDENT]To right the sins
+that they hath laid
+When thrice in falling they intone
+Then Happiness shall be thy own[TITLE][PARA][INDENT]The first note be not by
+the Horned One rung
+Though it be there that
+all sins be sprung[TITLE][PARA][INDENT]The Bringer of Life and
+the Bringer of Shame
+The sins of the latter be
+ever more tame[TITLE][PARA][INDENT]Though coming
+in the Aged One's wake
+The Formless One's soul
+in fear doth quake[TITLE][PARA][INDENT]The Needless One, silent,
+with hungers all sated
+Is least then in sin
+with his lusts all abated[TITLE][PARA][INDENT]For the gravest of sinners 
+His place be appointed
+And if he be lucky
+May his soul be anointed
+
+[memo_msg_e #030]
+[PARA][INDENT][Jack Davis][PARA][INDENT]He has attempted suicide three
+times in the past for reasons
+unknown. Although he is normally
+a model patient who follows
+doctor's and nurse's orders, he
+must be watched closely due to
+his past pattern of sudden and
+violent suicide attempts.[PARA][INDENT][Joseph Barkin][PARA][INDENT]His illness seems to be rooted in
+the fact that he believes he is
+guilty of causing his daughter's
+death. His symptoms suggest a
+pyschotic break and paranoid
+delusions. Normally calm, but has
+a tendency towards violence when
+excited.[PARA][INDENT][Joshua Lewis][PARA][INDENT]History of hospitalization as well
+as numerous assault, battery and
+other violent offenses. He has a
+strong persecution complex and
+a tendency to solve things
+through violence. Extreme caution
+necessary.
+
+[memo_msg_e #031]
+[PARA][INDENT] The potential for this illness
+exists in all people and, under
+the right circumstances, any
+man or woman would be driven,
+like him, to the other side.[PARA][INDENT] The other side perhaps may
+not be the best way to phrase it.
+After all, there is no wall between
+here and there. It lies on the
+borders where reality and unreality
+intersect. It is a place both close
+and distant.[PARA][INDENT] Some say it isn't even an illness.
+I cannot agree with them. I'm a
+doctor, not a philosopher or even
+a psychiatrist.[PARA][INDENT] But sometimes I have to ask
+myself this question. It's true
+that to us his imaginings are
+nothing but the inventions of
+a busy mind. But to him, there
+simply is no other reality.
+Furthermore he is happy there.[PARA][INDENT] So why, I ask myself, why in the
+name of healing him must we drag
+him painfully into the world of our
+own reality?Something else is written by hand.[PARA][INDENT]I got the key from Joseph.
+It's probably the key to that box.
+
+[memo_msg_e #032]
+[PARA][INDENT] The pin number this month is
+T. Last month it was X
+and before that it was Z.
+But what are they going to
+do next month? That's all they
+can express with 4 letters.[PARA][INDENT] Anyway does the door to the
+Patient Wing really need to have
+its combination changed this
+often?
+
+[memo_msg_e #033]
+[PARA][INDENT]i know it the secret i'll give them
+something to deal with this demon
+shelter is of no use any more he is
+my instrument he must follow my
+orders yes, the box will be useless[PARA][INDENT]now i must not forget it [VAR:0]
+that's good he is the lowest now
+i too will be free and he will serve
+me i am a genius no one can stop
+me one can stop me no one can
+stop me can stop can stop no no
+
+[memo_msg_e #034]
+[PARA][INDENT]May 9
+Rain.
+Stared out out the window all day.
+Peaceful here - nothing to do.
+Still not allowed to go outside.[PARA][INDENT]May 10
+Still raining.
+Talked with the doctor a little.
+Would they have saved me if
+I didn't have a family to feed?
+I know I'm pathetic, weak.
+Not everyone can be strong.[PARA][INDENT]May 11
+Rain again.
+The meds made me feel sick
+today.
+If I'm only better when I'm
+drugged, then who am I anyway?[PARA][INDENT]May 12
+Rain as usual.
+I don't want to cause any more
+trouble for anyone, but I'm a
+bother either way.
+Can it really be a such a sin to
+run instead of fight?[PARA][INDENT] Some people may say so, but they
+don't have to live in my shoes.
+It may be selfish, but it's what
+I want.
+It's too hard like this.
+It's just too hard....[PARA][INDENT]May 13
+It's clear outside.
+The doctors told me I've been
+released - that I've got to go
+home.
+I ---
+
+[memo_msg_e #035]
+[TITLE][INDENT]«$F900»Tern tern tern the numbers
+better not forget them
+So I'll right them down here
+The other one, my secret name
+
+[memo_msg_e #036]
+[PARA][INDENT]Louise
+I'll take care of you four ever.
+It's my destiny!
+
+[memo_msg_e #037]
+[PARA][INDENT]She is an angel no one knows only
+I can see the Lady of the Door
+they cannot walk along her Bridge
+of Thread they fall from the weight
+of their crimes.[PARA][INDENT]Like bloated and ugly corpses
+their sins she devours them
+sin and sinner alike she saves
+me she is an angel.
+
+[memo_msg_e #038]
+[PARA][INDENT]I took the direckters's key - the
+one to the mooseum. I hid it
+behind the preying woman when
+I went out for the day trip. I
+picked it up but I did not steal
+it. I'm not a krimminal.
+
+[memo_msg_e #039]
+[PARA][INDENT]Waterfront landscape[PARA][INDENT]Allen Smith (Date of birth and
+death unknown)[PARA][INDENT]A landscape painting of the area.
+Although the precise date of the
+painting is unknown, it is estimated
+to be from approximately the year
+1820.[PARA][INDENT]From the painting, you can see
+that there were far fewer buildings
+and the town was much smaller
+back then.
+
+[memo_msg_e #040]
+[PARA][INDENT]I give you blood to atone
+for the Three Sins.[PARA][INDENT]Toluca Lake, the town's main
+tourist attraction.
+This clear, beautiful lake has
+another side as well.[PARA][INDENT] It may seem like just a typical
+ghost story that you might find
+in any number of old towns
+across the country.
+But in this case, the legend
+is true.[PARA][INDENT] On a fog-bound November day in
+1918, the Little Baroness, a ship
+filled with tourists, failed to return
+to port.[PARA][INDENT] A newspaper article from back
+then simply says It most likely
+sunk for some reason. Despite
+an extensive police search, not
+a single fragment of the ship nor
+any of the 14 bodies of
+passengers or crew has ever
+been recovered to this day.[PARA][INDENT] In 1939, an even stranger incident
+occurred.There are many pages torn out.[PARA][INDENT] Many corpses rest at the bottom
+of this lake. Their bony hands
+reach up towards the boats that
+pass overhead. Perhaps they
+reach for their comrades.
+
+[memo_msg_e #041]
+[PARA][INDENT]The bo[HIDE]dy o[HIDE]f a man later identified
+as Thomas Oro[HIDE]sco ([HIDE]Lumberjack,
+ag[HIDE]e [HIDE]39) was discovered in the
+[HIDE]middle of his ro[HIDE]om lying fa[HIDE]ce up.[HIDE][PARA][INDENT] The probable cause of dea[HIDE]th w[HIDE]as
+multiple stab wounds to the front
+of the neck and the left side of
+the torso by a sharp edged
+weapon. The  estimated[HIDE] tim[HIDE]e of
+death was somewhere between
+11:00 p.[HIDE]m. a[HIDE]nd 12:30 midnight.[PARA][INDENT] Due to signs of struggle in the
+room and the lack of a murder
+weapon, police are cons[HIDE]id[HIDE]ering
+this a homicide and have
+opened a murder investigation.[PARA][INDENT] Furthermore, given the fact that
+the cash in the room was
+untouched and Mr. Oro[HIDE]sco h[HIDE]ad
+a history of drunkenness and
+violence, the polic[HIDE]e susp[HIDE]ect that
+t[HIDE]he mo[HIDE]tive was not robbery[HIDE] but[HIDE]
+[HIDE]some sort[HIDE] of crime o[HIDE]f pass[HIDE]ion.
+
+[memo_msg_e #042]
+[PARA][INDENT]Please someone save me from
+this torture.[PARA][INDENT]I have killed no one.
+He is the one who killed.[PARA][INDENT]I have deceived from no one.
+He is the one who deceived.[PARA][INDENT]I have injured no one.
+He is the one who injured.[PARA][INDENT]I have abducted no one.
+He is the one who abducted.[PARA][INDENT]I have forged nothing.
+He is the one who forged.[PARA][INDENT]I stole nothing.
+I have been falsely accused.[PARA][INDENT]I have committed no crime.
+
+[memo_msg_e #043]
+[TITLE][PARA][INDENT]Dead men, dead men
+swinging in a tree
+How many dead men
+do you see?
+Tongue turned blue and
+face gone grey
+Watch them as they
+twist and sway[TITLE][PARA][INDENT]The first one killed
+the butcher man
+Then cooked him in
+the frying pan
+Served him to his hungry guests
+And gave them seconds on request[TITLE][PARA][INDENT]The next one with his smile
+and sweets
+Stole poor children off the streets
+To men who dressed unsavory
+He sold them into slavery[TITLE][PARA][INDENT]Breaking into a home at night
+The thief he had a nasty fright
+Filled his foolish head with ale
+Woke in the morn
+in the county jail[TITLE][PARA][INDENT]The artist with his daunting skill
+Tried his hand at painting bills
+But caught in rain he was undone
+When the ink he'd use did
+start to run[TITLE][PARA][INDENT]With promises of great return
+Taking gold he did not earn
+Bundled it up out of sight
+Quietly slipped off into night[TITLE][PARA][INDENT]Three houses into ashes burned
+The sheriff with no place to turn
+Did spy a stranger to his town
+Locked him up and beat him down[TITLE][PARA][INDENT]Dead men, dead men
+swinging in a tree
+How many dead men
+do you see?
+Six feet long and
+six men wide
+Round their necks
+the noose be tied
+
+[memo_msg_e #044]
+[PARA][INDENT] I do not wish to die.
+But tomorrow I will climb
+the thirteen steps.[PARA][INDENT] Please someone - answer me,
+Why must I die come the morning?[PARA][INDENT] bshe man imprisoned beside me
+believed me. Because they're
+all insane, that's why. he said.
+Of course I know his opinion
+will change nothing. Now you
+know why I struck out at them,
+he muttered.[PARA][INDENT] The man who was executed
+yesterday, the one who had
+said his job was to sell dreams
+said that was not true.[PARA][INDENT] But the man who is to be executed
+the day after tomorrow for stealing
+children shouted back that it was
+true.[PARA][INDENT] The man who was hung today
+did not answer. They'll kill me
+either way he said. He was
+caught embezzling public money,
+so he hasn't  any hope for mercy. [PARA][INDENT] The man who is always quietly
+smiling to himself said I am
+happy for I will soon be with her.[PARA][INDENT] I do not wish to die.
+I long only to return home.
+But I know it is not to be.
+Though I have done nothing, this
+crime has been thrust upon me.[PARA][INDENT] Someone save me. This is not
+punishment. They are bloodthirsty
+and I am their sacrificial lamb!

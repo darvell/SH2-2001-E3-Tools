@@ -1,0 +1,55 @@
+[stage_hospital_rf_f_msg_e #000]
+株
+
+[stage_hospital_rf_f_msg_e #001]
+There's something on the floor.
+...Is this a diary?
+
+[stage_hospital_rf_f_msg_e #002]
+[PARA][INDENT]May 9
+Rain.
+Stared out out the window all day.
+Peaceful here - nothing to do.
+Still not allowed to go outside.[PARA][INDENT]May 10
+Still raining.
+Talked with the doctor a little.
+Would they have saved me if
+I didn't have a family to feed?
+I know I'm pathetic, weak.
+Not everyone can be strong.[PARA][INDENT]May 11
+Rain again.
+The meds made me feel sick
+today.
+If I'm only better when I'm
+drugged, then who am I anyway?[PARA][INDENT]May 12
+Rain as usual.
+I don't want to cause any more
+trouble for anyone, but I'm a
+bother either way.
+Can it really be a such a sin to
+run instead of fight?[PARA][INDENT] Some people may say so, but they
+don't have to live in my shoes.
+It may be selfish, but it's what
+I want.
+It's too hard like this.
+It's just too hard....[PARA][INDENT]May 13
+It's clear outside.
+The doctors told me I've been
+released - that I've got to go
+home.
+I ---
+
+[stage_hospital_rf_f_msg_e #003]
+The diary ends here.
+There are no more entries.What was a diary doing up here?
+
+[stage_hospital_rf_f_msg_e #004]
+The door won't open.
+Something is holding it
+closed from the other side.It won't open no matter how hard
+I try.
+
+[stage_hospital_rf_f_msg_e #005]
+The metal net is rusty and falling
+apart. It looks like if I push hard
+I could move it away.

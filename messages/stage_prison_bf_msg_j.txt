@@ -1,0 +1,6 @@
+[stage_prison_bf_msg_j #000]
+?
+
+[stage_prison_bf_msg_j #001]
+ここを調べるのはやめよう
+何が入っているかわからない

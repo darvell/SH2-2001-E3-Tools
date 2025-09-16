@@ -1,0 +1,20 @@
+[stage_to_heaven_msg_e #000]
+«$008A»
+
+[stage_to_heaven_msg_e #001]
+She went through there.
+
+[stage_to_heaven_msg_e #002]
+Is there any other way?
+
+[stage_to_heaven_msg_e #003]
+Yeah, there is.
+
+[stage_to_heaven_msg_e #004]
+Right through there.
+
+[stage_to_heaven_msg_e #005]
+It's no good. It's locked.
+
+[stage_to_heaven_msg_e #006]
+Over there!

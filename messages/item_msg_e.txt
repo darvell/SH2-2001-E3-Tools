@@ -1,0 +1,764 @@
+[item_msg_e #000]
+«$26CB»
+
+[item_msg_e #001]
+Use
+
+[item_msg_e #002]
+Reload
+
+[item_msg_e #003]
+Adjust volume
+
+[item_msg_e #004]
+Power switch
+
+[item_msg_e #005]
+On
+
+[item_msg_e #006]
+Off
+
+[item_msg_e #007]
+Examine
+
+[item_msg_e #008]
+Equip
+
+[item_msg_e #009]
+Unequip
+
+[item_msg_e #010]
+Option
+
+[item_msg_e #011]
+Map
+
+[item_msg_e #012]
+Memo
+
+[item_msg_e #013]
+Status
+
+[item_msg_e #014]
+Equipment
+
+[item_msg_e #015]
+Command
+
+[item_msg_e #016]
+Combine
+
+[item_msg_e #017]
+It looks like I can't use that here.
+
+[item_msg_e #018]
+There's no use for just this.
+
+[item_msg_e #019]
+This combination doesn't make
+any sense.
+
+[item_msg_e #020]
+dummy
+
+[item_msg_e #021]
+Health drink(s)
+
+[item_msg_e #022]
+Restores energy by providing nourishment.
+Effects are fairly mild.
+
+[item_msg_e #023]
+First-aid kit(s)
+
+[item_msg_e #024]
+Restores energy by healing wounds.
+Effects are moderate.
+
+[item_msg_e #025]
+Ampoule(s)
+
+[item_msg_e #026]
+Restores energy by relieving pain.
+Effects are powerful.
+
+[item_msg_e #027]
+Handgun
+
+[item_msg_e #028]
+Full clip holds 10 bullets. Light handgun.
+Not much stopping power, but easy to use.
+
+[item_msg_e #029]
+Handgun bullet(s)
+
+[item_msg_e #030]
+Bullets for a handgun.
+
+[item_msg_e #031]
+Shotgun
+
+[item_msg_e #032]
+Maximum capacity 6 shots. Tough to use,
+but can attack opponent's in a wide-grouping.
+
+[item_msg_e #033]
+Shotgun shell(s)
+
+[item_msg_e #034]
+Ammunition for a shotgun.
+
+[item_msg_e #035]
+Hunting rifle
+
+[item_msg_e #036]
+Maximum capacity 4 shots. Takes a long time
+between shots, but each shot is very powerful.
+
+[item_msg_e #037]
+Rifle shell(s)
+
+[item_msg_e #038]
+Ammunition for a hunting rifle.
+
+[item_msg_e #039]
+Spray can(s)
+
+[item_msg_e #040]
+Contents unknown.
+
+[item_msg_e #041]
+Wooden plank
+
+[item_msg_e #042]
+Wooden plank with nails on one end.
+Not very powerful, but easy to use.
+
+[item_msg_e #043]
+Steel pipe
+
+[item_msg_e #044]
+3-foot long steel pipe.
+Not very destructive, but good range.
+
+[item_msg_e #045]
+Great knife
+
+[item_msg_e #046]
+Massive weapon wielded by Pyramid Head.
+Hard to use, but lethal.
+
+[item_msg_e #047]
+Chainsaw
+
+[item_msg_e #048]
+Gas-powered chainsaw.
+Extremely high attack power.
+
+[item_msg_e #049]
+Flashlight
+
+[item_msg_e #050]
+One-touch ON/OFF power switch.
+Currently in breast pocket.
+
+[item_msg_e #051]
+Radio
+
+[item_msg_e #052]
+Small portable radio.
+Emits static when monsters are nearby.
+
+[item_msg_e #053]
+Photo of Mary
+
+[item_msg_e #054]
+A photo from when she was still healthy.
+
+[item_msg_e #055]
+Letter from Mary
+
+[item_msg_e #056]
+That's definitely Mary's name in her own
+handwriting on the front of the envelope.
+
+[item_msg_e #057]
+Laura's letter
+
+[item_msg_e #058]
+Letter supposedly given to Laura by Mary.
+
+[item_msg_e #059]
+Video tape
+
+[item_msg_e #060]
+Video tape I forgot at the hotel three years ago.
+
+[item_msg_e #061]
+Angela's knife
+
+[item_msg_e #062]
+Knife from Angela. I don't plan on
+using this as a weapon
+
+[item_msg_e #063]
+Now Making...
+
+[item_msg_e #064]
+Now Making...
+
+[item_msg_e #065]
+Key to apartment gate
+
+[item_msg_e #066]
+Old-looking key that I found in town.
+A note taped to it says Woodside Apt.
+
+[item_msg_e #067]
+Key to room 202
+
+[item_msg_e #068]
+202 is written on the top of the key.
+Got it in room 208.
+
+[item_msg_e #069]
+Clock key
+
+[item_msg_e #070]
+There's a small clock at the end of the key.
+It was in a hole in the wall in room 202.
+
+[item_msg_e #071]
+Key to courtyard
+
+[item_msg_e #072]
+Key to door which leads from the westside
+stairway hall to the courtyard.
+
+[item_msg_e #073]
+Emergency stairway key
+
+[item_msg_e #074]
+Key to door leading from hallway to emergency
+stairway. Found in apartment room 101.
+
+[item_msg_e #075]
+Key to Lyne house
+
+[item_msg_e #076]
+It was in the coin puzzle desk.
+The tag on it says Lyne.
+
+[item_msg_e #077]
+Key to apartment stairway
+
+[item_msg_e #078]
+Key to door that leads from the westside
+apartment hall to the stairway.
+
+[item_msg_e #079]
+Examination room key
+
+[item_msg_e #080]
+Examination room is written on the tag.
+Found it in the pocket of the white lab jacket
+in men's locker room.
+
+[item_msg_e #081]
+Roof key
+
+[item_msg_e #082]
+Key to roof of office wing. Got it in the
+3rd floor hospital room where Maria is resting.
+
+[item_msg_e #083]
+Purple Bull Key
+
+[item_msg_e #084]
+A bull is drawn on it in purple.
+It was on the desk in the document room.
+
+[item_msg_e #085]
+Lapis Eye Key
+
+[item_msg_e #086]
+An eye is carved into the top of the key.
+The iris part is made of a lapis lazuli.
+
+[item_msg_e #087]
+Elevator key
+
+[item_msg_e #088]
+Patient wing elevator is written on the tag.
+It was stuck in the bath pipe.
+
+[item_msg_e #089]
+Basement storeroom key
+
+[item_msg_e #090]
+It was inside the wall with that strange
+painting. It's the key to the hospital
+basement's storeroom.
+
+[item_msg_e #091]
+Now Making...
+
+[item_msg_e #092]
+Now Making...
+
+[item_msg_e #093]
+Old bronze key
+
+[item_msg_e #094]
+Antique-looking bronze key. It was hidden
+behind one of those statues lined up in the park.
+
+[item_msg_e #095]
+Spiral-writing key
+
+[item_msg_e #096]
+Key with slim, 3-inch long cylinder attached.
+The cylinder is engraved with spiral writing.
+
+[item_msg_e #097]
+Key of the falsely charged
+
+[item_msg_e #098]
+Key left by prisoner who was wrongly
+executed.
+
+[item_msg_e #099]
+Key to hotel room 312
+
+[item_msg_e #100]
+Key to room number 312 in the hotel.
+It was lying on the counter at the lobby
+reception desk.
+
+[item_msg_e #101]
+Key to hotel room 204
+
+[item_msg_e #102]
+Key to room number 204.
+Took it from the bag inside the cloakroom.
+
+[item_msg_e #103]
+Employee elevator key
+
+[item_msg_e #104]
+The tag on it says: Employee elevator.
+Found it in room 204.
+
+[item_msg_e #105]
+Bar key
+
+[item_msg_e #106]
+Key to door which goes from hotel's underground
+bar to hallway. Found it in boiler room.
+
+[item_msg_e #107]
+Fish Key
+
+[item_msg_e #108]
+Key with fish-shaped key holder.
+It was on top of the restaurant table.
+
+[item_msg_e #109]
+Hotel stairway key
+
+[item_msg_e #110]
+Key to door from stairway to 3rd floor hall.
+It was hidden inside the big music box in the lobby.
+
+[item_msg_e #111]
+Canned juice
+
+[item_msg_e #112]
+Six-pack of canned juice.
+It was in the hallway on the 1st floor.
+
+[item_msg_e #113]
+Coin [Snake]
+
+[item_msg_e #114]
+Large coin imprinted with snake.
+I found it in that pool with no water.
+
+[item_msg_e #115]
+Coin [Old Man]
+
+[item_msg_e #116]
+Large coin imprinted with the face of an
+old person. Took it out of the trash chute exit.
+
+[item_msg_e #117]
+Coin [Prisoner]
+
+[item_msg_e #118]
+Large coin imprinted with image of a prisoner.
+Found it in the west apartment building.
+
+[item_msg_e #119]
+Piece of hair
+
+[item_msg_e #120]
+Long brown hair.
+It was in that box.
+
+[item_msg_e #121]
+Bent needle
+
+[item_msg_e #122]
+Rusty, bent needle. It was stuck in
+the stuffed animal in the locker.
+
+[item_msg_e #123]
+Dry cell battery
+
+[item_msg_e #124]
+Got it in the hospital room.
+Just an ordinary dry cell battery
+
+[item_msg_e #125]
+Copper ring
+
+[item_msg_e #126]
+I found in the basement of the hospital.
+It's engraved with a picture of a spider.
+
+[item_msg_e #127]
+Lead ring
+
+[item_msg_e #128]
+Ring from the refrigerator.
+It's engraved with a disgusting, bloated face.
+
+[item_msg_e #129]
+Wrench
+
+[item_msg_e #130]
+I found this on the west end of Katz street.
+It's a tool used for turning nuts and bolts.
+
+[item_msg_e #131]
+Tablet of The Oppressor
+
+[item_msg_e #132]
+Metal tablet with The Oppressor drawn
+on one side. Found it in the cell.
+
+[item_msg_e #133]
+Tablet of Gluttonous Pig
+
+[item_msg_e #134]
+Metal tablet with Gluttonous Pig drawn
+on one side. Found it in the dining room.
+
+[item_msg_e #135]
+Tablet of The Seductress
+
+[item_msg_e #136]
+Metal tablet with Seductress drawn
+on one side. Found it in the shower room.
+
+[item_msg_e #137]
+Horseshoe
+
+[item_msg_e #138]
+Metal horseshoe.
+It was hanging in the door of the square.
+
+[item_msg_e #139]
+Lighter
+
+[item_msg_e #140]
+Metal lighter.
+Looks like its flame is stronger than normal lighters.
+
+[item_msg_e #141]
+Wax doll
+
+[item_msg_e #142]
+Doll carved from wax.
+It was lying in the cell.
+
+[item_msg_e #143]
+Wire cutters
+
+[item_msg_e #144]
+Tool for cutting wires or electric cables.
+
+[item_msg_e #145]
+Thinner
+
+[item_msg_e #146]
+Small can filled with thinner.
+It was lying inside the elevator.
+
+[item_msg_e #147]
+Little Mermaid music box
+
+[item_msg_e #148]
+Music box with Little Mermaid drawn on it.
+
+[item_msg_e #149]
+Cinderella Music Box
+
+[item_msg_e #150]
+Music Box with Cinderella drawn on it.
+
+[item_msg_e #151]
+Snow White music box
+
+[item_msg_e #152]
+Music box with Snow White drawn on it.
+
+[item_msg_e #153]
+Can opener
+
+[item_msg_e #154]
+Tool for opening cans.
+
+[item_msg_e #155]
+Lightbulb
+
+[item_msg_e #156]
+Found inside can in kitchen of bar.
+Normal lightbulb.
+
+[item_msg_e #157]
+Rust-colored egg
+
+[item_msg_e #158]
+It's about the size of a quail's egg.
+Pyramid Head was holding it.
+
+[item_msg_e #159]
+Scarlet egg
+
+[item_msg_e #160]
+About the size of a quail's egg.
+Pyramid Head was holding it.
+
+[item_msg_e #161]
+Book: Lost Memories
+
+[item_msg_e #162]
+A book about the history and legends
+of this town and the surrounding area.
+
+[item_msg_e #163]
+Book: Crimson Ceremony
+
+[item_msg_e #164]
+About some ancient god.
+Author unknown.
+
+[item_msg_e #165]
+White chrism
+
+[item_msg_e #166]
+Glass bottle containing milky white anointing oil.
+
+[item_msg_e #167]
+Obsidian goblet
+
+[item_msg_e #168]
+Ancient-looking goblet carved from pure
+obsidian. Found it in the old museum.
+
+[item_msg_e #169]
+The blade is stained with something red.
+
+[item_msg_e #170]
+Now that I think of it, there was a
+big clock in room 208ac
+
+[item_msg_e #171]
+The reverse side of the coin is a crescent moon.
+
+[item_msg_e #172]
+It's looks like an old man.
+The reverse side shows a gravestone.
+
+[item_msg_e #173]
+This prisoner looks like a woman.
+The reverse side shows an egg.
+
+[item_msg_e #174]
+The tag attached to it says courtyard.
+
+[item_msg_e #175]
+I got my hand stepped on the first time
+I tried to get this. I wonder what happened
+to that kid...?
+
+[item_msg_e #176]
+Key to door leading from hallway to emergency
+stairway. Found in apartment room 101.
+
+[item_msg_e #177]
+Emergency stairway is written on the tag.
+
+[item_msg_e #178]
+It was in the coin puzzle desk.
+The tag on it says Lyne.
+
+[item_msg_e #179]
+Northside stairway is written on the tag.
+
+[item_msg_e #180]
+It says: 'Tis doubt which leadeth thee
+to Purgatory.
+
+[item_msg_e #181]
+Room 312 is the room Mary and
+I stayed in three years ago.
+
+[item_msg_e #182]
+Silent Hill is written on the label
+in my handwriting.
+
+[item_msg_e #183]
+This is definitely the tape I recorded back then.
+
+[item_msg_e #184]
+A snake is carved into its stem.
+
+[item_msg_e #185]
+In my restless dreams,
+I see that town.
+
+[item_msg_e #186]
+Silent Hill.
+
+[item_msg_e #187]
+You promised you'd take me
+there again someday.
+
+[item_msg_e #188]
+But you never did.
+
+[item_msg_e #189]
+Well I'm alone there now...
+
+[item_msg_e #190]
+In our special place...
+
+[item_msg_e #191]
+Waiting for you...
+
+[item_msg_e #192]
+My dearest Laura, I'm leaving this
+letter with Rachel to give to you
+after I'm gone.
+
+[item_msg_e #193]
+I'm far away now.
+In a quiet, beautiful place.
+
+[item_msg_e #194]
+Please forgive me for not saying
+goodbye before I left.
+
+[item_msg_e #195]
+Be well, Laura.
+
+[item_msg_e #196]
+Don't be too hard on the sisters.
+
+[item_msg_e #197]
+And Laura, about James...
+I know you hate him because you
+think he isn't nice to me, but
+please give him a chance. It's true
+he may be a little surly sometimes,
+and he doesn't laugh much. But
+underneath he's really a sweet
+person.
+
+[item_msg_e #198]
+Laura...
+I love you like my very own
+daughter.
+
+[item_msg_e #199]
+If things had worked out
+differently, I was hoping to
+adopt you.
+
+[item_msg_e #200]
+Happy 8th birthday, Laura.
+Your friend forever, -Mary
+
+[item_msg_e #201]
+[PARA][INDENT] The name comes from the legend
+of the people whose land was
+stolen from them.[PARA][INDENT]They called this place The Place
+of the Silent Spirits. By Spirits,
+they meant not only their dead
+relatives, but also the spirits that
+they believed inhabited the trees,
+rocks and water around them.[PARA][INDENT] According to legend, this was
+where the holiest ceremonies
+took place.[PARA][INDENT]But it was not the ancestors of
+those who now live in this town
+that first stole the land from these
+people. There were others who
+came before.[PARA][INDENT]In those days, this town went by
+another name. But that name is
+now hopelessly lost in the veils
+of time.[PARA][INDENT]All we know is that there was
+another name, and that for some
+reason the town was once
+abandoned by its residents.
+
+[item_msg_e #202]
+[TITLE][PARA][INDENT]Speak.
+I am the Crimson One.[TITLE][PARA][INDENT]The lies and the mist are
+not they but I.
+You all know that I am One.
+Yes, and the One is I.[TITLE][PARA][INDENT]Believers hearken to me!
+Twenty score men and
+seven thousand beasts.
+Heed my words and speaketh them
+to all, that they shall ever be
+obeyed even under the light of
+the proud and merciless sun.[TITLE][PARA][INDENT]I shall bring down bitter vengeance
+upon thee and thou shalt suffer
+my eternal wrath.[TITLE][PARA][INDENT]The beauty of the withering flower
+and the last struggles of the dying
+man, they are my blessings.[TITLE][PARA][INDENT]Thou shalt ever call upon me and
+all that is me in the place that is
+silent.[TITLE][PARA][INDENT]Oh, proud fragrance of life which
+flies towards the heart. Oh Cup
+which brims with the whitest of
+wine, it is in thee that all begins.
+
+[item_msg_e #203]
+I got a Health drink.
+
+[item_msg_e #204]
+I got a First-aid kit.
+
+[item_msg_e #205]
+I got an Ampoule.
+
+[item_msg_e #206]
+I got Shotgun shells.
+
+[item_msg_e #207]
+I got Rifle shells.
+
+[item_msg_e #208]
+Radio
+
+[item_msg_e #209]
+Photo of Mary
+
+[item_msg_e #210]
+Letter from Mary
+
+[item_msg_e #211]
+Laura's letter

@@ -1,0 +1,231 @@
+[stage_end_maria_msg_j #000]
+掬
+
+[stage_end_maria_msg_j #001]
+ジェイムス
+待っていたわ
+
+[stage_end_maria_msg_j #002]
+メアリー……
+
+[stage_end_maria_msg_j #003]
+遅くなって悪かった
+
+[stage_end_maria_msg_j #004]
+会いたくなかったからでしょ？
+
+[stage_end_maria_msg_j #005]
+会いたかった
+たとえ幻でも
+
+[stage_end_maria_msg_j #006]
+だからここまで来たんだ
+
+[stage_end_maria_msg_j #007]
+嘘でしょ？
+私を殺しておいて……
+
+[stage_end_maria_msg_j #008]
+楽にしてやりたかったんだ
+
+[stage_end_maria_msg_j #009]
+今さら言い訳しないでよ
+
+[stage_end_maria_msg_j #010]
+私はあなたにひどいことしたわ
+
+[stage_end_maria_msg_j #011]
+憎いでしょ？
+だから見捨てたんでしょ
+
+[stage_end_maria_msg_j #012]
+そういう気持ちも
+あったかもしれない
+
+[stage_end_maria_msg_j #013]
+この３年間……長かった
+重荷だったんだ
+
+[stage_end_maria_msg_j #014]
+だからマリアなんて
+生み出したのね？
+
+[stage_end_maria_msg_j #015]
+ねえ ジェイムス
+私があなたを許すと思う？
+
+[stage_end_maria_msg_j #016]
+メアリーを また殺したの？
+
+[stage_end_maria_msg_j #017]
+メアリーじゃない
+メアリーはもういないんだ
+
+[stage_end_maria_msg_j #018]
+あれは私の中の……
+
+[stage_end_maria_msg_j #019]
+マリア？
+
+[stage_end_maria_msg_j #020]
+マリア
+
+[stage_end_maria_msg_j #021]
+何？
+
+[stage_end_maria_msg_j #022]
+……側にいて欲しい
+一緒に……
+
+[stage_end_maria_msg_j #023]
+そうしたい？
+
+[stage_end_maria_msg_j #024]
+行こう マリア
+
+[stage_end_maria_msg_j #025]
+メアリーは？
+
+[stage_end_maria_msg_j #026]
+ここにいるじゃないか
+君が……
+
+[stage_end_maria_msg_j #027]
+その咳……何とかしないと
+
+[stage_end_maria_msg_j #028]
+あいまいな眠りの中で
+夢見るのはあの町
+
+[stage_end_maria_msg_j #029]
+サイレントヒル
+
+[stage_end_maria_msg_j #030]
+いつかまた 二人で行こうと
+約束しておきながら
+私のせいでかなわなかった
+
+[stage_end_maria_msg_j #031]
+私は一人でそこにいる
+
+[stage_end_maria_msg_j #032]
+あの思い出の場所で
+あなたを待っている
+
+[stage_end_maria_msg_j #033]
+いつかあなたが来てくれるのを
+待っている
+
+[stage_end_maria_msg_j #034]
+だけど あなたは来てくれない
+
+[stage_end_maria_msg_j #035]
+寂しさと哀しみの中で
+いつまでも待ち続ける
+
+[stage_end_maria_msg_j #036]
+私の許されない罪
+あなたを傷つけてしまった私の罰
+
+[stage_end_maria_msg_j #037]
+だけど現実も変わらない
+
+[stage_end_maria_msg_j #038]
+私はいつもあなたを待っている
+会いに来てくれることを祈っている
+
+[stage_end_maria_msg_j #039]
+ベッドに横たわり
+変わらない天井を眺めながら
+いつもそんなことを思っている
+
+[stage_end_maria_msg_j #040]
+今朝 先生がやってきて
+家に帰ることを許してくれた
+
+[stage_end_maria_msg_j #041]
+今は少し落ち着いているけれど
+良くなったわけではない
+
+[stage_end_maria_msg_j #042]
+つまり そういうこと
+
+[stage_end_maria_msg_j #043]
+それでも家に帰れることは
+素直に嬉しい
+それは変わらない
+
+[stage_end_maria_msg_j #044]
+でも 私が家に帰ることを
+あなたは喜んでくれるのだろうか？
+
+[stage_end_maria_msg_j #045]
+病室に来るあなたは
+いつもどこか苛ついている
+
+[stage_end_maria_msg_j #046]
+私が嫌いなのだろうか
+私が憎いのだろうか
+私を疎ましいのだろうか
+
+[stage_end_maria_msg_j #047]
+それも仕方ない
+
+[stage_end_maria_msg_j #048]
+自分の未来がないと知ったとき
+死にたくない 生きたいとあがいた
+
+[stage_end_maria_msg_j #049]
+どうして死ななくちゃ
+いけないのかと泣き叫び
+自分の焦りのままに
+あなたを傷つけた
+
+[stage_end_maria_msg_j #050]
+だから 私を嫌い憎み疎んでも
+当たり前だと思う
+
+[stage_end_maria_msg_j #051]
+それでも私は最期だから
+ここに書き留めておきたい
+
+[stage_end_maria_msg_j #052]
+私はあなたを愛していた
+
+[stage_end_maria_msg_j #053]
+私がこんなにもなりながらも
+何年も側にいてくれたこと
+本当に嬉しかった
+
+[stage_end_maria_msg_j #054]
+ただ思いつくままに
+言葉にするせいで
+とりとめのない手紙に
+なってしまっていると思う
+
+[stage_end_maria_msg_j #055]
+私が死んだらこの手紙をあなたに
+渡してくれるように頼んでおいた
+
+[stage_end_maria_msg_j #056]
+だから あなたがこの手紙を
+読むときには もう私はいない
+
+[stage_end_maria_msg_j #057]
+忘れてとは言わない
+忘れないでとも言えない
+
+[stage_end_maria_msg_j #058]
+私が倒れ そして死ぬまでの
+この数年間
+あなたに暹をはめてしまったことが
+私はとても哀しかった
+
+[stage_end_maria_msg_j #059]
+あなたには たくさんのものを
+もらっておきながら
+何一つ返すことができなかった
+
+[stage_end_maria_msg_j #060]
+だからもう あなたはあなたの
+生きたいように生きて欲しい

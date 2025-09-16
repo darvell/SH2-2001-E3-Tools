@@ -1,0 +1,3 @@
+[stage_hospital_1fe_b_msg_e #000]
+"Is it broken?  I press the buttons,
+but the elevator doesn't react.

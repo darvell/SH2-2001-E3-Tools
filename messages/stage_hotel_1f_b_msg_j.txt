@@ -1,0 +1,151 @@
+[stage_hotel_1f_b_msg_j #000]
+«$02FF»
+
+[stage_hotel_1f_b_msg_j #001]
+もう何も聞こえない
+
+[stage_hotel_1f_b_msg_j #002]
+扉には丸いくぼみがある
+
+[stage_hotel_1f_b_msg_j #003]
+ここで逃げるわけにはいかない
+
+[stage_hotel_1f_b_msg_j #004]
+もう私には必要ない
+これはただの死体だ
+
+[stage_hotel_1f_b_msg_j #005]
+三角頭はもう動かない……何か持っているようだ[ITEM_STYLE_ON]錆色の卵[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_b_msg_j #006]
+三角頭はもう動かない……何か持っているようだ[ITEM_STYLE_ON]緋色の卵[STYLE_OFF]を手に入れた
+
+[stage_hotel_1f_b_msg_j #007]
+[ITEM_STYLE_ON]錆色の卵[STYLE_OFF]を扉にはめた
+
+[stage_hotel_1f_b_msg_j #008]
+[ITEM_STYLE_ON]緋色の卵[STYLE_OFF]を扉にはめた
+
+[stage_hotel_1f_b_msg_j #009]
+この三角頭はもう動かない
+今はこいつに構っている場合ではない
+
+[stage_hotel_1f_b_msg_j #010]
+ジェイムス！
+
+[stage_hotel_1f_b_msg_j #011]
+やめろ！
+もう やめてくれ！
+
+[stage_hotel_1f_b_msg_j #012]
+何度も私を
+苦しめないでくれ！
+
+[stage_hotel_1f_b_msg_j #013]
+私は弱かった
+
+[stage_hotel_1f_b_msg_j #014]
+だからおまえの
+存在を望んでいた
+
+[stage_hotel_1f_b_msg_j #015]
+私の罪を罰してくれる
+誰か……
+
+[stage_hotel_1f_b_msg_j #016]
+でも もういらないんだ……
+
+[stage_hotel_1f_b_msg_j #017]
+わかったんだ……
+自分で 決着はつける
+
+[stage_hotel_1f_b_msg_j #018]
+メアリー？
+
+[stage_hotel_1f_b_msg_j #019]
+何か用 ジェイムス
+
+[stage_hotel_1f_b_msg_j #020]
+ああ ほらこれ
+メアリーの好きな……
+
+[stage_hotel_1f_b_msg_j #021]
+花 買ってきたの……
+醜い私へのあてつけ？
+
+[stage_hotel_1f_b_msg_j #022]
+帰って ジェイムス
+
+[stage_hotel_1f_b_msg_j #023]
+何言ってるんだ メアリー
+
+[stage_hotel_1f_b_msg_j #024]
+私も鏡で顔を見たときは
+ぞっとしたもの
+
+[stage_hotel_1f_b_msg_j #025]
+病気と薬のせいで
+怪物みたい
+
+[stage_hotel_1f_b_msg_j #026]
+何見てんの？
+
+[stage_hotel_1f_b_msg_j #027]
+早く出ていきなさいよ
+
+[stage_hotel_1f_b_msg_j #028]
+こんな女
+放っておけばいいでしょ
+
+[stage_hotel_1f_b_msg_j #029]
+役にも立たないし
+どうせ すぐに死ぬんだから
+
+[stage_hotel_1f_b_msg_j #030]
+今日だか明日だか知らないけど
+
+[stage_hotel_1f_b_msg_j #031]
+どうせ死ぬなら
+今 殺してくれた方が楽なのにね
+
+[stage_hotel_1f_b_msg_j #032]
+まあ 医者には
+大切な金ヅルだから
+
+[stage_hotel_1f_b_msg_j #033]
+簡単には手放さないでしょうけど
+
+[stage_hotel_1f_b_msg_j #034]
+ジェイムス まだいたの？
+
+[stage_hotel_1f_b_msg_j #035]
+ねえ 出てけって
+聞こえないの！？
+
+[stage_hotel_1f_b_msg_j #036]
+二度と来ないで！
+
+[stage_hotel_1f_b_msg_j #037]
+ジェイムス……
+やっぱヤダ
+
+[stage_hotel_1f_b_msg_j #038]
+行かないで お願い
+
+[stage_hotel_1f_b_msg_j #039]
+そばにいて
+ずっとそばにいて
+
+[stage_hotel_1f_b_msg_j #040]
+そばにいて
+ずっとそばにいて
+
+[stage_hotel_1f_b_msg_j #041]
+ねえジェイムス お願い
+
+[stage_hotel_1f_b_msg_j #042]
+大丈夫って言って
+
+[stage_hotel_1f_b_msg_j #043]
+死なないよって
+はげまして

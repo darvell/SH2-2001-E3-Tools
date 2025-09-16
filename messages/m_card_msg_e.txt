@@ -1,0 +1,62 @@
+[m_card_msg_e #000]
+鞍
+
+[m_card_msg_e #001]
+Checking PS2 Memory Card.
+
+[m_card_msg_e #002]
+PS2 Memory Card not inserted.
+
+[m_card_msg_e #003]
+PS2 Memory Card not formatted.
+Do you wish to format?
+
+[m_card_msg_e #004]
+Please exchange for PS2 Memory Card with XX KB or more of free space.
+
+[m_card_msg_e #005]
+Formatting.
+
+[m_card_msg_e #006]
+Now saving.
+
+[m_card_msg_e #007]
+Failed to save.
+
+[m_card_msg_e #008]
+Now loading.
+
+[m_card_msg_e #009]
+Loading complete.
+
+[m_card_msg_e #010]
+Failed to load.
+
+[m_card_msg_e #011]
+Save data is corrupted.
+
+[m_card_msg_e #012]
+Do you wish to overwrite?
+
+[m_card_msg_e #013]
+PS2 Memory Card not inserted.To save your game progress, your PS2 Memory Card must have XX KB or more of free space.You may lose the ability to save during the game.
+Do you wish to begin anyway?
+
+[m_card_msg_e #014]
+Insufficient empty space on PS2 Memory Card.To save your game progress, your PS2 Memory Card must have XX KB or more of free space.You may lose the ability to save during the game.
+Do you wish to begin anyway?
+
+[m_card_msg_e #015]
+Please exchange for PS2 Memory Card with XX KB or more of free space.
+
+[m_card_msg_e #016]
+Battle
+
+[m_card_msg_e #017]
+Riddle
+
+[m_card_msg_e #018]
+Easy
+
+[m_card_msg_e #019]
+Normal

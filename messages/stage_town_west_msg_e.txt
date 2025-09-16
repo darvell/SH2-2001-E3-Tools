@@ -1,0 +1,247 @@
+[stage_town_west_msg_e #000]
+牒
+
+[stage_town_west_msg_e #001]
+What happened to that girl...?Is she really okay by herself
+in a town like this?
+
+[stage_town_west_msg_e #002]
+The ground is raised up only here.Could there be something under
+here?Will you dig?[CHOICE]Yes.[CHOICE]No.
+
+[stage_town_west_msg_e #003]
+A small metal box was buried.The small metal box is fastened
+by bolts. I can't open the lid.
+
+[stage_town_west_msg_e #004]
+There was a key inside the box.
+
+[stage_town_west_msg_e #005]
+[PARA][INDENT]Victim of persecution
+by t[HIDE]he Christi[HIDE]ans.
+Jenni[HIDE]fer[HIDE] Carroll lived
+with pride and honor.
+What happened here
+shall never be forgotten.
+
+[stage_town_west_msg_e #006]
+[PARA][INDENT]Patrick Chester, son of Edward.
+He fought and died for the people,
+for liberty and for all of our
+tomorrows.
+His memory lives on.
+
+[stage_town_west_msg_e #007]
+[PARA][INDENT]In memory of the sixty seven
+who died of illness and sleep
+beneath the lake.
+
+[stage_town_west_msg_e #008]
+Something is written on it, but
+it's impossible to read because
+its surface has been rubbed away.
+
+[stage_town_west_msg_e #009]
+There's an old, strong-looking
+padlock attached to it.
+
+[stage_town_west_msg_e #010]
+You!
+
+[stage_town_west_msg_e #011]
+It was you, wasn't it?
+You're the one who stepped
+on my hand.
+
+[stage_town_west_msg_e #012]
+I don't know...
+
+[stage_town_west_msg_e #013]
+Maybe I did...
+
+[stage_town_west_msg_e #014]
+What's a little girl like you doing
+here anyway?
+
+[stage_town_west_msg_e #015]
+Huh?
+Are you blind or something?
+
+[stage_town_west_msg_e #016]
+What's that letter?
+
+[stage_town_west_msg_e #017]
+None of your business.
+
+[stage_town_west_msg_e #018]
+You didn't love Mary anyway!
+
+[stage_town_west_msg_e #019]
+Wait!
+
+[stage_town_west_msg_e #020]
+How do you know Mary's name!
+
+[stage_town_west_msg_e #021]
+Mary?
+
+[stage_town_west_msg_e #022]
+N, no...you're not.
+
+[stage_town_west_msg_e #023]
+Do I look like your girlfriend?
+
+[stage_town_west_msg_e #024]
+No...my late wife.
+
+[stage_town_west_msg_e #025]
+I can't believe it...
+
+[stage_town_west_msg_e #026]
+You could be her twin.
+Your face, your voice...
+
+[stage_town_west_msg_e #027]
+Just your hair and clothes are
+different. That and your eyes.
+
+[stage_town_west_msg_e #028]
+My name...is Maria.
+
+[stage_town_west_msg_e #029]
+I don't look like a ghost.
+Do I?
+
+[stage_town_west_msg_e #030]
+See? Feel how warm I am.
+
+[stage_town_west_msg_e #031]
+Y, you're really not Mary?
+
+[stage_town_west_msg_e #032]
+I told you...I'm Maria.
+
+[stage_town_west_msg_e #033]
+Sorry, I was confused.
+
+[stage_town_west_msg_e #034]
+Where are you going?
+
+[stage_town_west_msg_e #035]
+I'm looking for Mary.
+H, have you seen her?
+
+[stage_town_west_msg_e #036]
+Didn't you say she died?
+
+[stage_town_west_msg_e #037]
+Oh yeah...three years ago.
+
+[stage_town_west_msg_e #038]
+But I got a letter from her.
+She said she was waiting
+in our 'special place'.
+
+[stage_town_west_msg_e #039]
+And that's here?
+
+[stage_town_west_msg_e #040]
+Anyway, I haven't seen her.
+
+[stage_town_west_msg_e #041]
+Is this your only 'special place'?
+
+[stage_town_west_msg_e #042]
+Well there's the hotel too,
+I guess.
+
+[stage_town_west_msg_e #043]
+The one on the lake...
+I wonder if it's still there.
+
+[stage_town_west_msg_e #044]
+The Lakeview Hotel?
+Yeah, it's still there.
+
+[stage_town_west_msg_e #045]
+So the hotel was your special
+place, huh.
+
+[stage_town_west_msg_e #046]
+I'll bet it was.
+
+[stage_town_west_msg_e #047]
+Don't get so mad.
+I was just joking.
+
+[stage_town_west_msg_e #048]
+Anyway, it's not that way.
+It's this way.
+
+[stage_town_west_msg_e #049]
+You're coming with me?
+
+[stage_town_west_msg_e #050]
+You were gonna just leave me?
+
+[stage_town_west_msg_e #051]
+No but...
+
+[stage_town_west_msg_e #052]
+With all these monsters around?
+
+[stage_town_west_msg_e #053]
+No, I just...
+
+[stage_town_west_msg_e #054]
+I'm all alone here.
+Everyone else is gone...
+
+[stage_town_west_msg_e #055]
+I look like Mary, don't I?
+You loved her, right?
+
+[stage_town_west_msg_e #056]
+Or maybe you hated her...
+
+[stage_town_west_msg_e #057]
+Don't be ridiculous.
+
+[stage_town_west_msg_e #058]
+So it's okay?
+
+[stage_town_west_msg_e #059]
+Yeah, fine.
+
+[stage_town_west_msg_e #060]
+I'll wait here. I hate bowling.
+
+[stage_town_west_msg_e #061]
+I didn't come here to play,
+you know.
+
+[stage_town_west_msg_e #062]
+Hurry back, okay.
+
+[stage_town_west_msg_e #063]
+Did a little girl run out of here?
+
+[stage_town_west_msg_e #064]
+Yeah, she was too fast for me!
+
+[stage_town_west_msg_e #065]
+Aren't you gonna go after her?
+
+[stage_town_west_msg_e #066]
+The hotel isn't this way.
+Is that okay?
+
+[stage_town_west_msg_e #067]
+Where are you going?
+
+[stage_town_west_msg_e #068]
+This isn't the way that little
+girl went.
+
+[stage_town_west_msg_e #069]
+Wrench

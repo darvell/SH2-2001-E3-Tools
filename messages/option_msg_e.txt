@@ -1,0 +1,38 @@
+[option_msg_e #000]
+«$009E»
+
+[option_msg_e #001]
+Exit
+
+[option_msg_e #002]
+Bright Level
+
+[option_msg_e #003]
+Button Config
+
+[option_msg_e #004]
+Screen Position
+
+[option_msg_e #005]
+Vibration
+
+[option_msg_e #006]
+Auto Load
+
+[option_msg_e #007]
+Sound
+
+[option_msg_e #008]
+BGM Volume
+
+[option_msg_e #009]
+SE Volume
+
+[option_msg_e #010]
+Blood Color
+
+[option_msg_e #011]
+Retreat Turn
+
+[option_msg_e #012]
+Auto Aiming

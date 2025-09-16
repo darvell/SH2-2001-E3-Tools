@@ -1,0 +1,148 @@
+[stage_prison_n_msg_j #000]
+皆
+
+[stage_prison_n_msg_j #001]
+死体だ
+銃で撃たれた跡がある
+
+[stage_prison_n_msg_j #002]
+雑誌が置かれている初めて見る たぶんこの近辺だけで
+発行されているローカル雑誌だろう
+
+[stage_prison_n_msg_j #003]
+[PARA][INDENT] サイレントヒルの中央に位置し、
+町の主要な観光資源ともなっている
+トルーカ湖。
+この美しく澄んだ湖は、その裏に
+もう一つの顔を持っている。[PARA][INDENT] それはどこにでもあるような他愛も
+ない怪談や昔話、古い町にはありがち
+な伝承の類に見えるかもしれない。
+しかし、そのもう一つの顔の重要で、
+そして問題なのは、それらが全て事実
+に基づいているということである。[PARA][INDENT] １９１８年１１月、霧の立ち込め
+る中、湖に出た観光船リトル・バロ
+ネス号は帰着時間になっても戻って
+くることはなかった。[PARA][INDENT] 『何らかの原因で、沈没したのだろ
+う』と当時の新聞記者は書き残してい
+る。警察の必死の捜索にも関わらず船
+の破片の一つも見つかっていないため、
+それが事実かどうかはわかっていない。
+そして乗員、乗客合わせて１４名もま
+た、生存者どころか、その死体すら発
+見されていない。[PARA][INDENT] もっと異常な事件が１９３９年に
+起きている。何ページか破かれていて
+間が抜けている[PARA][INDENT] この湖には多くの死者が眠っている。
+湖を渡る船に湖面から伸びる無数の手
+は、あるいは彼らが仲間を求めている
+のかもしれない。
+
+[stage_prison_n_msg_j #004]
+飛び降りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_prison_n_msg_j #005]
+これだけではどうしようもない
+
+[stage_prison_n_msg_j #006]
+穴の中にろうを入れるならば
+柔らかくしないと無理だ
+
+[stage_prison_n_msg_j #007]
+ろうを溶かすだけでは意味がない
+
+[stage_prison_n_msg_j #008]
+[ITEM_STYLE_ON]刑務所の地図[STYLE_OFF]を手に入れた
+
+[stage_prison_n_msg_j #009]
+[ITEM_STYLE_ON]《飽食豚》の銘板[STYLE_OFF]を手に入れた
+
+[stage_prison_n_msg_j #010]
+[ITEM_STYLE_ON]《誘惑する女》の銘板[STYLE_OFF]を手に入れた
+
+[stage_prison_n_msg_j #011]
+[ITEM_STYLE_ON]狩猟用ライフル[STYLE_OFF]を手に入れた
+
+[stage_prison_n_msg_j #012]
+[ITEM_STYLE_ON]オイルライター[STYLE_OFF]を手に入れた
+
+[stage_prison_n_msg_j #013]
+人を殺すのって
+簡単なんだな
+
+[stage_prison_n_msg_j #014]
+頭狙って パァン！
+一発だもんな
+
+[stage_prison_n_msg_j #015]
+人を……殺したのか？
+
+[stage_prison_n_msg_j #016]
+でも……おれが
+悪いんじゃないんだ
+
+[stage_prison_n_msg_j #017]
+仕方なかったんだ
+
+[stage_prison_n_msg_j #018]
+落ち着いて話してくれ
+エディー
+
+[stage_prison_n_msg_j #019]
+何があったんだ？
+
+[stage_prison_n_msg_j #020]
+だから……こいつが……
+殺されても当然なんだ
+
+[stage_prison_n_msg_j #021]
+何もしてないのに
+おれを殴ろうとした
+
+[stage_prison_n_msg_j #022]
+それに おれのこと
+バカにした目で見たんだ
+
+[stage_prison_n_msg_j #023]
+あいつと同じだ
+
+[stage_prison_n_msg_j #024]
+それだけの理由なのか……
+
+[stage_prison_n_msg_j #025]
+それだけだって！？
+
+[stage_prison_n_msg_j #026]
+エディー それでも
+人を殺すというのは……
+
+[stage_prison_n_msg_j #027]
+十分な理由だろう？
+
+[stage_prison_n_msg_j #028]
+今まではやらなかっただけだ
+
+[stage_prison_n_msg_j #029]
+あいつの犬だってそうだ
+今までは許していた
+
+[stage_prison_n_msg_j #030]
+おれが殺したんだ！
+
+[stage_prison_n_msg_j #031]
+エディー！
+
+[stage_prison_n_msg_j #032]
+ジェイムス
+冗談だよ
+
+[stage_prison_n_msg_j #033]
+本当は最初から
+死んでいたんだ
+
+[stage_prison_n_msg_j #034]
+おれ……もう行くよ
+
+[stage_prison_n_msg_j #035]
+エディー 一人で？
+
+[stage_prison_n_msg_j #036]
+ああ

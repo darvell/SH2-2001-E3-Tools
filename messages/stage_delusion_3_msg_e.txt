@@ -1,0 +1,18 @@
+[stage_delusion_3_msg_e #000]
+’
+
+[stage_delusion_3_msg_e #001]
+It's just a wall.It would be impossible to climb
+this.
+
+[stage_delusion_3_msg_e #002]
+Huh...?Just this spot here feels different
+than a normal wall.Will you investigate it?[CHOICE]Yes.[CHOICE]No.
+
+[stage_delusion_3_msg_e #003]
+I can't open the door from this
+position.
+
+[stage_delusion_3_msg_e #004]
+There is a door at the bottom.
+The door is locked.

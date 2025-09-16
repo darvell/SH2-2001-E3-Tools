@@ -1,0 +1,153 @@
+[stage_hospital_1fw_b_msg_e #000]
+完
+
+[stage_hospital_1fw_b_msg_e #001]
+Laura.
+
+[stage_hospital_1fw_b_msg_e #002]
+Huh?
+
+[stage_hospital_1fw_b_msg_e #003]
+You know my name?
+
+[stage_hospital_1fw_b_msg_e #004]
+Eddie told me.
+
+[stage_hospital_1fw_b_msg_e #005]
+That big, fat blabbermouth.
+
+[stage_hospital_1fw_b_msg_e #006]
+How do you know about Mary?
+
+[stage_hospital_1fw_b_msg_e #007]
+What's the big deal?
+
+[stage_hospital_1fw_b_msg_e #008]
+Can't you just tell me?
+
+[stage_hospital_1fw_b_msg_e #009]
+You gonna yell at me if I don't?
+
+[stage_hospital_1fw_b_msg_e #010]
+No...I won't.
+
+[stage_hospital_1fw_b_msg_e #011]
+I was friends with Mary...
+
+[stage_hospital_1fw_b_msg_e #012]
+We met at the hospital.
+
+[stage_hospital_1fw_b_msg_e #013]
+It was last year...
+
+[stage_hospital_1fw_b_msg_e #014]
+You liar!!
+
+[stage_hospital_1fw_b_msg_e #015]
+Laura, I...
+
+[stage_hospital_1fw_b_msg_e #016]
+Fine! Don't believe me!
+
+[stage_hospital_1fw_b_msg_e #017]
+But last year, Mary was already...
+
+[stage_hospital_1fw_b_msg_e #018]
+I'm sorry, Laura.
+
+[stage_hospital_1fw_b_msg_e #019]
+Anyway, let's go.
+We can talk about this later.
+
+[stage_hospital_1fw_b_msg_e #020]
+This is no place for a kid.
+
+[stage_hospital_1fw_b_msg_e #021]
+There are all sorts strange
+things here...
+
+[stage_hospital_1fw_b_msg_e #022]
+I can't believe you haven't
+even got a scratch.
+
+[stage_hospital_1fw_b_msg_e #023]
+Why should I?
+
+[stage_hospital_1fw_b_msg_e #024]
+Wait! Wait!
+There's something I gotta get!
+
+[stage_hospital_1fw_b_msg_e #025]
+Later, okay?
+
+[stage_hospital_1fw_b_msg_e #026]
+But it's really important!
+
+[stage_hospital_1fw_b_msg_e #027]
+What is it?
+
+[stage_hospital_1fw_b_msg_e #028]
+A letter...from Mary.
+
+[stage_hospital_1fw_b_msg_e #029]
+Huh?
+
+[stage_hospital_1fw_b_msg_e #030]
+I wanna go get it? Is that okay?
+
+[stage_hospital_1fw_b_msg_e #031]
+Yes, yes.
+
+[stage_hospital_1fw_b_msg_e #032]
+C'mon hurry up!
+
+[stage_hospital_1fw_b_msg_e #033]
+Is it in there?
+
+[stage_hospital_1fw_b_msg_e #034]
+Yeah. In the back.
+
+[stage_hospital_1fw_b_msg_e #035]
+What're you doing, Laura?
+
+[stage_hospital_1fw_b_msg_e #036]
+It's further back. In the desk.
+
+[stage_hospital_1fw_b_msg_e #037]
+Laura, what are you doing!
+
+[stage_hospital_1fw_b_msg_e #038]
+Ha-ha! I tricked you!
+
+[stage_hospital_1fw_b_msg_e #039]
+Open the door, Laura.
+
+[stage_hospital_1fw_b_msg_e #040]
+Why should I?
+I'm a liar, right?
+
+[stage_hospital_1fw_b_msg_e #041]
+Want me to open it?
+Huh? huh? Do ya?
+
+[stage_hospital_1fw_b_msg_e #042]
+What's the magic word?
+
+[stage_hospital_1fw_b_msg_e #043]
+Laura!
+
+[stage_hospital_1fw_b_msg_e #044]
+Okay. I guess I won't open it...
+
+[stage_hospital_1fw_b_msg_e #045]
+I think I'll just leave you
+like this...
+
+[stage_hospital_1fw_b_msg_e #046]
+You snotty little brat! Open up!
+
+[stage_hospital_1fw_b_msg_e #047]
+Why you, you...
+
+[stage_hospital_1fw_b_msg_e #048]
+Laura?

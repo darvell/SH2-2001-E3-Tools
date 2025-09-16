@@ -1,0 +1,156 @@
+[stage_eddie_boss_msg_e #000]
+孝
+
+[stage_eddie_boss_msg_e #001]
+Eddie! What are you doing!
+
+[stage_eddie_boss_msg_e #002]
+What does it look like?
+
+[stage_eddie_boss_msg_e #003]
+He always busted my balls.
+
+[stage_eddie_boss_msg_e #004]
+You fat, disgusting piece of shit!
+You make me sick!
+
+[stage_eddie_boss_msg_e #005]
+Fat-ass, yer nothin' but
+a waste of skin!
+
+[stage_eddie_boss_msg_e #006]
+You're so ugly, even your
+mama don't love you!
+
+[stage_eddie_boss_msg_e #007]
+Well maybe he was right.
+
+[stage_eddie_boss_msg_e #008]
+Maybe I am nothing but a fat,
+disgusting piece of shit..
+
+[stage_eddie_boss_msg_e #009]
+But ya know what?
+It doesn't matter if your smart,
+dumb, ugly, pretty...
+
+[stage_eddie_boss_msg_e #010]
+It's all the same once yer dead.
+
+[stage_eddie_boss_msg_e #011]
+And a corpse can't laugh.
+
+[stage_eddie_boss_msg_e #012]
+From now on, if anyone makes
+fun of me...
+
+[stage_eddie_boss_msg_e #013]
+I'll kill 'em. Just like that.
+
+[stage_eddie_boss_msg_e #014]
+Eddie, have you gone nuts?
+
+[stage_eddie_boss_msg_e #015]
+I knew it. You too.
+
+[stage_eddie_boss_msg_e #016]
+You're just like 'em, James.
+
+[stage_eddie_boss_msg_e #017]
+Hey I didn't mean anything...
+
+[stage_eddie_boss_msg_e #018]
+Don't bother. I understand.
+
+[stage_eddie_boss_msg_e #019]
+You've been laughin' at me all
+along, haven't you?
+
+[stage_eddie_boss_msg_e #020]
+Ever since we first met.
+
+[stage_eddie_boss_msg_e #021]
+I'll kill you, James.
+
+[stage_eddie_boss_msg_e #022]
+Do you know what it does to you,
+James?
+
+[stage_eddie_boss_msg_e #023]
+When you're hated...
+Picked on...
+
+[stage_eddie_boss_msg_e #024]
+Spit on...
+Just cause of the way you look.
+
+[stage_eddie_boss_msg_e #025]
+After you've been laughed at
+your whole friggin' life.
+
+[stage_eddie_boss_msg_e #026]
+That's why I ran away after
+I killed the dog...
+
+[stage_eddie_boss_msg_e #027]
+Ran away like a scared little girl.
+
+[stage_eddie_boss_msg_e #028]
+Yeah, I killed that dog.
+It was fun.
+
+[stage_eddie_boss_msg_e #029]
+It tried to chew its own guts out!
+Finally died all curled up in a
+ball...
+
+[stage_eddie_boss_msg_e #030]
+Then He came after me,
+I shot him too. Right in the leg.
+
+[stage_eddie_boss_msg_e #031]
+He cried more than the dog!
+
+[stage_eddie_boss_msg_e #032]
+He's gonna have a hard time
+playing football on what's left
+of that knee.
+
+[stage_eddie_boss_msg_e #033]
+You think it's okay to kill people?
+
+[stage_eddie_boss_msg_e #034]
+You need help, Eddie!
+
+[stage_eddie_boss_msg_e #035]
+Don't get all holy on me, James.
+
+[stage_eddie_boss_msg_e #036]
+This town called you, too.
+
+[stage_eddie_boss_msg_e #037]
+You and me are the same.
+We're not like other people.
+
+[stage_eddie_boss_msg_e #038]
+Don't you know that?!
+
+[stage_eddie_boss_msg_e #039]
+Let's party!
+
+[stage_eddie_boss_msg_e #040]
+Eddie?
+
+[stage_eddie_boss_msg_e #041]
+Eddie!
+
+[stage_eddie_boss_msg_e #042]
+I...I killed a...
+human being....
+
+[stage_eddie_boss_msg_e #043]
+A human being...
+
+[stage_eddie_boss_msg_e #044]
+Mary... Did you really die
+three years ago...?

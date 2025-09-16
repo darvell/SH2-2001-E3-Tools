@@ -1,0 +1,32 @@
+[stage_apart_e3fw_msg_e #000]
+Ｎ
+
+[stage_apart_e3fw_msg_e #001]
+The wall is pockmarked with gun
+shots.What could they have been
+aiming at?
+
+[stage_apart_e3fw_msg_e #002]
+There are empty cartridges on the
+ground.
+
+[stage_apart_e3fw_msg_e #003]
+There's a key on the ground on
+the other side of the bars.If I stretch my arm out, I just
+might be able to reach it.Will you pick it up?[CHOICE]Yes.[CHOICE]No.
+
+[stage_apart_e3fw_msg_e #004]
+I can't reach it no matter how far
+I stretch....But who's that kid.....?
+
+[stage_apart_e3fw_msg_e #005]
+Ow!!
+
+[stage_apart_e3fw_msg_e #006]
+Ha-ha!
+
+[stage_apart_e3fw_msg_e #007]
+Hey wait!
+
+[stage_apart_e3fw_msg_e #008]
+Damn it!

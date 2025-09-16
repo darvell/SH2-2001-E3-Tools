@@ -1,0 +1,146 @@
+[stage_labyrinth_n_msg_j #000]
+弧
+
+[stage_labyrinth_n_msg_j #001]
+[INDENT]この者、殺人の罪により、
+首吊りの刑に処す。
+正義、そして復讐は為された。
+
+[stage_labyrinth_n_msg_j #002]
+[INDENT]この者、窃盗の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #003]
+[INDENT]この者、誘拐の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #004]
+[INDENT]この者、詐欺の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #005]
+[INDENT]この者、横領の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #006]
+[INDENT]この者、傷害の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #007]
+[INDENT]この者、偽造の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #008]
+[INDENT]この者、放火の罪により、
+首吊りの刑に処す。
+正義、そしては復讐は為された。
+
+[stage_labyrinth_n_msg_j #009]
+顔には紙のようなものが貼られている
+それには何か書かれている
+
+[stage_labyrinth_n_msg_j #010]
+[PARA][INDENT]私をこの苦しみから救って欲しい[PARA][INDENT]私は誰も殺していない
+殺したのは彼である[PARA][INDENT]私は誰もｩxしていない
+ｩxしたのは彼である[PARA][INDENT]私は誰も殴っていない
+殴ったのは彼である[PARA][INDENT]私は誰もさらっていない
+さらったのは彼である[PARA][INDENT]私は何も造っていない
+造ったのは彼である[PARA][INDENT]私は何も盗んでいない
+最初から何も起こっていない[PARA][INDENT]私は罪を犯していない
+
+[stage_labyrinth_n_msg_j #011]
+[TITLE][PARA][INDENT]しばりっくび
+しばりくび
+木のえだつるすよ、罪びとを[TITLE][PARA][INDENT]三げんとなりのの、肉やを殺し
+切ってはつめこむ、冷ぞうこ
+けっていゆうざい、こうしゅけい[TITLE][PARA][INDENT]笑がおとおかしで、子どもをさらい
+トランクつめこみ、売りさばく
+けっていゆうざい、こうしゅけい[TITLE][PARA][INDENT]ま夜中こっそり、ごっそりうばい
+ぬすんだお金で、酒をのむ
+けっていゆうざい、こうしゅけい[TITLE][PARA][INDENT]本ものそっくり、にさ札つくり
+する紙まちがえ、ばれました
+けっていゆうざい、こうしゅけい[TITLE][PARA][INDENT]かならず勝てると、賭けごとさそい
+かけ金大金、持ちにげる
+けっていゆうざい、こうしゅけい[TITLE][PARA][INDENT]火をつけもやした、たてもの三つ
+しょうこもなんにも、ないけれど
+ついでにおまけに、こうしゅけい[TITLE][PARA][INDENT]くびっつーり
+くびっつり
+ぶらぶらゆれてる、したいは六つ
+
+[stage_labyrinth_n_msg_j #012]
+[PARA][INDENT]私は死にたくない。
+だが明朝、私は十三階段を上る。[PARA][INDENT] 誰か答えをくれないだろうか。
+なぜ私は処刑されなければいけ
+ないのか。[PARA][INDENT]『あいつらが狂っているからさ』
+隣に囚われていた男は私を信じて
+くれた。それで何が変わるわけでも
+ないけれど。
+『俺が殴りたくなった気持ちもわか
+るだろう？』[PARA][INDENT] 一昨日処刑された、夢を売るのが
+仕事と言っていた男は、それを否定
+した。[PARA][INDENT] 明後日処刑される、子供をさらっ
+て監禁した男は、それを肯定した。[PARA][INDENT] 今日、吊るされた男は何も答えを
+くれなかった。
+『どうせ死ぬんだから』
+彼には公金横領という、殺される
+理由がある。
+だから諦められるのだ。[PARA][INDENT] いつも一人でいる静かな男は、悟った
+ようにつぶやく。
+『私は嬉しいよ。これで彼女に会える』[PARA][INDENT] 私は死にたくない、帰りたい。
+だが、私は死ぬ。何もしていないのに、
+罪を押し付けられ。[PARA][INDENT] 誰か助けてくれ。これは裁きでは
+ない。
+血を欲する人々へ捧げられる生け
+ｦｦの儀式だ。
+
+[stage_labyrinth_n_msg_j #013]
+天井からロープがぶら下がっている下に引きますか？
+
+[stage_labyrinth_n_msg_j #014]
+[PARA][INDENT]一度に引けるのは一つのみ
+結果を確認すれば、過ちは正される[PARA][INDENT]しかしその報いは
+受けてもらわねばならない
+
+[stage_labyrinth_n_msg_j #015]
+手錠を外さなくては
+このレバーを回すことはできない
+
+[stage_labyrinth_n_msg_j #016]
+[INDENT]エディー・ドンブラウスキー
+
+[stage_labyrinth_n_msg_j #017]
+[INDENT]アンジェラ・オラスコ
+
+[stage_labyrinth_n_msg_j #018]
+[INDENT]ジェイムス・サンダーランド
+
+[stage_labyrinth_n_msg_j #019]
+マリア？
+
+[stage_labyrinth_n_msg_j #020]
+マリア……？
+
+[stage_labyrinth_n_msg_j #021]
+なあ マリア
+
+[stage_labyrinth_n_msg_j #022]
+いったい
+どうなってるんだ？
+
+[stage_labyrinth_n_msg_j #023]
+何でこんな……
+
+[stage_labyrinth_n_msg_j #024]
+メアリー……
+
+[stage_labyrinth_n_msg_j #025]
+妄想世界
+
+[stage_labyrinth_n_msg_j #026]
+[ITEM_STYLE_ON]えん罪者の鍵[STYLE_OFF]を手に入れた

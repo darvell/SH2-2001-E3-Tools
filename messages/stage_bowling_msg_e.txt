@@ -1,0 +1,109 @@
+[stage_bowling_msg_e #000]
+蝦
+
+[stage_bowling_msg_e #001]
+It's just a bowling ball.I can't waste time on something
+like this right now.
+
+[stage_bowling_msg_e #002]
+So what did you do?
+
+[stage_bowling_msg_e #003]
+Robbery, murder?
+
+[stage_bowling_msg_e #004]
+No, nothing like that.
+
+[stage_bowling_msg_e #005]
+Hah! You're just a gutless fatso!
+
+[stage_bowling_msg_e #006]
+Whadda you have to say that for?
+
+[stage_bowling_msg_e #007]
+I thought you said the cops were
+after you.
+
+[stage_bowling_msg_e #008]
+No, I just ran 'cause I was scared.
+
+[stage_bowling_msg_e #009]
+But if you did something bad,
+why didn't you just say you
+were sorry?
+
+[stage_bowling_msg_e #010]
+Well...I guess I run away lots too.
+
+[stage_bowling_msg_e #011]
+It's no good. They wouldn't listen.
+
+[stage_bowling_msg_e #012]
+Nobody will ever forgive me.
+
+[stage_bowling_msg_e #013]
+Did ya find the lady you're looking
+for... What's her name...Mary?
+
+[stage_bowling_msg_e #014]
+Eddie?
+
+[stage_bowling_msg_e #015]
+Oh...umm, yer...
+
+[stage_bowling_msg_e #016]
+James.
+
+[stage_bowling_msg_e #017]
+We met in the apartment building.
+
+[stage_bowling_msg_e #018]
+Yeah, I remember, but...
+
+[stage_bowling_msg_e #019]
+Are you alone here, Eddie?
+
+[stage_bowling_msg_e #020]
+Uh no...
+
+[stage_bowling_msg_e #021]
+Bye-bye!
+
+[stage_bowling_msg_e #022]
+Wait! Come back!
+
+[stage_bowling_msg_e #023]
+Eddie! Let's go after her!
+
+[stage_bowling_msg_e #024]
+Huh? Laura? But why...?
+
+[stage_bowling_msg_e #025]
+Laura? Is that her name?
+
+[stage_bowling_msg_e #026]
+That's what she said.
+
+[stage_bowling_msg_e #027]
+This town is full of monsters!
+
+[stage_bowling_msg_e #028]
+How can you sit there and eat
+pizza!?
+
+[stage_bowling_msg_e #029]
+She said she was fine by herself...
+
+[stage_bowling_msg_e #030]
+She said a fatso like me would
+just slow her down.
+
+[stage_bowling_msg_e #031]
+Forget you...
+
+[stage_bowling_msg_e #032]
+Who is that girl anyhow?
+
+[stage_bowling_msg_e #033]
+I don't know.
+All I know is her name.

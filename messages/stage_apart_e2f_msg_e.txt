@@ -1,0 +1,78 @@
+[stage_apart_e2f_msg_e #000]
+轄
+
+[stage_apart_e2f_msg_e #001]
+What was that!?
+Some kind of noise north of here...
+
+[stage_apart_e2f_msg_e #002]
+He's dead.
+Who could have done this...
+
+[stage_apart_e2f_msg_e #003]
+It's too dark to tell for sure, but I
+think there's something on the
+other side of the hole.Will you investigate?[CHOICE]Yes.[CHOICE]No.
+
+[stage_apart_e2f_msg_e #004]
+There's nothing in the hole
+anymore.
+
+[stage_apart_e2f_msg_e #005]
+This note...? It must be from
+the person who lived here.
+
+[stage_apart_e2f_msg_e #006]
+[TITLE][PARA][INDENT]Three needles stand of
+three different heights.
+The fat, the tall and the thin.
+From slow to fast they
+move to the right.
+Scott rests not on three,
+but fifteen.
+
+[stage_apart_e2f_msg_e #007]
+[INDENT]The scars from the past shall
+remove the nail that stops Time.
+
+[stage_apart_e2f_msg_e #008]
+What's this...?
+
+[stage_apart_e2f_msg_e #009]
+[TITLE][INDENT]Henry
+Mildred
+Scott
+
+[stage_apart_e2f_msg_e #010]
+The clock is stopped at [VAR:0]:[VAR:1]
+and 15 seconds.
+
+[stage_apart_e2f_msg_e #011]
+The clock is stopped at [VAR:0]:[VAR:1]
+and 15 seconds.There are scratches on the floor
+and walls. It looks like something
+heavy was dragged here.
+
+[stage_apart_e2f_msg_e #012]
+Will you push the clock?[CHOICE]Yes.[CHOICE]No.
+
+[stage_apart_e2f_msg_e #013]
+No matter how hard I push,
+it doesn't move.
+It's like it's stuck to the ground.
+
+[stage_apart_e2f_msg_e #014]
+There's a trash chute.It's so dark I can't see anything.There's some kind of strange
+garbage stuck in the hole.
+
+[stage_apart_e2f_msg_e #015]
+Maybe if I drop something heavy
+from above...
+
+[stage_apart_e2f_msg_e #016]
+There's nothing in the hole.
+
+[stage_apart_e2f_msg_e #017]
+I think I can get into the building
+next door if I go through the
+window in front of me.

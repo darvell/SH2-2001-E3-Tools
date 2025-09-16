@@ -1,0 +1,159 @@
+[stage_labyrinth_n_msg_e #000]
+莱
+
+[stage_labyrinth_n_msg_e #001]
+[INDENT]This man was hung for the
+crime of murder. Justice and
+revenge have been served.
+
+[stage_labyrinth_n_msg_e #002]
+[INDENT]This man was hung for the
+crime of thievery. Justice and
+revenge have been served.
+
+[stage_labyrinth_n_msg_e #003]
+[INDENT]This man was hung for the
+crime of kidnapping. Justice and
+revenge have been served.
+
+[stage_labyrinth_n_msg_e #004]
+[INDENT]This man was hung for the
+crime of swindling. Justice and
+revenge have been served.
+
+[stage_labyrinth_n_msg_e #005]
+[INDENT]This man was hung for the
+crime of embezzlement. Justice
+and revenge have been served.
+
+[stage_labyrinth_n_msg_e #006]
+[INDENT]This man was hung for the
+crime of bodily injury. Justice
+and revenge have been served.
+
+[stage_labyrinth_n_msg_e #007]
+[INDENT]This man was hung for the crime of counterfeiting. Justice and revenge have been served.
+
+[stage_labyrinth_n_msg_e #008]
+[INDENT]This man was hung for the
+crime of arson. Justice and
+revenge have been served.
+
+[stage_labyrinth_n_msg_e #009]
+[PARA][INDENT]Please someone save me from
+this torture.[PARA][INDENT]I have killed no one.
+He is the one who killed.[PARA][INDENT]I have deceived from no one.
+He is the one who deceived.[PARA][INDENT]I have injured no one.
+He is the one who injured.[PARA][INDENT]I have abducted no one.
+He is the one who abducted.[PARA][INDENT]I have forged nothing.
+He is the one who forged.[PARA][INDENT]I stole nothing.
+I have been falsely accused.[PARA][INDENT]I have committed no crime.
+
+[stage_labyrinth_n_msg_e #010]
+[TITLE][PARA][INDENT]Dead men, dead men
+swinging in a tree
+How many dead men
+do you see?
+Tongue turned blue and
+face gone grey
+Watch them as they
+twist and sway[TITLE][PARA][INDENT]The first one killed
+the butcher man
+Then cooked him in
+the frying pan
+Served him to his hungry guests
+And gave them seconds on request[TITLE][PARA][INDENT]The next one with his smile
+and sweets
+Stole poor children off the streets
+To men who dressed unsavory
+He sold them into slavery[TITLE][PARA][INDENT]Breaking into a home at night
+The thief he had a nasty fright
+Filled his foolish head with ale
+Woke in the morn
+in the county jail[TITLE][PARA][INDENT]The artist with his daunting skill
+Tried his hand at painting bills
+But caught in rain he was undone
+When the ink he'd use did
+start to run[TITLE][PARA][INDENT]With promises of great return
+Taking gold he did not earn
+Bundled it up out of sight
+Quietly slipped off into night[TITLE][PARA][INDENT]Three houses into ashes burned
+The sheriff with no place to turn
+Did spy a stranger to his town
+Locked him up and beat him down[TITLE][PARA][INDENT]Dead men, dead men
+swinging in a tree
+How many dead men
+do you see?
+Six feet long and
+six men wide
+Round their necks
+the noose be tied
+
+[stage_labyrinth_n_msg_e #011]
+[PARA][INDENT] I do not wish to die.
+But tomorrow I will climb
+the thirteen steps.[PARA][INDENT] Please someone - answer me,
+Why must I die come the morning?[PARA][INDENT] bshe man imprisoned beside me
+believed me. Because they're
+all insane, that's why. he said.
+Of course I know his opinion
+will change nothing. Now you
+know why I struck out at them,
+he muttered.[PARA][INDENT] The man who was executed
+yesterday, the one who had
+said his job was to sell dreams
+said that was not true.[PARA][INDENT] But the man who is to be executed
+the day after tomorrow for stealing
+children shouted back that it was
+true.[PARA][INDENT] The man who was hung today
+did not answer. They'll kill me
+either way he said. He was
+caught embezzling public money,
+so he hasn't  any hope for mercy. [PARA][INDENT] The man who is always quietly
+smiling to himself said I am
+happy for I will soon be with her.[PARA][INDENT] I do not wish to die.
+I long only to return home.
+But I know it is not to be.
+Though I have done nothing, this
+crime has been thrust upon me.[PARA][INDENT] Someone save me. This is not
+punishment. They are bloodthirsty
+and I am their sacrificial lamb!
+
+[stage_labyrinth_n_msg_e #012]
+There is a rope hanging from
+the ceiling.Will you pull it?
+
+[stage_labyrinth_n_msg_e #013]
+[PARA][INDENT]Pull ye but once on
+a rope's frayed end
+Go and return and
+the error be mended[PARA][INDENT]Beware ye though
+the punishment sended
+
+[stage_labyrinth_n_msg_e #014]
+I can't turn the lever unless
+I remove the manacles
+
+[stage_labyrinth_n_msg_e #015]
+[INDENT]Eddie Dombrowski
+
+[stage_labyrinth_n_msg_e #016]
+[INDENT]Angela Orosco
+
+[stage_labyrinth_n_msg_e #017]
+[INDENT]James Sunderland
+
+[stage_labyrinth_n_msg_e #018]
+Maria?
+
+[stage_labyrinth_n_msg_e #019]
+Maria...?
+
+[stage_labyrinth_n_msg_e #020]
+Maria, no...
+
+[stage_labyrinth_n_msg_e #021]
+What happened to you?
+
+[stage_labyrinth_n_msg_e #022]
+Why...why...

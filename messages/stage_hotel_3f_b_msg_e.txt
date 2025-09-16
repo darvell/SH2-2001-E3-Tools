@@ -1,0 +1,9 @@
+[stage_hotel_3f_b_msg_e #000]
+b
+
+[stage_hotel_3f_b_msg_e #001]
+There's a VCR here.
+It looks like I'll be able to use it.
+
+[stage_hotel_3f_b_msg_e #002]
+I took a video tape from the VCR.

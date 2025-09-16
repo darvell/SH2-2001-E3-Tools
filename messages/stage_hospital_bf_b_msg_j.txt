@@ -1,0 +1,255 @@
+[stage_hospital_bf_b_msg_j #000]
+鋸
+
+[stage_hospital_bf_b_msg_j #001]
+棚の中にはいろいろなものが
+詰め込んであるしかし役に立ちそうなものはない
+
+[stage_hospital_bf_b_msg_j #002]
+棚らしきものが置かれている中には何も入っていないようだ
+
+[stage_hospital_bf_b_msg_j #003]
+棚を動かしますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hospital_bf_b_msg_j #004]
+[PARA][INDENT]いんちょうせせいのしりょかんのかぎ
+あそびにいったときにかくした
+いのるおんなのひとのうしろにこそりと
+ひろったけれどぬすでいない
+わるものあつかいしたむくいだ
+
+[stage_hospital_bf_b_msg_j #005]
+[ITEM_STYLE_ON]銅の指輪[STYLE_OFF]を手に入れた
+
+[stage_hospital_bf_b_msg_j #006]
+[ITEM_STYLE_ON]地下倉庫の鍵[STYLE_OFF]を使った
+
+[stage_hospital_bf_b_msg_j #007]
+ジェイムス！
+
+[stage_hospital_bf_b_msg_j #008]
+メアリー！
+
+[stage_hospital_bf_b_msg_j #009]
+いやマリアか……
+また まちがえたな
+
+[stage_hospital_bf_b_msg_j #010]
+悪い
+
+[stage_hospital_bf_b_msg_j #011]
+でも 生きていて良かった
+
+[stage_hospital_bf_b_msg_j #012]
+でも！？
+
+[stage_hospital_bf_b_msg_j #013]
+でもって何！
+
+[stage_hospital_bf_b_msg_j #014]
+私が生きているってことは
+その程度なの？
+
+[stage_hospital_bf_b_msg_j #015]
+ひどいじゃない
+死にそうになったのよ
+
+[stage_hospital_bf_b_msg_j #016]
+どうして助けに
+来てくれなかったの！
+
+[stage_hospital_bf_b_msg_j #017]
+メアリーメアリーって
+そんなに死んだ女が大事？
+
+[stage_hospital_bf_b_msg_j #018]
+泣きそうになったのよ
+死にそうになったんだから
+
+[stage_hospital_bf_b_msg_j #019]
+私なんて どうでもいいの？
+
+[stage_hospital_bf_b_msg_j #020]
+いや そんなことはない
+
+[stage_hospital_bf_b_msg_j #021]
+じゃあ一緒にいてよ
+
+[stage_hospital_bf_b_msg_j #022]
+見捨てないでよ
+
+[stage_hospital_bf_b_msg_j #023]
+だって私のこと
+見てたじゃない
+
+[stage_hospital_bf_b_msg_j #024]
+ローラは？
+見つかった？
+
+[stage_hospital_bf_b_msg_j #025]
+一度は
+だけど逃げられた
+
+[stage_hospital_bf_b_msg_j #026]
+探しに行かなきゃ
+
+[stage_hospital_bf_b_msg_j #027]
+あの子にこだわるんだな
+知り合い？
+
+[stage_hospital_bf_b_msg_j #028]
+初対面
+
+[stage_hospital_bf_b_msg_j #029]
+だって かわいそうじゃない
+……一人で
+
+[stage_hospital_bf_b_msg_j #030]
+それに……何となくね
+
+[stage_hospital_bf_b_msg_j #031]
+助けてあげなきゃ
+いけない気がするの
+
+[stage_hospital_bf_b_msg_j #032]
+紳士淑女の皆様
+お待たせしました
+
+[stage_hospital_bf_b_msg_j #033]
+“トリック・オア・トリート”の
+時間です
+
+[stage_hospital_bf_b_msg_j #034]
+クイズに見事 正解して
+賞品を手に入れるか？
+
+[stage_hospital_bf_b_msg_j #035]
+それとも間違えて
+罰を受けるのか？
+
+[stage_hospital_bf_b_msg_j #036]
+それは解答者の知力次第
+
+[stage_hospital_bf_b_msg_j #037]
+今日の幸福で不幸な
+挑戦者はジェイムス！
+
+[stage_hospital_bf_b_msg_j #038]
+ジェイムス・サンダーランドです
+
+[stage_hospital_bf_b_msg_j #039]
+心の準備はよろしいですか？
+
+[stage_hospital_bf_b_msg_j #040]
+では 早速ですが第１問
+
+[stage_hospital_bf_b_msg_j #041]
+メリーゴーランド
+お化け屋敷
+
+[stage_hospital_bf_b_msg_j #042]
+ジェットコースター
+観覧車に コーヒーカップ
+
+[stage_hospital_bf_b_msg_j #043]
+子供も大人も大喜び
+
+[stage_hospital_bf_b_msg_j #044]
+楽しい楽しい遊園地が
+この町にあります
+
+[stage_hospital_bf_b_msg_j #045]
+さて問題
+この遊園地の名前は何でしょう？
+
+[stage_hospital_bf_b_msg_j #046]
+１番 ファンタジー・ランド
+
+[stage_hospital_bf_b_msg_j #047]
+２番 サイレントヒル・
+アミューズメントパーク
+
+[stage_hospital_bf_b_msg_j #048]
+３番 レイクサイド・
+アミューズメントパーク
+
+[stage_hospital_bf_b_msg_j #049]
+休まず続けて第２問
+
+[stage_hospital_bf_b_msg_j #050]
+この町で陰惨な殺人事件が
+起きました
+
+[stage_hospital_bf_b_msg_j #051]
+路上で遊んでいた幼い兄妹が
+斧でバラバラに
+
+[stage_hospital_bf_b_msg_j #052]
+裂ける皮膚 砕ける骨
+飛び散る血 そして流される涙
+
+[stage_hospital_bf_b_msg_j #053]
+かわいそうなことです……
+
+[stage_hospital_bf_b_msg_j #054]
+罪深き者に復讐を！
+死の制裁を！
+
+[stage_hospital_bf_b_msg_j #055]
+さて この兄妹を殺した犯人は
+いったい誰でしょう？
+
+[stage_hospital_bf_b_msg_j #056]
+１番 ウォルター・サリバン
+
+[stage_hospital_bf_b_msg_j #057]
+２番 スコット・フェアバンクス
+
+[stage_hospital_bf_b_msg_j #058]
+３番 エリック・ゲイン
+
+[stage_hospital_bf_b_msg_j #059]
+そして最後の第３問
+
+[stage_hospital_bf_b_msg_j #060]
+湖の南側に位置する寂れた
+住宅地 サウス・ヴェイル地区
+
+[stage_hospital_bf_b_msg_j #061]
+ここから リゾート街の中心である
+湖の北西岸にある
+
+[stage_hospital_bf_b_msg_j #062]
+ペイルヴィル地区に行くための
+道は一本しかありません
+
+[stage_hospital_bf_b_msg_j #063]
+一本だけ
+他には全くなし
+
+[stage_hospital_bf_b_msg_j #064]
+それでは 問題です
+この道の名前は？
+
+[stage_hospital_bf_b_msg_j #065]
+１番 バックマン・ロード
+
+[stage_hospital_bf_b_msg_j #066]
+２番 レンデル・ストリート
+
+[stage_hospital_bf_b_msg_j #067]
+３番 ネイサン・アベニュー
+
+[stage_hospital_bf_b_msg_j #068]
+問題は以上で終わりです
+
+[stage_hospital_bf_b_msg_j #069]
+さあ 答えはわかりましたか？
+
+[stage_hospital_bf_b_msg_j #070]
+わかったら 豪華賞品の待つ
+３階倉庫へどうぞ！
+
+[stage_hospital_bf_b_msg_j #071]
+でも気を付けてください
+間違えたら……

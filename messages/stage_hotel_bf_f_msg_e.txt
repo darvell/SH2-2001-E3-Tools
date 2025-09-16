@@ -1,0 +1,16 @@
+[stage_hotel_bf_f_msg_e #000]
+«$00A1»
+
+[stage_hotel_bf_f_msg_e #001]
+I push the button but nothing
+happens.
+
+[stage_hotel_bf_f_msg_e #002]
+There are a variety of canned
+foods here.
+
+[stage_hotel_bf_f_msg_e #003]
+There's a can with no label on it.
+
+[stage_hotel_bf_f_msg_e #004]
+There was a light bulb in the can.

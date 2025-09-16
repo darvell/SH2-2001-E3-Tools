@@ -1,0 +1,160 @@
+[stage_hotel_3f_f_msg_e #000]
+気
+
+[stage_hotel_3f_f_msg_e #001]
+I push the button but nothing
+happens.
+
+[stage_hotel_3f_f_msg_e #002]
+There's a VCR here.
+It looks like I'll be able to use it.
+
+[stage_hotel_3f_f_msg_e #003]
+I took a video tape from the VCR.
+
+[stage_hotel_3f_f_msg_e #004]
+Are you taping again?
+C'mon...
+
+[stage_hotel_3f_f_msg_e #005]
+I don't know why, but I just
+love it here.
+
+[stage_hotel_3f_f_msg_e #006]
+It's so peaceful.
+
+[stage_hotel_3f_f_msg_e #007]
+You know what I heard?
+
+[stage_hotel_3f_f_msg_e #008]
+This whole area used to be a
+sacred place.
+
+[stage_hotel_3f_f_msg_e #009]
+I think I can see why.
+
+[stage_hotel_3f_f_msg_e #010]
+It's too bad we have to leave...
+
+[stage_hotel_3f_f_msg_e #011]
+Please promise you'll take me
+again, James.
+
+[stage_hotel_3f_f_msg_e #012]
+Mary....
+
+[stage_hotel_3f_f_msg_e #013]
+So there you are, James.
+
+[stage_hotel_3f_f_msg_e #014]
+Did you get the letter?
+Did you find Mary?
+
+[stage_hotel_3f_f_msg_e #015]
+If not, let's get going already.
+
+[stage_hotel_3f_f_msg_e #016]
+Okay?
+
+[stage_hotel_3f_f_msg_e #017]
+Laura...
+Mary's gone.
+
+[stage_hotel_3f_f_msg_e #018]
+She...
+She's dead.
+
+[stage_hotel_3f_f_msg_e #019]
+Liar!
+
+[stage_hotel_3f_f_msg_e #020]
+That's a lie!
+
+[stage_hotel_3f_f_msg_e #021]
+No, it's true...
+
+[stage_hotel_3f_f_msg_e #022]
+She..she died 'cause she was sick?
+
+[stage_hotel_3f_f_msg_e #023]
+No.
+
+[stage_hotel_3f_f_msg_e #024]
+I killed her.
+
+[stage_hotel_3f_f_msg_e #025]
+You killer!
+
+[stage_hotel_3f_f_msg_e #026]
+Why'd you do it?!
+I hate you!!
+
+[stage_hotel_3f_f_msg_e #027]
+I want her back!
+Give her back to me!
+
+[stage_hotel_3f_f_msg_e #028]
+I knew it!
+You didn't care about her!
+
+[stage_hotel_3f_f_msg_e #029]
+I hate you, James!
+I hate you! I hate you! I hate you!
+
+[stage_hotel_3f_f_msg_e #030]
+She was always waiting for you...
+Why...why....
+
+[stage_hotel_3f_f_msg_e #031]
+I'm sorry...
+
+[stage_hotel_3f_f_msg_e #032]
+The Mary you know isn't here.
+
+[stage_hotel_3f_f_msg_e #033]
+Laura, I'm sorry.
+
+[stage_hotel_3f_f_msg_e #034]
+James.
+Where are you?
+
+[stage_hotel_3f_f_msg_e #035]
+I'm waiting.
+I'm waiting for you.
+
+[stage_hotel_3f_f_msg_e #036]
+Please come to me.
+
+[stage_hotel_3f_f_msg_e #037]
+Do you hate me?
+
+[stage_hotel_3f_f_msg_e #038]
+Is that why you won't come?
+
+[stage_hotel_3f_f_msg_e #039]
+James...
+James?
+
+[stage_hotel_3f_f_msg_e #040]
+Please hurry.
+
+[stage_hotel_3f_f_msg_e #041]
+Are you lost?
+
+[stage_hotel_3f_f_msg_e #042]
+I'm near.
+I'm waiting nearby, James.
+
+[stage_hotel_3f_f_msg_e #043]
+Please.
+I want to see you, James.
+
+[stage_hotel_3f_f_msg_e #044]
+Can't you hear me?
+
+[stage_hotel_3f_f_msg_e #045]
+James...
+Please, James...
+
+[stage_hotel_3f_f_msg_e #046]
+James...

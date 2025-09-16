@@ -1,0 +1,46 @@
+[common_msg_j #000]
+〃
+
+[common_msg_j #001]
+はい
+
+[common_msg_j #002]
+いいえ
+
+[common_msg_j #003]
+暗くて地図を見ることはできない
+
+[common_msg_j #004]
+ここの地図は持っていない
+
+[common_msg_j #005]
+鍵がかかっている
+
+[common_msg_j #006]
+鍵を開けた
+
+[common_msg_j #007]
+鍵が壊れているようだ
+開けることはできない
+
+[common_msg_j #008]
+この扉を開けることはできない
+
+[common_msg_j #009]
+これは……？これを見ていると
+頭の中をまさぐられるような……奇妙な感じを受ける
+
+[common_msg_j #010]
+[ITEM_STYLE_ON]ハンドガンの弾[STYLE_OFF]を手に入れた
+
+[common_msg_j #011]
+[ITEM_STYLE_ON]ショットガンの弾[STYLE_OFF]を手に入れた
+
+[common_msg_j #012]
+[ITEM_STYLE_ON]狩猟用ライフルの弾[STYLE_OFF]を手に入れた
+
+[common_msg_j #013]
+[ITEM_STYLE_ON]栄養ドリンク[STYLE_OFF]を手に入れた
+
+[common_msg_j #014]
+[ITEM_STYLE_ON]携帯用救急キット[STYLE_OFF]を手に入れた

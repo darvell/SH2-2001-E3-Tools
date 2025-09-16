@@ -1,0 +1,90 @@
+[stage_apart_e2f_msg_j #000]
+λ
+
+[stage_apart_e2f_msg_j #001]
+今のは！？
+北の方から聞こえてきたが……？
+
+[stage_apart_e2f_msg_j #002]
+死んでいる
+誰がこんなことを……
+
+[stage_apart_e2f_msg_j #003]
+暗くてよくわからないが
+穴の奥に何かあるような気がする調べますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_apart_e2f_msg_j #004]
+穴の中にはもう何もないようだ
+
+[stage_apart_e2f_msg_j #005]
+このメモは……？
+この部屋の住人のものだろうか
+
+[stage_apart_e2f_msg_j #006]
+[TITLE][PARA][INDENT]三人の背丈は三つの指だ。
+それはチビデブ、ノッポにガーリガリ。
+のんびり、フツーにせわしなく動け。
+３でないスコットは１５でおやすみ。
+
+[stage_apart_e2f_msg_j #007]
+時計の側面に何か書いてある[INDENT]昔を語る傷痕は
+動きを止める釘を抜く
+
+[stage_apart_e2f_msg_j #008]
+これは……？
+
+[stage_apart_e2f_msg_j #009]
+[TITLE][INDENT]ヘンリー
+ミルドレッド
+スコット
+
+[stage_apart_e2f_msg_j #010]
+時計は[VAR:0]時[VAR:1]分１５秒を
+指したまま止まっている
+
+[stage_apart_e2f_msg_j #011]
+時計は[VAR:0]時[VAR:1]分１５秒を
+指したまま止まっている文字盤の覆いは閉じられていて
+時計の針に触れることはできない
+
+[stage_apart_e2f_msg_j #012]
+床や壁には何かを
+引きずったような跡がある
+
+[stage_apart_e2f_msg_j #013]
+時計を押しますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_apart_e2f_msg_j #014]
+時計は床に根づいているかのように
+押しても少しも動こうとしない
+
+[stage_apart_e2f_msg_j #015]
+ダストシュートがある暗くて何も見えない穴の途中に奇妙なゴミが引っかかっている
+
+[stage_apart_e2f_msg_j #016]
+何か重いものを上から落とせば……
+
+[stage_apart_e2f_msg_j #017]
+穴の中には何もない
+
+[stage_apart_e2f_msg_j #018]
+目の前の窓から隣の建物に
+入ることができそうだ
+
+[stage_apart_e2f_msg_j #019]
+[ITEM_STYLE_ON]時計の鍵[STYLE_OFF]を手に入れた
+
+[stage_apart_e2f_msg_j #020]
+[ITEM_STYLE_ON]ライト[STYLE_OFF]を手に入れた
+
+[stage_apart_e2f_msg_j #021]
+[ITEM_STYLE_ON]アパート２０２号室の鍵[STYLE_OFF]を手に入れた
+
+[stage_apart_e2f_msg_j #022]
+[ITEM_STYLE_ON]時計の鍵[STYLE_OFF]を使った
+
+[stage_apart_e2f_msg_j #023]
+[ITEM_STYLE_ON]アパート２０２号室の鍵[STYLE_OFF]を使った
+
+[stage_apart_e2f_msg_j #024]
+[ITEM_STYLE_ON]非常階段の鍵[STYLE_OFF]を使った

@@ -1,0 +1,182 @@
+[stage_hotel_1f_f_msg_e #000]
+鞘
+
+[stage_hotel_1f_f_msg_e #001]
+I push the button but nothing
+happens.
+
+[stage_hotel_1f_f_msg_e #002]
+Just a normal piano.
+Nothing to worry about.
+
+[stage_hotel_1f_f_msg_e #003]
+[PARA][INDENT]Mr. James Sunderland,
+The videotape you forgot here
+is being kept in the office on
+the 1st floor.
+
+[stage_hotel_1f_f_msg_e #004]
+There's a music box here.
+
+[stage_hotel_1f_f_msg_e #005]
+I made the music box play.[CHOICE]Yes.[CHOICE]No.
+
+[stage_hotel_1f_f_msg_e #006]
+The music doesn't seem quite
+right. It seems like something
+is missing.
+
+[stage_hotel_1f_f_msg_e #007]
+[INDENT]Even so, I still want to believe
+that she was happy.
+
+[stage_hotel_1f_f_msg_e #008]
+[INDENT]Twas shameful greed did stain
+her shoe with blood.
+
+[stage_hotel_1f_f_msg_e #009]
+[INDENT]Beauty - Both a blessing
+and a curse thou be.
+
+[stage_hotel_1f_f_msg_e #010]
+[INDENT]I'm waiting.What's this...?Room 312... That's the room
+Mary and I stayed in...Mary, are you there?
+Or maybe...The key to the room where
+Mary and I stayed...
+
+[stage_hotel_1f_f_msg_e #011]
+Did I scare you?
+
+[stage_hotel_1f_f_msg_e #012]
+Yeah, you did.
+
+[stage_hotel_1f_f_msg_e #013]
+You're here to find Mary,
+aren't you, James?
+
+[stage_hotel_1f_f_msg_e #014]
+Well...have you?
+
+[stage_hotel_1f_f_msg_e #015]
+No...is that why you're here, too?
+
+[stage_hotel_1f_f_msg_e #016]
+She's here, isn't she?
+
+[stage_hotel_1f_f_msg_e #017]
+If you know where she is, tell me!
+
+[stage_hotel_1f_f_msg_e #018]
+I'm tired of walking.
+
+[stage_hotel_1f_f_msg_e #019]
+I wish I knew...
+
+[stage_hotel_1f_f_msg_e #020]
+But she said it in her letter...
+
+[stage_hotel_1f_f_msg_e #021]
+What letter!?
+
+[stage_hotel_1f_f_msg_e #022]
+...Wanna read it?
+
+[stage_hotel_1f_f_msg_e #023]
+But don't tell Rachel, okay?
+
+[stage_hotel_1f_f_msg_e #024]
+Who's Rachel?
+
+[stage_hotel_1f_f_msg_e #025]
+She was our nurse.
+
+[stage_hotel_1f_f_msg_e #026]
+I took the letter from her locker.
+
+[stage_hotel_1f_f_msg_e #027]
+My dearest Laura, I'm leaving this
+letter with Rachel to give to you
+after I'm gone.
+
+[stage_hotel_1f_f_msg_e #028]
+I'm far away now.
+In a quiet, beautiful place.
+
+[stage_hotel_1f_f_msg_e #029]
+Please forgive me for not saying
+goodbye before I left.
+
+[stage_hotel_1f_f_msg_e #030]
+Be well, Laura.
+
+[stage_hotel_1f_f_msg_e #031]
+Don't be too hard on the sisters.
+
+[stage_hotel_1f_f_msg_e #032]
+And Laura, about James...
+I know you hate him because you
+think he isn't nice to me, but
+please give him a chance. It's true
+he may be a little surly sometimes,
+and he doesn't laugh much. But
+underneath he's really a sweet
+person.
+
+[stage_hotel_1f_f_msg_e #033]
+Laura...
+I love you like my very own
+daughter.
+
+[stage_hotel_1f_f_msg_e #034]
+If things had worked out
+differently, I was hoping to
+adopt you.
+
+[stage_hotel_1f_f_msg_e #035]
+Happy 8th birthday, Laura.
+Your friend forever, -Mary
+
+[stage_hotel_1f_f_msg_e #036]
+Laura...How old are you?
+
+[stage_hotel_1f_f_msg_e #037]
+Um, I turned eight last week.
+
+[stage_hotel_1f_f_msg_e #038]
+So Mary couldn't have died..
+three years ago...
+
+[stage_hotel_1f_f_msg_e #039]
+Could she really be here?
+
+[stage_hotel_1f_f_msg_e #040]
+Is that the quiet, beautiful place
+she was talking about?
+
+[stage_hotel_1f_f_msg_e #041]
+Me and Mary talked a lot about
+Silent Hill.
+
+[stage_hotel_1f_f_msg_e #042]
+She even showed me all her
+pictures. She really wanted to
+come back.
+
+[stage_hotel_1f_f_msg_e #043]
+That's why I'm here.
+
+[stage_hotel_1f_f_msg_e #044]
+Maybe you'll get it when you see
+the other letter...
+
+[stage_hotel_1f_f_msg_e #045]
+The one Mary...huh?
+
+[stage_hotel_1f_f_msg_e #046]
+Huh...? I must have dropped it!
+
+[stage_hotel_1f_f_msg_e #047]
+Laura...
+
+[stage_hotel_1f_f_msg_e #048]
+I gotta find it!

@@ -1,0 +1,97 @@
+[stage_labyrinth_e_msg_j #000]
+д
+
+[stage_labyrinth_e_msg_j #001]
+[PARA][INDENT] [HIDE]部屋の中で[HIDE]、あ[HIDE]お[HIDE]向けに[HIDE]な[HIDE]って倒れている
+男性の死体を発見した。
+[HIDE]被[HIDE]害者はトーマス・オラ[HIDE]スコさ[HIDE]ん[HIDE]（３[HIDE]９才、
+木材伐採業）。[PARA][INDENT] 首前面、及び、左上半身に計４つの、
+鋭利な刃物による刺し傷[HIDE]があ[HIDE]り、これらが
+死亡の原因と思われる。死[HIDE]亡[HIDE]推定時刻は
+午後１１時[HIDE]か[HIDE]ら午前０時半。[PARA][INDENT] 部屋の中には争った形跡があり、死亡時に
+使われた凶器も発見されていないことから、
+警察はこ[HIDE]れ[HIDE]を殺人事件と断定、捜査を開始
+した。[PARA][INDENT] 部屋の中にあった金銭は手をつけられて
+おらず、ま[HIDE]たトー[HIDE]マスさんは飲酒中の暴行や
+麻薬の所持及び使用などによる前科が数件
+ある[HIDE]ことから[HIDE]、警[HIDE]察は[HIDE]強盗ではな[HIDE]く、[HIDE]そう
+い[HIDE]ったトラブ[HIDE]ルや怨恨が原因[HIDE]ではないかと
+見ている。[HIDE]
+
+[stage_labyrinth_e_msg_j #002]
+怪物は死んでいる
+
+[stage_labyrinth_e_msg_j #003]
+いや！
+やめて パパ！
+
+[stage_labyrinth_e_msg_j #004]
+ケガはないか？
+
+[stage_labyrinth_e_msg_j #005]
+アンジェラ？
+落ちつくんだ
+
+[stage_labyrinth_e_msg_j #006]
+命令しないで
+
+[stage_labyrinth_e_msg_j #007]
+命令するつもりはない
+
+[stage_labyrinth_e_msg_j #008]
+私のためって言いたいの？
+
+[stage_labyrinth_e_msg_j #009]
+なぁに じゃあ
+それでお優しいつもり？
+
+[stage_labyrinth_e_msg_j #010]
+わかってるのよ
+裏があるんでしょ
+
+[stage_labyrinth_e_msg_j #011]
+下心が
+
+[stage_labyrinth_e_msg_j #012]
+そんなつもりはない
+
+[stage_labyrinth_e_msg_j #013]
+言い訳？ ごまかし？
+本音 出したらどう
+
+[stage_labyrinth_e_msg_j #014]
+あの男みたいに叩けば？
+殴って思い通りにしたら
+
+[stage_labyrinth_e_msg_j #015]
+相手の気持ちなんて
+どうせ考えないんだから
+
+[stage_labyrinth_e_msg_j #016]
+あんたたちみたいなクズ
+
+[stage_labyrinth_e_msg_j #017]
+アンジェラ……
+
+[stage_labyrinth_e_msg_j #018]
+触らないで！
+
+[stage_labyrinth_e_msg_j #019]
+気持ち悪い！
+
+[stage_labyrinth_e_msg_j #020]
+メアリーは死んだって
+言ったわよね？
+
+[stage_labyrinth_e_msg_j #021]
+……病死だ
+
+[stage_labyrinth_e_msg_j #022]
+嘘つき！
+
+[stage_labyrinth_e_msg_j #023]
+わかるもの
+
+[stage_labyrinth_e_msg_j #024]
+いらなくなったんでしょ
+代わりでもできたの？

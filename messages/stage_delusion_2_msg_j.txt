@@ -1,0 +1,2 @@
+[stage_delusion_2_msg_j #000]
+"穴の中は暗く何も見えない飛び降りますか？[CHOICE]はい[CHOICE]いいえ

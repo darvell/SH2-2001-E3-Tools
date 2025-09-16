@@ -1,0 +1,77 @@
+[stage_hotel_fire_msg_e #000]
+П
+
+[stage_hotel_fire_msg_e #001]
+Mama!
+
+[stage_hotel_fire_msg_e #002]
+Mama, I was looking for you.
+
+[stage_hotel_fire_msg_e #003]
+Now you're the only one left.
+
+[stage_hotel_fire_msg_e #004]
+Maybe then...
+Maybe then I can rest.
+
+[stage_hotel_fire_msg_e #005]
+Mama, why are you running away?
+
+[stage_hotel_fire_msg_e #006]
+You're not Mama.
+
+[stage_hotel_fire_msg_e #007]
+It's you...
+I, I'm sorry...
+
+[stage_hotel_fire_msg_e #008]
+Angela, no....
+
+[stage_hotel_fire_msg_e #009]
+Thank you for saving me...
+
+[stage_hotel_fire_msg_e #010]
+But I wish you hadn't.
+
+[stage_hotel_fire_msg_e #011]
+Even Mama said it....
+
+[stage_hotel_fire_msg_e #012]
+I deserved what happened...
+
+[stage_hotel_fire_msg_e #013]
+No Angela, that's wrong!
+
+[stage_hotel_fire_msg_e #014]
+No. Don't pity me.
+I'm not worth it...
+
+[stage_hotel_fire_msg_e #015]
+Or maybe you think you can save
+me? Will you love me?
+
+[stage_hotel_fire_msg_e #016]
+Take care of me?
+Heal all my pain?
+
+[stage_hotel_fire_msg_e #017]
+That's what I thought.
+
+[stage_hotel_fire_msg_e #018]
+James.
+Give me back that knife.
+
+[stage_hotel_fire_msg_e #019]
+No...I won't.
+
+[stage_hotel_fire_msg_e #020]
+Saving it for yourself?
+
+[stage_hotel_fire_msg_e #021]
+Me? No...I'd never kill myself...
+
+[stage_hotel_fire_msg_e #022]
+It's hot as hell in here.
+
+[stage_hotel_fire_msg_e #023]
+You see it too?

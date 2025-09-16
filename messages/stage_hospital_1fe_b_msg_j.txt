@@ -1,0 +1,9 @@
+[stage_hospital_1fe_b_msg_j #000]
+Q
+
+[stage_hospital_1fe_b_msg_j #001]
+壊れたのか ボタンを押しても
+エレベーターに反応はない
+
+[stage_hospital_1fe_b_msg_j #002]
+[ITEM_STYLE_ON]病院玄関の鍵[STYLE_OFF]を手に入れた

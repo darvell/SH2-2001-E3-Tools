@@ -1,0 +1,12 @@
+[stage_apart_stair_msg_j #000]
+b
+
+[stage_apart_stair_msg_j #001]
+階段は壊れていて
+これ以上 上ることはできない
+
+[stage_apart_stair_msg_j #002]
+[ITEM_STYLE_ON]アパートの地図[STYLE_OFF]を手に入れた
+
+[stage_apart_stair_msg_j #003]
+[ITEM_STYLE_ON]西側アパートの地図[STYLE_OFF]を手に入れた

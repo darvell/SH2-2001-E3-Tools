@@ -1,0 +1,40 @@
+[stage_apart_w2f_msg_j #000]
+″
+
+[stage_apart_w2f_msg_j #001]
+扉にはメモが貼ってある
+
+[stage_apart_w2f_msg_j #002]
+[PARA][INDENT]ティムへ
+
+急用ができてしまったので、
+出かけてきます。[PARA][INDENT] 家の鍵は、デビットおじさんに
+預けてあります（デビットおじさ
+んの家はわかりますよね？ １階
+の階段のそばの部屋です）。
+できるだけ早く帰ってくるので、
+留守番していてください。
+
+[stage_apart_w2f_msg_j #003]
+便器の中に
+何か詰まっているようだ取りますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_apart_w2f_msg_j #004]
+財布のようだ
+メモらしきものが入っている
+
+[stage_apart_w2f_msg_j #005]
+他に気になるようなものはないこれ以上調べても無意味だ
+
+[stage_apart_w2f_msg_j #006]
+金庫がある
+扉は堅く閉じている
+
+[stage_apart_w2f_msg_j #007]
+金庫の中には何もない
+
+[stage_apart_w2f_msg_j #008]
+[ITEM_STYLE_ON]アパート階段の鍵[STYLE_OFF]を手に入れた
+
+[stage_apart_w2f_msg_j #009]
+[ITEM_STYLE_ON]ライン家の鍵[STYLE_OFF]を使った

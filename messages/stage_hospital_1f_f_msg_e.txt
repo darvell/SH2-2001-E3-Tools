@@ -1,0 +1,87 @@
+[stage_hospital_1f_f_msg_e #000]
+寝
+
+[stage_hospital_1f_f_msg_e #001]
+Maria and Laura are still in here.
+I can't just throw them away.
+
+[stage_hospital_1f_f_msg_e #002]
+There's something like a card
+here.
+
+[stage_hospital_1f_f_msg_e #003]
+[PARA][INDENT][Jack Davis][PARA][INDENT]He has attempted suicide three
+times in the past for reasons
+unknown. Although he is normally
+a model patient who follows
+doctor's and nurse's orders, he
+must be watched closely due to
+his past pattern of sudden and
+violent suicide attempts.[PARA][INDENT][Joseph Barkin][PARA][INDENT]His illness seems to be rooted in
+the fact that he believes he is
+guilty of causing his daughter's
+death. His symptoms suggest a
+pyschotic break and paranoid
+delusions. Normally calm, but has
+a tendency towards violence when
+excited.[PARA][INDENT][Joshua Lewis][PARA][INDENT]History of hospitalization as well
+as numerous assault, battery and
+other violent offenses. He has a
+strong persecution complex and
+a tendency to solve things
+through violence. Extreme caution
+necessary.
+
+[stage_hospital_1f_f_msg_e #004]
+It seems to be about the patients
+hospitalized here.
+
+[stage_hospital_1f_f_msg_e #005]
+Someting is written on it.
+
+[stage_hospital_1f_f_msg_e #006]
+[PARA][INDENT] The potential for this illness
+exists in all people and, under
+the right circumstances, any
+man or woman would be driven,
+like him, to the other side.[PARA][INDENT] The other side perhaps may
+not be the best way to phrase it.
+After all, there is no wall between
+here and there. It lies on the
+borders where reality and unreality
+intersect. It is a place both close
+and distant.[PARA][INDENT] Some say it isn't even an illness.
+I cannot agree with them. I'm a
+doctor, not a philosopher or even
+a psychiatrist.[PARA][INDENT] But sometimes I have to ask
+myself this question. It's true
+that to us his imaginings are
+nothing but the inventions of
+a busy mind. But to him, there
+simply is no other reality.
+Furthermore he is happy there.[PARA][INDENT] So why, I ask myself, why in the
+name of healing him must we drag
+him painfully into the world of our
+own reality?Something else is written by hand.[PARA][INDENT]I got the key from Joseph.
+It's probably the key to that box.
+
+[stage_hospital_1f_f_msg_e #007]
+[PARA][INDENT] The pin number this month is
+T. Last month it was X
+and before that it was Z.
+But what are they going to
+do next month? That's all they
+can express with 4 letters.[PARA][INDENT] Anyway does the door to the
+Patient Wing really need to have
+its combination changed this
+often?
+
+[stage_hospital_1f_f_msg_e #008]
+I'm pressing the buttons but the
+elevator doesn't move.
+
+[stage_hospital_1f_f_msg_e #009]
+I got the [ITEM_STYLE_ON]Purple Bull Key[STYLE_OFF].
+
+[stage_hospital_1f_f_msg_e #010]
+Where are you planning to go?

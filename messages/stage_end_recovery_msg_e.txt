@@ -1,0 +1,244 @@
+[stage_end_recovery_msg_e #000]
+沌
+
+[stage_end_recovery_msg_e #001]
+Mary!
+
+[stage_end_recovery_msg_e #002]
+When will you ever stop making
+that mistake!
+
+[stage_end_recovery_msg_e #003]
+Mary's dead.
+You killed her.
+
+[stage_end_recovery_msg_e #004]
+Maria...?
+
+[stage_end_recovery_msg_e #005]
+It's you...
+But I don't need you anymore.
+
+[stage_end_recovery_msg_e #006]
+What?
+You must be joking!
+
+[stage_end_recovery_msg_e #007]
+But I can be yours...
+I'll be here for you forever.
+
+[stage_end_recovery_msg_e #008]
+And I'll never yell at you or
+make you feel bad.
+
+[stage_end_recovery_msg_e #009]
+That's what you wanted.
+
+[stage_end_recovery_msg_e #010]
+I'm different than Mary...
+How can you throw me away?
+
+[stage_end_recovery_msg_e #011]
+I understand now.
+
+[stage_end_recovery_msg_e #012]
+It's time to end this nightmare.
+
+[stage_end_recovery_msg_e #013]
+No! I won't let you!
+
+[stage_end_recovery_msg_e #014]
+You deserve to die too, James.
+
+[stage_end_recovery_msg_e #015]
+Mary...
+
+[stage_end_recovery_msg_e #016]
+James...
+
+[stage_end_recovery_msg_e #017]
+Forgive me....
+
+[stage_end_recovery_msg_e #018]
+I told you that I wanted to die,
+James.
+
+[stage_end_recovery_msg_e #019]
+I wanted the pain to end.
+
+[stage_end_recovery_msg_e #020]
+That's why I did it, honey.
+I just couldn't watch you suffer.
+
+[stage_end_recovery_msg_e #021]
+No!
+That's not true...
+
+[stage_end_recovery_msg_e #022]
+You also said that you didn't
+want to die.
+
+[stage_end_recovery_msg_e #023]
+The truth is I hated you.
+I wanted you out of the way.
+
+[stage_end_recovery_msg_e #024]
+I wanted my life back...
+
+[stage_end_recovery_msg_e #025]
+James...If that were true, then
+why do you look so sad?
+
+[stage_end_recovery_msg_e #026]
+Mary...
+
+[stage_end_recovery_msg_e #027]
+James...
+
+[stage_end_recovery_msg_e #028]
+Please...
+Please do something for me.
+
+[stage_end_recovery_msg_e #029]
+Go on with your life.
+
+[stage_end_recovery_msg_e #030]
+In my restless dreams,
+I see that town.
+
+[stage_end_recovery_msg_e #031]
+Silent Hill.
+
+[stage_end_recovery_msg_e #032]
+You promised you'd take me
+there again someday.
+But you never did.
+
+[stage_end_recovery_msg_e #033]
+Well I'm alone there now...
+
+[stage_end_recovery_msg_e #034]
+In our special place...
+Waiting for you...
+
+[stage_end_recovery_msg_e #035]
+Waiting for you to come to
+see me.
+
+[stage_end_recovery_msg_e #036]
+But you never do.
+
+[stage_end_recovery_msg_e #037]
+And so I wait, wrapped in my
+cocoon of pain and loneliness.
+
+[stage_end_recovery_msg_e #038]
+I know I've done a terrible thing
+to you.  Something you'll never
+forgive me for.
+
+[stage_end_recovery_msg_e #039]
+I wish I could change that,
+but I can't.
+
+[stage_end_recovery_msg_e #040]
+I feel so pathetic and ugly laying
+here, waiting for you...
+
+[stage_end_recovery_msg_e #041]
+Every day I stare up at the cracks
+in the ceiling and all I can think
+about is how unfair it all is...
+
+[stage_end_recovery_msg_e #042]
+The doctor came today.
+He told me I could go home
+for a short stay.
+
+[stage_end_recovery_msg_e #043]
+It's not that I'm getting better.
+It's just that this may be my
+last chance...
+
+[stage_end_recovery_msg_e #044]
+I think you know what I mean...
+
+[stage_end_recovery_msg_e #045]
+Even so, I'm glad to be coming
+home. I've missed you terribly.
+
+[stage_end_recovery_msg_e #046]
+But I'm afraid James.
+I'm afraid you don't really want me
+to come home.
+
+[stage_end_recovery_msg_e #047]
+Whenever you come see me,
+I can tell how hard it is on you...
+
+[stage_end_recovery_msg_e #048]
+I don't know if you hate me
+or pity me...
+Or maybe I just disgust you....
+
+[stage_end_recovery_msg_e #049]
+I'm sorry about that.
+
+[stage_end_recovery_msg_e #050]
+When I first learned that I was
+going to die, I just didn't want
+to accept it.
+
+[stage_end_recovery_msg_e #051]
+I was so angry all the time and I
+struck out at everyone I loved
+most. Especially you, James.
+
+[stage_end_recovery_msg_e #052]
+That's why I understand if you
+do hate me.
+
+[stage_end_recovery_msg_e #053]
+But I want you to know this,
+James.
+
+[stage_end_recovery_msg_e #054]
+I'll always love you.
+
+[stage_end_recovery_msg_e #055]
+Even though our life together had
+to end like this, I still wouldn't
+trade it for the world. We had
+some wonderful years together.
+
+[stage_end_recovery_msg_e #056]
+Well this letter has gone on too
+long so I'll say goodbye.
+
+[stage_end_recovery_msg_e #057]
+I told the nurse to give this to
+you after I'm gone.
+
+[stage_end_recovery_msg_e #058]
+That means that as you read this,
+I'm already dead.
+
+[stage_end_recovery_msg_e #059]
+I can't tell you to remember me,
+but I can't bear for you to
+forget me.
+
+[stage_end_recovery_msg_e #060]
+These last few years since I
+became ill...I'm so sorry for
+what I did to you, did to us...
+
+[stage_end_recovery_msg_e #061]
+You've given me so much and
+I haven't been able to return
+a single thing.
+
+[stage_end_recovery_msg_e #062]
+That's why I want you to live
+for yourself now.
+Do what's best for you, James.

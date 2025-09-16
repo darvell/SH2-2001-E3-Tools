@@ -1,0 +1,11 @@
+[stage_hospital_pass_msg_e #000]
+C
+
+[stage_hospital_pass_msg_e #001]
+Shit! Open up!
+
+[stage_hospital_pass_msg_e #002]
+No!!
+
+[stage_hospital_pass_msg_e #003]
+James!

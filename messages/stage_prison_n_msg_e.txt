@@ -1,0 +1,129 @@
+[stage_prison_n_msg_e #000]
+時
+
+[stage_prison_n_msg_e #001]
+It's a corpse. The body is
+marked with bullet holes.
+
+[stage_prison_n_msg_e #002]
+There's a magazine here.I've never seen it before.
+It's probably a locally published
+magazine.
+
+[stage_prison_n_msg_e #003]
+[PARA][INDENT]Toluca Lake, the town's main
+tourist attraction.
+This clear, beautiful lake has
+another side as well.[PARA][INDENT] It may seem like just a typical
+ghost story that you might find
+in any number of old towns
+across the country.
+But in this case, the legend
+is true.[PARA][INDENT] On a fog-bound November day in
+1918, the Little Baroness, a ship
+filled with tourists, failed to return
+to port.[PARA][INDENT] A newspaper article from back
+then simply says It most likely
+sunk for some reason. Despite
+an extensive police search, not
+a single fragment of the ship nor
+any of the 14 bodies of
+passengers or crew has ever
+been recovered to this day.[PARA][INDENT] In 1939, an even stranger incident
+occurred.There are many pages torn out.[PARA][INDENT] Many corpses rest at the bottom
+of this lake. Their bony hands
+reach up towards the boats that
+pass overhead. Perhaps they
+reach for their comrades.
+
+[stage_prison_n_msg_e #004]
+Will you jump in?[CHOICE]Yes.[CHOICE]No.
+
+[stage_prison_n_msg_e #005]
+I can't do anything with just this.
+
+[stage_prison_n_msg_e #006]
+If I want to put this wax into the hole,
+I'll have to melt it first.
+
+[stage_prison_n_msg_e #007]
+There's no point in just melting the wax.
+
+[stage_prison_n_msg_e #008]
+Killin' a person ain't no big deal.
+
+[stage_prison_n_msg_e #009]
+Just put the gun to their head
+and...pow!
+
+[stage_prison_n_msg_e #010]
+You...you killed him?
+
+[stage_prison_n_msg_e #011]
+B, but...It wasn't my fault.
+
+[stage_prison_n_msg_e #012]
+He, he made me do it!
+
+[stage_prison_n_msg_e #013]
+Calm down, Eddie.
+
+[stage_prison_n_msg_e #014]
+Tell me what happened.
+
+[stage_prison_n_msg_e #015]
+That guy...he, he had it coming!
+
+[stage_prison_n_msg_e #016]
+I didn't do anything.
+He just came after me!
+
+[stage_prison_n_msg_e #017]
+Besides he was making fun of
+me with his eyes!
+
+[stage_prison_n_msg_e #018]
+Like that other one...
+
+[stage_prison_n_msg_e #019]
+Just for that you killed him?
+
+[stage_prison_n_msg_e #020]
+Whadda ya mean 'Just for that'!
+
+[stage_prison_n_msg_e #021]
+Eddie, you can't kill someone
+cause of the way they look
+at you...
+
+[stage_prison_n_msg_e #022]
+Oh yeah! Why not?
+
+[stage_prison_n_msg_e #023]
+Til now, I always let people walk
+all over me.
+
+[stage_prison_n_msg_e #024]
+Like that stupid dog...
+
+[stage_prison_n_msg_e #025]
+He had it coming too!!
+
+[stage_prison_n_msg_e #026]
+Eddie!!
+
+[stage_prison_n_msg_e #027]
+He he. I was just jokin', James.
+
+[stage_prison_n_msg_e #028]
+He was dead when I got here.
+Honest.
+
+[stage_prison_n_msg_e #029]
+Anyway, I gotta run.
+
+[stage_prison_n_msg_e #030]
+You're going out there alone?
+
+[stage_prison_n_msg_e #031]
+Yeah.

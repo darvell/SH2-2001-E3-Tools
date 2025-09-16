@@ -1,0 +1,158 @@
+[stage_hospital_1fw_b_msg_j #000]
+ャ
+
+[stage_hospital_1fw_b_msg_j #001]
+ローラ
+
+[stage_hospital_1fw_b_msg_j #002]
+え……
+
+[stage_hospital_1fw_b_msg_j #003]
+私の名前 知ってんの？
+
+[stage_hospital_1fw_b_msg_j #004]
+エディーに聞いた
+
+[stage_hospital_1fw_b_msg_j #005]
+なんだ おしゃべりブタ
+
+[stage_hospital_1fw_b_msg_j #006]
+何でメアリーを
+知ってるんだ？
+
+[stage_hospital_1fw_b_msg_j #007]
+別にいいじゃない
+
+[stage_hospital_1fw_b_msg_j #008]
+教えてくれないか……
+
+[stage_hospital_1fw_b_msg_j #009]
+言わないと ぶつ？
+
+[stage_hospital_1fw_b_msg_j #010]
+いや…… しない
+
+[stage_hospital_1fw_b_msg_j #011]
+メアリーは……
+
+[stage_hospital_1fw_b_msg_j #012]
+入院したとき
+トモダチになったの
+
+[stage_hospital_1fw_b_msg_j #013]
+去年の……
+
+[stage_hospital_1fw_b_msg_j #014]
+嘘だ！
+
+[stage_hospital_1fw_b_msg_j #015]
+ローラ
+
+[stage_hospital_1fw_b_msg_j #016]
+信じてくれないならいい
+
+[stage_hospital_1fw_b_msg_j #017]
+だが メアリーは
+３年前に……
+
+[stage_hospital_1fw_b_msg_j #018]
+悪かったな
+
+[stage_hospital_1fw_b_msg_j #019]
+とりあえず話は
+後にしてここを出よう
+
+[stage_hospital_1fw_b_msg_j #020]
+子供一人では危険だ
+
+[stage_hospital_1fw_b_msg_j #021]
+この町はいろいろと……
+
+[stage_hospital_1fw_b_msg_j #022]
+今までよくケガを
+しなかったな
+
+[stage_hospital_1fw_b_msg_j #023]
+あたりまえじゃない
+
+[stage_hospital_1fw_b_msg_j #024]
+待って待って
+行きたいところがあるの
+
+[stage_hospital_1fw_b_msg_j #025]
+また今度な
+
+[stage_hospital_1fw_b_msg_j #026]
+大切なものなの
+
+[stage_hospital_1fw_b_msg_j #027]
+どうしても？
+
+[stage_hospital_1fw_b_msg_j #028]
+あの……メアリーの手紙
+
+[stage_hospital_1fw_b_msg_j #029]
+え……
+
+[stage_hospital_1fw_b_msg_j #030]
+取りに行きたいの
+いいでしょ？
+
+[stage_hospital_1fw_b_msg_j #031]
+ああ
+
+[stage_hospital_1fw_b_msg_j #032]
+早く
+
+[stage_hospital_1fw_b_msg_j #033]
+この部屋にあるのか？
+
+[stage_hospital_1fw_b_msg_j #034]
+うん そう奥の方
+
+[stage_hospital_1fw_b_msg_j #035]
+ローラ どうした？
+
+[stage_hospital_1fw_b_msg_j #036]
+もっと奥 その棚の中
+
+[stage_hospital_1fw_b_msg_j #037]
+ローラ
+何やってんだ！
+
+[stage_hospital_1fw_b_msg_j #038]
+ばーか
+だまされてる
+
+[stage_hospital_1fw_b_msg_j #039]
+開けるんだ
+
+[stage_hospital_1fw_b_msg_j #040]
+どうせ 私は
+うそつきだよ
+
+[stage_hospital_1fw_b_msg_j #041]
+開けてほしい？
+開けてほしいでしょ
+
+[stage_hospital_1fw_b_msg_j #042]
+お願いしますは？
+
+[stage_hospital_1fw_b_msg_j #043]
+ローラ！
+
+[stage_hospital_1fw_b_msg_j #044]
+開けてあげないよ
+いいの？
+
+[stage_hospital_1fw_b_msg_j #045]
+このままどっか行っちゃうよ
+
+[stage_hospital_1fw_b_msg_j #046]
+ローラ ふざけるな！
+
+[stage_hospital_1fw_b_msg_j #047]
+ジェイムスの……
+
+[stage_hospital_1fw_b_msg_j #048]
+ローラ？

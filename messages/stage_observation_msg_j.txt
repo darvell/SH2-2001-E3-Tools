@@ -1,0 +1,105 @@
+[stage_observation_msg_j #000]
+ワ
+
+[stage_observation_msg_j #001]
+こっちは来た道だ
+戻っても意味がない．
+
+[stage_observation_msg_j #002]
+がけ崩れでもあったのか？ここを無理に行くこともない
+もう一つの道を下りるか
+
+[stage_observation_msg_j #003]
+この先の道は ふさがれているこれ以上 車で進むことはできない
+歩いていこう
+
+[stage_observation_msg_j #004]
+車の中に地図がある
+あれを持っていった方がいいだろう
+
+[stage_observation_msg_j #005]
+他に持っていくものはない
+
+[stage_observation_msg_j #006]
+助手席には何もない
+
+[stage_observation_msg_j #007]
+地図は運転席に置いてある
+
+[stage_observation_msg_j #008]
+メアリー……
+この町にいるのか？
+
+[stage_observation_msg_j #009]
+あいまいな眠りの中で
+夢見るのはあの町
+
+[stage_observation_msg_j #010]
+サイレントヒル
+
+[stage_observation_msg_j #011]
+いつかまた 二人で行こうと
+約束しておきながら
+
+[stage_observation_msg_j #012]
+私のせいでかなわなかった
+
+[stage_observation_msg_j #013]
+私は一人でそこにいる
+
+[stage_observation_msg_j #014]
+あの思い出の場所で
+
+[stage_observation_msg_j #015]
+あなたを待っている
+
+[stage_observation_msg_j #016]
+手紙が来た
+
+[stage_observation_msg_j #017]
+“メアリー” その名前が
+封筒には記されていた
+
+[stage_observation_msg_j #018]
+私の妻の名
+
+[stage_observation_msg_j #019]
+こんなバカな話はない
+ありえるわけがない
+
+[stage_observation_msg_j #020]
+わかっているつもりだ……
+
+[stage_observation_msg_j #021]
+死んだ人間から手紙が
+来るわけがない
+
+[stage_observation_msg_j #022]
+そう メアリーは３年前に
+病気で死んでいる
+
+[stage_observation_msg_j #023]
+ただ…… それでも私は
+メアリーに会いに来た
+
+[stage_observation_msg_j #024]
+“あの思い出の場所”
+それはどこなのだろう？
+
+[stage_observation_msg_j #025]
+この町には思い出が多すぎる……
+
+[stage_observation_msg_j #026]
+湖はんのあの公園のことだろうか？
+
+[stage_observation_msg_j #027]
+何をするでもなく一日中
+湖を二人で ただ眺めていた
+
+[stage_observation_msg_j #028]
+メアリーはそこに
+いるのだろうか？
+
+[stage_observation_msg_j #029]
+本当に私を待っていて
+くれてるだろうか……？

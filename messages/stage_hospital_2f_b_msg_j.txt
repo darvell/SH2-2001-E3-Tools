@@ -1,0 +1,47 @@
+[stage_hospital_2f_b_msg_j #000]
+´
+
+[stage_hospital_2f_b_msg_j #001]
+冷蔵庫らしきものがある開けますか？[CHOICE]はい[CHOICE]いいえ
+
+[stage_hospital_2f_b_msg_j #002]
+冷蔵庫の中には もう何もない
+中からはすえたような臭いがする
+
+[stage_hospital_2f_b_msg_j #003]
+ダメだ 扉は重く
+一人では開けられそうにない
+
+[stage_hospital_2f_b_msg_j #004]
+[ITEM_STYLE_ON]乾電池[STYLE_OFF]を手に入れた
+
+[stage_hospital_2f_b_msg_j #005]
+[ITEM_STYLE_ON]地下倉庫の鍵[STYLE_OFF]を手に入れた
+
+[stage_hospital_2f_b_msg_j #006]
+[ITEM_STYLE_ON]鉛の指輪[STYLE_OFF]を手に入れた
+
+[stage_hospital_2f_b_msg_j #007]
+開かないの？
+
+[stage_hospital_2f_b_msg_j #008]
+ああ……
+マリア 手を貸してくれ
+
+[stage_hospital_2f_b_msg_j #009]
+いや
+
+[stage_hospital_2f_b_msg_j #010]
+……って言ったら
+どうする？
+
+[stage_hospital_2f_b_msg_j #011]
+でも 期待しないでね
+力なんてないから
+
+[stage_hospital_2f_b_msg_j #012]
+何これ？
+……かわいくない
+
+[stage_hospital_2f_b_msg_j #013]
+ジェイムスにあげる

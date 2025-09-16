@@ -1,0 +1,171 @@
+[stage_hotel_3f_f_msg_j #000]
+«$02EF»
+
+[stage_hotel_3f_f_msg_j #001]
+ボタンを押しても
+何の反応もない
+
+[stage_hotel_3f_f_msg_j #002]
+ビデオデッキがある
+使うことはできそうだ
+
+[stage_hotel_3f_f_msg_j #003]
+ビデオテープをデッキから取り出した
+
+[stage_hotel_3f_f_msg_j #004]
+[ITEM_STYLE_ON]ホテル階段の鍵[STYLE_OFF]を使った
+
+[stage_hotel_3f_f_msg_j #005]
+[ITEM_STYLE_ON]ホテル３１２号室の鍵[STYLE_OFF]を使った
+
+[stage_hotel_3f_f_msg_j #006]
+また撮ってんの？
+やだ……
+
+[stage_hotel_3f_f_msg_j #007]
+何もないけれど
+いいところだった ここは
+
+[stage_hotel_3f_f_msg_j #008]
+静かで 落ち着く
+
+[stage_hotel_3f_f_msg_j #009]
+ねえ 知ってる？
+
+[stage_hotel_3f_f_msg_j #010]
+ずっと昔 ここらへんは
+神聖な場所だったんだって
+
+[stage_hotel_3f_f_msg_j #011]
+何となく わかる気がする
+
+[stage_hotel_3f_f_msg_j #012]
+もう帰らないといけないのが
+もったいない……
+
+[stage_hotel_3f_f_msg_j #013]
+だから いつかまた来ない
+いつかまた きっとね？
+
+[stage_hotel_3f_f_msg_j #014]
+メアリー……
+
+[stage_hotel_3f_f_msg_j #015]
+ジェイムス
+ここにいたんだ
+
+[stage_hotel_3f_f_msg_j #016]
+手紙 見つけた？
+メアリーに会えた？
+
+[stage_hotel_3f_f_msg_j #017]
+まだだったら
+休んでちゃダメだよ
+
+[stage_hotel_3f_f_msg_j #018]
+ねえ
+
+[stage_hotel_3f_f_msg_j #019]
+ローラ……
+メアリーには会えない
+
+[stage_hotel_3f_f_msg_j #020]
+メアリーは……
+死んだんだ
+
+[stage_hotel_3f_f_msg_j #021]
+うそ！
+
+[stage_hotel_3f_f_msg_j #022]
+うそでしょ……
+
+[stage_hotel_3f_f_msg_j #023]
+本当だ……
+
+[stage_hotel_3f_f_msg_j #024]
+病気で……
+死んじゃったの？
+
+[stage_hotel_3f_f_msg_j #025]
+違う
+
+[stage_hotel_3f_f_msg_j #026]
+私が殺したんだ
+
+[stage_hotel_3f_f_msg_j #027]
+ばか！
+
+[stage_hotel_3f_f_msg_j #028]
+何でそんなことしたの！
+人殺し！
+
+[stage_hotel_3f_f_msg_j #029]
+返して！
+メアリーを返してよ！
+
+[stage_hotel_3f_f_msg_j #030]
+そんなにキライだったの！？
+ジャマだったの！？
+
+[stage_hotel_3f_f_msg_j #031]
+ジェイムスのばか！
+ばかばかばか
+
+[stage_hotel_3f_f_msg_j #032]
+メアリーは……ジェイムスのこと
+いつも待ってたのに……
+
+[stage_hotel_3f_f_msg_j #033]
+ごめん……
+
+[stage_hotel_3f_f_msg_j #034]
+ローラの探している
+メアリーは ここにはいない
+
+[stage_hotel_3f_f_msg_j #035]
+ローラ ごめん
+
+[stage_hotel_3f_f_msg_j #036]
+ジェイムス
+どこにいるの？
+
+[stage_hotel_3f_f_msg_j #037]
+待っている
+ずっと待っている
+
+[stage_hotel_3f_f_msg_j #038]
+来てくれるでしょう
+
+[stage_hotel_3f_f_msg_j #039]
+私が嫌い？
+
+[stage_hotel_3f_f_msg_j #040]
+だから会いたくないの？
+
+[stage_hotel_3f_f_msg_j #041]
+ジェイムス……
+ジェイムス？
+
+[stage_hotel_3f_f_msg_j #042]
+早く来て
+
+[stage_hotel_3f_f_msg_j #043]
+道に迷っているの？
+
+[stage_hotel_3f_f_msg_j #044]
+近くよ
+すぐ近くにいるのよ
+
+[stage_hotel_3f_f_msg_j #045]
+ねえ ジェイムス
+会いたいの
+
+[stage_hotel_3f_f_msg_j #046]
+私がわからない？
+
+[stage_hotel_3f_f_msg_j #047]
+ジェイムス
+ねえ ジェイムス……
+
+[stage_hotel_3f_f_msg_j #048]
+ジェイムス
